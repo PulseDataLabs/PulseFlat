@@ -8,7 +8,7 @@ window.PULSEFLAT_MARKET_LATEST = [
   {
     "label": "SELIC",
     "value": "13,65%",
-    "reference_date": "2026-11-27",
+    "reference_date": "2026-11-30",
     "type": "neutral"
   },
   {
@@ -25,17 +25,17 @@ window.PULSEFLAT_MARKET_LATEST = [
   },
   {
     "label": "PTAX USD Venda",
-    "value": "5,5430",
-    "reference_date": "2026-11-27",
-    "type": "down",
-    "change": "-3,51%"
+    "value": "5,5501",
+    "reference_date": "2026-11-30",
+    "type": "up",
+    "change": "+0,13%"
   },
   {
     "label": "PTAX USD Compra",
-    "value": "5,5424",
-    "reference_date": "2026-11-27",
-    "type": "down",
-    "change": "-3,51%"
+    "value": "5,5495",
+    "reference_date": "2026-11-30",
+    "type": "up",
+    "change": "+0,13%"
   },
   {
     "label": "IBOVESPA",
