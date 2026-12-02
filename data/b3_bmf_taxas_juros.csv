@@ -319,3 +319,5 @@ data_captura,tabela_origem,data_referencia,curva,prazo_dias,taxa,base
 2026-11-30,DerivativesMarketSwapRates,2026-11-27,DI1,360,13.12,252
 2026-12-01,DerivativesMarketSwapRates,2026-11-30,DI1,30,13.65,252
 2026-12-01,DerivativesMarketSwapRates,2026-11-30,DI1,360,13.12,252
+2026-12-02,DerivativesMarketSwapRates,2026-12-01,DI1,30,13.65,252
+2026-12-02,DerivativesMarketSwapRates,2026-12-01,DI1,360,13.12,252

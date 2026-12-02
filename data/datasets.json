@@ -1136,6 +1136,25 @@
     "accumulate": true
   },
   {
+    "title": "B3 BDI — Negócios de Ações (2026-12)",
+    "file": "b3_bdi_trades_acoes_2026_12.csv.gz",
+    "description": "Boletim Diário de Informações (BDI) com o resumo consolidado de negociações no mercado à vista de ações da B3, incluindo número de negócios, volume financeiro total, títulos negociados e variação percentual diária.",
+    "icon": "📈",
+    "iconClass": "icon-b3",
+    "badge": "Diário",
+    "badgeClass": "badge-daily",
+    "tags": [
+      "ações",
+      "volume",
+      "preço",
+      "bdi",
+      "negócios"
+    ],
+    "source": "B3 BDI",
+    "url": "https://raw.githubusercontent.com/PulseDataLabs/PulseFlat/main/data/b3_bdi_trades_acoes_2026_12.csv.gz",
+    "accumulate": true
+  },
+  {
     "title": "B3 BDI — Taxas de Swap e Juros",
     "file": "b3_bmf_taxas_juros.csv",
     "description": "Curvas de taxas referenciais de juros (DI x Pré, Cupom Limpo, Cupom Cambial) e estrutura a termo das taxas de juros (ETTJ) calculadas diariamente a partir dos contratos futuros da B3 (BM&F).",
