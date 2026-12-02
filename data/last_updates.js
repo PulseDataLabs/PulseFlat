@@ -417,7 +417,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bacen_parcelas_capital_basileia.csv.gz": {
     "min": "2026-06-05",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "b3_bdi_trades_acoes_2026_12.csv.gz": {
     "min": "2026-12-01",
