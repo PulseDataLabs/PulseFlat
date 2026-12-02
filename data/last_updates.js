@@ -365,7 +365,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_curvas_credito.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-11-30"
+    "max": "2026-12-01"
   },
   "anbima_550.csv": {
     "min": "2026-06-01",
