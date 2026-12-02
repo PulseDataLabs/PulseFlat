@@ -221,7 +221,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bcb_sgs.csv": {
     "min": "2020-01-01",
-    "max": "2026-12-01"
+    "max": "2026-12-02"
   },
   "debentures_emissoes_caracteristicas.csv.gz": {
     "min": "2026-12-02",
@@ -301,7 +301,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "ipea_mercados_diarios.csv": {
     "min": "1900-01-02",
-    "max": "2026-11-30"
+    "max": "2026-12-01"
   },
   "yahoo_cambio_moedas.csv": {
     "min": "2026-05-01",
