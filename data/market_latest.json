@@ -25,17 +25,17 @@
   },
   {
     "label": "PTAX USD Venda",
-    "value": "5,5912",
-    "reference_date": "2026-12-02",
+    "value": "5,6065",
+    "reference_date": "2026-12-03",
     "type": "up",
-    "change": "+0,41%"
+    "change": "+0,27%"
   },
   {
     "label": "PTAX USD Compra",
-    "value": "5,5906",
-    "reference_date": "2026-12-02",
+    "value": "5,6059",
+    "reference_date": "2026-12-03",
     "type": "up",
-    "change": "+0,41%"
+    "change": "+0,27%"
   },
   {
     "label": "IBOVESPA",
