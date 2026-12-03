@@ -18922,37 +18922,37 @@ data_captura,conjunto,arquivo_origem,registro_hash,cod_indicador,compl_transacao
 2026-12-01,b3_indicadores_economicos_fwf,ID261130.ex_,9d0c7f1b6179a8bfcd7a48c9,B\ES#qk¿ç÷ö¥yÍ-Á[pÛQØ,Ãe,¶ã>ù­cû,êÖ,­C!¦n-,·°,ÿZw*Ç[w*ç}äÖ¶)n-ÂmÝî×wéÃÖY,S·,R¸µ'ÎÖæµ$ÖÍÅ­E¸Þ:ÑâÖN
 2026-12-01,b3_indicadores_economicos_fwf,ID261130.ex_,461b3d8025aa835fa1459e58,í||Ú:GFÄ­ýþá/¾Ø:I,áX,õ¹ÂÖÙ¥xÈ,ýæ,1ÔïZ·,ÜÚ,³eWØ:qk!¶NReàlÙuYP7·âÚÔ¸µ'Î]ó,¿,#£ùßÿVReâ\a²¤%qk!{mI
 2026-12-01,b3_indicadores_economicos_fwf,ID261130.ex_,c08ac6833883b6b83e5e5962,Å­¥8rSËâÖþõî)Üqpy[¶\S},ÅÁg,­=qæ,},öìrSÅ,·,örÜ.­û?Þ=¹¸©~¿ÉPÜ!­»wãÖ>ù¡ÞNÞÍ,Å,¡8Ik{F¸×©ò|ÿ%x{ò°§½å
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,39aeb81a21f8d387c47a77f8,   @                   ,  , ÿÿ     ,  ,MZ¡  ,  ,                                    ,  ,                       
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b6631b4f26a069676778baac,     @             ,  Ð,       ,  ,   ,  ,                         ÄO d ,  ,         P    Uz    
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,da31de639d550e3eacca4db5, tV V V °V ÊV äV," ""W",W ÜW ,bV,"V ""V",bW, W W W ¶W     úT     T lT, , üV ÊW tW 4W FW VW 
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,39aeb81a21f8d387c47a77f8,,,,,MZ¡,,,,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b6631b4f26a069676778baac,,,,,,,,,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,da31de639d550e3eacca4db5,,,W,bV,V,bW,,,
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,568c074c4e0f231ede54a9f5,,,,,,,,,
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ec20a53aaf835b9477023fd6,,,,,,,,,
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,e56b514cad50914e19e801b7,,,,,,,,,
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7030b44229989df847d43f92,ê62Ð±úEPI·Xuý·îé¨:¨P-,H%^,¿;9[]Z5,sw,i:^Kþe,},Ðx§¨ÚZÙÖ*ê¤ROìBq¼³%ÂÝ=ÊúA9_ù1,-!,3´mZn ~GºT>Nð-]
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,966fa2236b7136178cf3b8a2,EE50 P     (8PX 70, ,  ,E,í@   ,xx,x          ( n u l l )   ,  ,0WP        `h````  ppx
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,99ecb3e6130fc616aef438a1,ram name unknown>  ÿÿÿÿ~$,m:, ... <pr,og,Progra,ÿE,",A I,A GetLastActivePopup  GetActive",  ,A $A     ÿÿÿÿÖ+A Ú+A ÿÿÿ
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ca5517b69f68fd34575f817e,      ºT ¨T ÈT ÜT    ,   ,        ,  ,U TA,8R, LR jR R R  R ¬R ¸R ÆR ÖR,  , ¤Q ÞQ îQ  R R *R 
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,da31de639d550e3eacca4db5, tV V V °V ÊV äV," ""W",W ÜW ,bV,"V ""V",bW, W W W ¶W     úT     T lT, , üV ÊW tW 4W FW VW 
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,6444ff65f4a375d69f29e8ee,\ DeviceIoControl uGetVe,leA,ributesA,  ,GetFi,te,sA  ÊLocalFileTimeToFileTime _ DosD,tt,rsionExA hSetFileAttribu
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c4243480835c88851110b8c0,"EL32.dll  ¬wsprintfA , C",cal,nfoA  KE,RN,GetLo,rB,uffA  USER32.dll  zRegQueryValueA  ,eI,harToOemBuffA  ÏOemToCha
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,5025130e9071b8d5a007e0f8,SetConsoleMode  ë GetCons,ons,eInputA ,P,ReadC,  ,                                    ,ol,oleMode                  
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7fd882f1ed50bdd66c54b61b,"m e     P K W A R E ,   I", m ,a n y N ,a ,  C o,s ,c r i p t i o n     P K U N Z I P C ,p ," n c   l ""  F i l e D e "
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,12640a4bd76b34a453f65fe8,i l e n a m e   P K U n z, i ,i n a l ,F ,  O r,o ,d u c t N a m e     P K S F X ®   C ,g , i p . e x e   H   P r 
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c3e8fcb2595a2e276f5b6ce4,"r s i o n   4 ,   0 ,   0", o ,u c t V ,e ,  P r,i ,l e I n f o     $    T r a n s l a ,d ," ,   0     D    V a r F "
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d2cc9d7e2dd903bad72b82b6,"      ` ""-  í|	\SG·øa ",  ," D3""8", ,  Xô ,oÂ,¦µ¸Ûºa]kµân­¶îUëB­mmë[UÜÒV­ö³vQ[ÿ, c,";u½*(Ê¸¡h""AV¬ääÞx"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7030b44229989df847d43f92,ê62Ð±úEPI·Xuý·îé¨:¨P-,H%^,¿;9[]Z5,sw,i:^Kþe,},Ðx§¨ÚZÙÖ*ê¤ROìBq¼³%ÂÝ=ÊúA9_ù1,-!,3´mZn
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,966fa2236b7136178cf3b8a2,EE50,,,E,í@,xx,x,,0WP
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,99ecb3e6130fc616aef438a1,ram name unknown>,m:,,og,Progra,ÿE,",A",,A
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ca5517b69f68fd34575f817e,,,,,U,8R,,,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,da31de639d550e3eacca4db5,,,W,bV,V,bW,,,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,6444ff65f4a375d69f29e8ee,\,leA,ributesA,,GetFi,te,sA,tt,rsionExA
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c4243480835c88851110b8c0,EL32.dll,cal,nfoA,RN,GetLo,rB,uffA,eI,harToOemBuffA
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,5025130e9071b8d5a007e0f8,SetConsoleMode,ons,eInputA,P,ReadC,,,ol,oleMode
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7fd882f1ed50bdd66c54b61b,m,,a,a,,s,c,p,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,12640a4bd76b34a453f65fe8,i,,i,F,,o,d,g,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c3e8fcb2595a2e276f5b6ce4,r,,u,e,,i,l,d,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d2cc9d7e2dd903bad72b82b6,,,,,,oÂ,¦µ¸Ûºa]kµân­¶îUëB­mmë[UÜÒV­ö³vQ[ÿ,,";u½*(Ê¸¡h""AV¬ääÞx"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c8ccd2d63fb4a8c6d7b5b36b,Ü3¸	u&É#²òTÖO©FNc2,[ñE,ÐÁJEeÓñ,bo,AËZú4_,,ÉHè%«økJ=:Qs%£ÎÁã`xh$¥fõQ,ê¾,Ò|ÓçÍè¹dõûGÿQõën»çÊPÆ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,25ac9f7e04f1cb10c39462e9,þÕ§>Së½àÈO_ë)nÛw´ùñá,çm«,¥Yü¥§Ì,Þ,xzï­,Ñ,`ò¡|°û)AUÝ»×sÊò98&0ÏÉ9L¥Óâ1,z5,Ü	·äU}Ø¾ÿÑ;[V6ôvïÚçÝ¯z´
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,83eb023ae401da593222c01b,~ZdR1ÝÖÑH(¬QgPÕù,ÂÓã,ª^ýéti,N],"á,*f",-£,Ò	Ë&£ÎW1y´&´¡Å}{® RUHk(^W¾°î5\,L4,(1VÖXë¼@i½%«4L¥rÚ<
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ed557a3194f6196b7e4761f0,áÌq*$ØjÃl(çXNCÄ±6Å,·Ì,Gl3c	¶Z,B?,á*,bG,Z¨¡Ê¨²Ús±*£ÒÔã£cÕdù/ÌOÆÄ°&,dÌ,?¿>­OY 5°A¥ë­ßDt±±@q
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,a28784830804a2cc23170630,ÿ çüóZHsükmò<-êO«£¡^,DÞ,^= û@¢ßÈ,ü,¹þ,5_,¿q{×9³VÓ#7wê°ýÕw<Þ^|à>m6ãß,þr,ÓÒéÂ¬óqßvÈ¼=øÆScnnÌ¬_ÚT
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0274c4d11057d1a4620a7e56,òö·iÆÏ=ýÀî^å±×ÿn®Ôd½,ØôÓ, .l}$11,yÚ,ú¹uyg,£®,ì¾¼4©ézJáÍ=n5§¬Ûo{ß·üÎ©§Û¶n],«ò,ÞÑt¢#Àæö¹·óí×=ZþÉÏ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0274c4d11057d1a4620a7e56,òö·iÆÏ=ýÀî^å±×ÿn®Ôd½,ØôÓ,,yÚ,ú¹uyg,£®,ì¾¼4©ézJáÍ=n5§¬Ûo{ß·üÎ©§Û¶n],«ò,ÞÑt¢#Àæö¹·óí×=ZþÉÏ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,815a2bc5b4365ebc8149bc07,Ìè:f(Ú$¼ÇT$áì%6jDWÿ,"1""",1_8gßô`,Ç,-dæãc,æM,"Fe¤%TÇrÄÊDQÏ%""×²^ÂuFÕ$ÛWQ^¯Ñ",Ñ,E1_eÄÇr(.ByP¼ ÇT:ò^Û
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,33541e6d8d315ef772522d44,/§Ô()Q-R£ÎV3ÑÄp0,É%s,ï|²³/,,",û",Âþ,ZiE]h­¶­ëëVsu3k2âT¸ZÂ<AaÛK,=Â,ÿ&=ehj%\hµºîø+ÍE&& 
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,33541e6d8d315ef772522d44,/§Ô()Q-R£ÎV3ÑÄp0,É%s,ï|²³/,,",û",Âþ,ZiE]h­¶­ëëVsu3k2âT¸ZÂ<AaÛK,=Â,ÿ&=ehj%\hµºîø+ÍE&&
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,296dbb9bff6ac15305cbcc4e,<#©Ux[7 Ü¢L ðí|£y,N ,Ý×5tü,¡,=g}õö,Ö,X*¹9-®ºðZ¼ÁÅêQóãm`p©pOÄCÃÉù&1,&U,",:U¹1gÒé(·e]vz ¹£Ñ]"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,38461237bf789d8880eedaae,¬Ýs¹¤ÃísæO/	HÚív`Â¶,y¿,ô\§¾½fæ,Ýð,u{û#z,Ô×,ÎV·ù×õ+ú¡»ÎþòÅ´3S-Õ5¯ÜX )}óôÎô©Y,5,.A{~ßþP¹Æû£ö¨­cãÇíýùªìà
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,df9e4aaaee7e4cd2cc9c5e9d,+Ño¬±ÈÓüÀ.X0()Vªè,E¿,¥ ³ýÞÕ,J0,ýæCÅP0,ß,"ØÁë}Á,CµIA0:LrÕ+¸Âë MÜ°)]",BX,Ã¥àáøàG^/x: ¼ÖºâðÄ>
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,9db7bd97ba4b259ebcfc89cf,  Kº  ¼|TÅÕ?|7ÙÝlMvÑ ,ÿD, 0    ,  ,æÿ@q,î³,"O«÷±$.½ËÚªØjk)µô©mi«EcB,¥Jyü","3""","QÈ?ùc@²lAØM¬7,ÙeE­"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,128bc43b87e8998a5ba0be24,õXY6Ö®qÀ?ÙqàëÁJÊÂÎ´6¥@,É>Ã,ÓþWawê,Ý,¿T ó<,¢Ø,_øMñesgû¬î!S8¥)»	hTÛË1j´i,Hi,mBwùò§ú:ð]â èG­	v
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,df9e4aaaee7e4cd2cc9c5e9d,+Ño¬±ÈÓüÀ.X0()Vªè,E¿,¥,J0,ýæCÅP0,ß,"ØÁë}Á,CµIA0:LrÕ+¸Âë",BX,Ã¥àáøàG^/x:
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,9db7bd97ba4b259ebcfc89cf,,ÿD,,,æÿ@q,î³,"O«÷±$.½ËÚªØjk)µô©mi«EcB,¥Jyü","3""","QÈ?ùc@²lAØM¬7,ÙeE­"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,128bc43b87e8998a5ba0be24,õXY6Ö®qÀ?ÙqàëÁJÊÂÎ´6¥@,É>Ã,ÓþWawê,Ý,¿T,¢Ø,_øMñesgû¬î!S8¥)»	hTÛË1j´i,Hi,mBwùò§ú:ð]â èG­	v
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,99809fb115466978e52bbc1c,Oò_¶ËÝçê<:©.Pîµ@Re,ïs¯,"µf¡UF_Ì""",fV,'\^§xµ,Aè,"ù\ÉMPrXuVÏ#,=ÁI=»FNZ±¤kN¡'³lq³",÷á,fþF©¡~ím/ÑBbì¶ÕåÜÄ´±6
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d6b880e3c7a74b707b47fe48,ÆÐ´m'º¬J[;µÞùRA¼AõV+ÞåE,yÆ,"""i´%",_Ì,wm#çî],Ïñ,Èá¯ôn+6z(¿)¶*µ6n¬¥^páò8¥&êÑ«xm,`Y,Ð6òq÷IÙòn%òîvþ0®ô¤»
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,439883eb660d5a075b551df0,DL8­3áÄ0NL¸~ÁÍ1Árç,½©Á,0!]þý/,2a,ç­îâó,8=,ÌåñÏ3^±)RÔ>wÐpz	4ÿöÓpæL,É,0aéH&6ALØýØ¿aÂO3áô%L
@@ -18961,28 +18961,28 @@ data_captura,conjunto,arquivo_origem,registro_hash,cod_indicador,compl_transacao
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,760e4cb60fb346a8330d5b72,ºpB=ªèîÏß1Ëïs_Æ\üCîÑØ,ïÅ,|?&£µ,Ú,U°ÆÃ§,,ù´YGóå/3*¥iaáTY ó=Å!iÚ¥ÀkÕ%\,·%,1qQïi Jv3Õ	ïÉÊÂI¥b
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,329c8ee468059d8662114e13,#EÛUõ±ßPÔ ­)kÏÄ=gÑÔ,Hº/,¯Ð$gÜ3,¾,{7Ý,Ã÷,ïOòNk]kÍâ±gÂý@;=µÊhr­Éþ¸ó¡,ÂÖ,öùqôû.ß>Ù½^ÒµBb<6µº}
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,1ffb40746f4d7e946a12043e,"""edODIs¦èÍ½¤£¥qÚèÕh¯""",zgq,£(JMè,HÌ,E'Hö,¯t,¯SGÂköFuxË­=éiÑ+4mìüV/we¨',:2,«8;*H%Þ]ý¢ì°%²éc\I©p
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,9a1d95ba354902cee7518dae,ãª.ÖùÕÕf÷5ÒZm£YÛPÄîº?,WØ,MäâÂ~õN,H¿,vUâmQ,O¨,|sÝ£¤+´ë K³ÒtÔqb	Ñ¥ßõ$ýq¶.#Úø,[O,"¥{ªµëP]k2ZÛ`cué7³á""§ ©Ix"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,9a1d95ba354902cee7518dae,ãª.ÖùÕÕf÷5ÒZm£YÛPÄîº?,WØ,MäâÂ~õN,H¿,vUâmQ,O¨,|sÝ£¤+´ë,[O,"¥{ªµëP]k2ZÛ`cué7³á""§ ©Ix"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,092f039f7924b8636b81a22b,"½Uê×Â,'ÇÞnÛAw¢éJ;9%ÿ",ËÔë,Ñ\90=xà,[@,V`G1,°\,w Ní´õæªC*x4ñXùê+ì£°ÃÍÐAv,Ð³,bmôBÏóK» HAa-Ã}ºBÅ[Ä 
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,736bdf63d92f128460f1d922,$.OîCí`ÜôaP@ Q÷.7,h[,Ø-´Òó¯Ó,2,ÌÂèç,>Ó,ë9¡×óÿ0??ýð6yËjÑCD/è·Ë#NÜ5,+ù,Þ²¯@ß_è×ºÐ	÷M)ÆQÚo
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b31a09e196e5f071cd862315,V¢7U¼7Íj~µXyH¿jIQîÃ,ÇI5,¼ûv¥ª½,Ùl,f>¿|,~N,Åö3ñ/òfÈ.!XD»â| bÏÏçã²s.ÖIùp,SÌ,"q,ºFÁ³5Ð=O´c¤Ò£"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,736bdf63d92f128460f1d922,$.OîCí`ÜôaP@,h[,Ø-´Òó¯Ó,2,ÌÂèç,>Ó,ë9¡×óÿ0??ýð6yËjÑCD/è·Ë#NÜ5,+ù,Þ²¯@ß_è×ºÐ	÷M)ÆQÚo
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b31a09e196e5f071cd862315,V¢7U¼7Íj~µXyH¿jIQîÃ,ÇI5,¼ûv¥ª½,Ùl,f>¿|,~N,Åö3ñ/òfÈ.!XD»â|,SÌ,"q,ºFÁ³5Ð=O´c¤Ò£"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0278e9defca06ea5bb960388,vlIH×vTgvø2:)z.~yÊ«SþØý,ÁxÃ,õÝ8@òÏ,"7""",Ldtí¸,Ù,ÌrÐ§m;&üèpÇXþ ÷3ÃyÞL¯`,ã+,-óå	¿Sþ'§ñ_bvyìÖWÚQ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,6dc0a4ba308752955f918e70,ôñ$uõ<n)'^Ó]Ýr1$µäÅöØ,ÀSq,"7,!»w@",QÅ,Zâ5ð,,G5G¨Xå#f­fPz»¡ôäÌ¥z¹k^ÁÍ·k%­ê+,2¦,áý·Äç·I<*ñ[`{]zòÂYÚM
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ffd6d63b3b113c91447bb7b5,Þç1-ôã@ÑÁð$YÞ_Ä¬¨,"ý,Ð",¥çé%ú¬,,·á¹ü`6,Fü,ÿ'?n¿SðàV¹jV£zwQ£ê+jtÿqcúGÇr÷ì,,¹yð¹j_[)ôàÿeüÿÿøÏ%c
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,99d88f68716b3f5bb9198cd0,k:VF½VÛ2l${Ôm|óÿý,"|""î",ù;Ñêc«oâ,Ç¿,wÛÈn,x<,">?gy!®æõSì{ÿ×ÂjÑV]-eá,..e5",¡,P¥<ûûk2å|brö¿ì¿@àí
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7d796c7ee342fcb848a1522e,Ö%­ÿ¼ýklñZ	ÒÇþþ4}éÑQ?\,Ñû,ÙødC=W,"ñ,",!þÂ­,áñ,"o	""®þmþÙS@K¤ bßröuZñæÒ5#+ 4þí$¶",=,eÿX¿áìá1ë*ÖB=zé|òO
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7d796c7ee342fcb848a1522e,Ö%­ÿ¼ýklñZ	ÒÇþþ4}éÑQ?\,Ñû,ÙødC=W,"ñ,",!þÂ­,áñ,"o	""®þmþÙS@K¤",=,eÿX¿áìá1ë*ÖB=zé|òO
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,f7c9e3a873d6bf3992c73170,ÍP3A\rD½¶pPóevSêµ#öX,s©æ,£AîÀÁÙ,Ç&,@<,°ÿ,»4NäBå×&ôuLN&5ð«ä[F7mpE6:ög,óó,²ú=6·×é¸?Î§§¬KÅäÁ|¼+o
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,95d90dbd80babd77981b9f4c,ë.ÇâjxFØâPñãÌ¾ªJ0Ð/Ê,jÒ,3 _?`Öî,Un,ôkÇ³ñ,¹,"ÇØ=4)?td)Í²-`Kð°þÐÆü3ê,;WN",Ø,"ÇI×¶Á¤²Ùq#@ùºË;[""#"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,1740da12dec270ba85dd2f68,¬&?ÂÞäÆ\þc -Ô5sæ*îZþD«Ú,a&,w>ÿØ,ÜÙ,P&¡¢úô,Ö,"ËÄ¡öm?È±À¹ë¢ÊÅÂv,¨²¥	Þ~ÁÒ",gû,SXÊÎ>³´âÒ-¸t±ÙliÍÂ§f
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7a4c98acda352f3b62c3c02f,Tæ;ºÊP1Á\AÙb?Ü9Üø6,Z,¬U`7¨s,Úâ,V/¢¶± ,Fû, 	âr¥oÃ±Å4ÃÙ¼XVÁÞ~>RhPÁn#,ö,m|²J· [Ê\-í.C.?¬§n%
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,4444961c5ab29b9032d8bbb7,ò7K¦J8@·á þ/.YruÞ¿ú,KÆ,gLö46B~,L,¾f/qÑë,ð;, ¶hìs¬³çC ´pz{q*I%%Oc_³!Ã8e,f-,CÜ «âZ<gel7æ¼R`Ò®ò§±£
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7a4c98acda352f3b62c3c02f,Tæ;ºÊP1Á\AÙb?Ü9Üø6,Z,¬U`7¨s,Úâ,V/¢¶±,Fû, 	âr¥oÃ±Å4ÃÙ¼XVÁÞ~>RhPÁn#,ö,m|²J·
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,4444961c5ab29b9032d8bbb7,ò7K¦J8@·á,KÆ,gLö46B~,L,¾f/qÑë,ð;,,f-,CÜ «âZ<gel7æ¼R`Ò®ò§±£
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,715f498b1b02f61ba7612092,0C{;IÜÐÃú4`Ý¬s),?t,Úáè])áA4,DH,¹¢=Ò,A×,¹òMKzÓæßÐêàà×r½ý®k§6ÉäF~%:,AÑ,",eO1÷6åPÇÿø»ÔYM­ð ë"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,500e2b0562673cee21f1038e,eû¼J:?äÄÅÚÐ»5Þ%iFå%ª¼,éK(,e¡lµeÿ`A,Jp,ùý@, .,ïçßqAê}¢AivüÀd­ÉâÛÚSíVÛO,ÜH,èÓçPô#i]§£sÓÈ@ö±¾&´û
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,cda59bad4438ec1a6192bccb,®HLcpó ¶ut;ÀÃîOKÝ[+TM,ÐæS,^~[øGÏ,+÷,ÒödÏK,çÂ,âòÿ1x(Iº§h£7 \¡*ÚSx!«àµAè¬,ìä,"ªzØ1ÌzÛ""óÊ@j_¡®gµ´Ó¨"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,371c3d7f73e8881624a9a470,"Õhteé>z¿DÆ-áW¢è¼""Fw",È¹,¦wA6à ,Ý,æê9M,6G,ZV/]X=+Äq~>Ù$Nmw©4S·ã²3<ËÒt»z,¡ô,"r)ú{òóÜ""6ê+qø-áËõR~ÔX"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,005b0079f479b99314a074dd,æúNýL_]O& ³ï_-þZ5oìh,Ý:,BxAÓå¹,¾,@04;À·,ÉÇ,© ÿ ÜI[ZqÙ¬Ôvð;Åÿá¦âW=Â¿4§,ýa,5ÖM¤É*Ð1U{õG;ímèù@3J{
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,500e2b0562673cee21f1038e,eû¼J:?äÄÅÚÐ»5Þ%iFå%ª¼,éK(,e¡lµeÿ`A,Jp,ùý@,,ïçßqAê}¢AivüÀd­ÉâÛÚSíVÛO,ÜH,èÓçPô#i]§£sÓÈ@ö±¾&´û
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,cda59bad4438ec1a6192bccb,®HLcpó,ÐæS,^~[øGÏ,+÷,ÒödÏK,çÂ,âòÿ1x(Iº§h£7 \¡*ÚSx!«àµAè¬,ìä,"ªzØ1ÌzÛ""óÊ@j_¡®gµ´Ó¨"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,371c3d7f73e8881624a9a470,"Õhteé>z¿DÆ-áW¢è¼""Fw",È¹,¦wA6à,Ý,æê9M,6G,ZV/]X=+Äq~>Ù$Nmw©4S·ã²3<ËÒt»z,¡ô,"r)ú{òóÜ""6ê+qø-áËõR~ÔX"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,005b0079f479b99314a074dd,æúNýL_]O&,Ý:,BxAÓå¹,¾,@04;À·,ÉÇ,©,ýa,5ÖM¤É*Ð1U{õG;ímèù@3J{
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,586589c4404f3568682b6b5d,tdG2iqSJ2TwÒ1_ú:Ü¤aE±,Î¬Ð,üÛÔs..Á,·,"ÍÄþ""",Ò_,%[Ê]Ì]¡ö»Ä|¹!9ÑªLÝ´CL¶é7*Ì¤,Ýø,£Ú¼ÁÏªMuËâqÊ\VbÙ±Ù¢l
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,dae3848a2f39e619cb794fd1,3Ô»CøÓím ÉÄ$Tá(¢ÓÛ´ò2ó,áº,r¸ÖkÙy,º,ª§ÐcÙ,Û,X­5~Êkµjaf?¦/7Ã`Fjrña.Ó·;Â/]M,Á,ßÞD^d_î-ä·Qt3éÚ?¼
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,41abe60bf2487366abcebc40,;WjÛÖå^£ñó{I*º õ¼Þ/O,ëxd,øÌ$:í,,ô!r7`,Î,ÜeÀMÿ.¤þsç°<æ_^¸Y­7é÷B¼>¢?/Ø5,,éðSÜ æJ`ºùD3öTwHAÏ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,41abe60bf2487366abcebc40,;WjÛÖå^£ñó{I*º,ëxd,øÌ$:í,,ô!r7`,Î,ÜeÀMÿ.¤þsç°<æ_^¸Y­7é÷B¼>¢?/Ø5,,éðSÜ æJ`ºùD3öTwHAÏ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d8228b78fffa1ca515ce18df,ñÿÁéøû&ó;ÙÁãgfv6¶»×(~',sÜ,âUå=¶¯@Ô,½,pF>Òò±,Þ0,Ó~lfgôNhÕð~æÑJvPÙb+|]P¿Ó`Â4¶8QïÞéç,Y&,¨Ì;Ù'{ù­Ç?Uàî0Ûbs\Z_âØb
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,10dd977f7c90307a5c980f6d,/¾T®q;úÛ+Ì¶§/ßÂÅ®¹Ë¼¡,Öêí,ûñÍ@,èc,§*øI¯,ÏÉ,\ùQD~Àd¹ÞhUnN-ßöN$=·J·Ñ8JpøB,}¾,"¼Q«""iiûëªògÙûbeÛ­? "
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,19aac813aeb52290be724c08,"ÚeÞ:þ}ÍP¹~D3ß,æ2øj!",cà,¾ÅÉªK,&, àÇd¨,d?,à¶ßì¡s­wÚNþÄÏ{ø9[Em´Øf,úó,"b¨ þ­a""UEP=8ÇY;ÛGýÃþ"
@@ -18990,45 +18990,45 @@ data_captura,conjunto,arquivo_origem,registro_hash,cod_indicador,compl_transacao
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,3f4962684130571295a06015,ÃÎÀñ¦©Óã¿I°¿¬¦?îw,Yöc,FÈFºtì,;,"M,Õî¦",Î,Æ×>Ò²$ÐùøGú/Ø95í»oÓÀüIÌp]J@Y,D,"¤$Nò' -u­""÷ÂËiñØ`Fµz"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,14a5f2221d8eb961bc24869f,9¶_ÃOA±³V)>U½$ºÍ]§,ðÅ,÷añéÔ;,/ë,!R·½Ð,æç,+[jf¬Q{üÃigÐ°Q|WZÌ­½6{!_Ý,;±,6ÀW¤RïÄïÅÑÉYÀ+F?ø]E!]
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,834e3b0878bf21c3e2ec757d,}/Ì~£Ñj[$ÎÊvnëi)ÿ7Pai,K£V,sòêÕ-ú#,Þ¤,ÓI§x?,½#,}0¨é¸¸Ol6ÁÄâ¨¾Ëqu£É1`yô! |7!cþ,¦ý,"""\@w¯K¼+GÍ¡0Þ+¿:tweènP"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,644efc5b4b89e9059989d983,$8þfÁC\¦ÆÛ»÷¢äj,Àu,1Ú4¸,4E,p½ ×¸,ÿÜ,äûïG0ßþ@eï*oª>.ú(Äúxþ0Õoß÷'àO,®,à8@lLºm0¶¹tP¥þ0ýÇ^9
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b61c296f9eb86d57f943ec93,jú£ãË[IkÛ'UªYK¤)`ÆIù0,2_,b_ÅÓÃÈ,",Í",7Ì;N,$È,7]:ÍÐCcg»z¥Ï7ñ¨	3Ê)[UúzSÔVÉ¼o,M,­?×û _ÜÚ'ÝÜ¿rWÊª[
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,f12e8274acd490a1dcde27ee,÷¯Ï'ÝUç­N>¯Ïó}óYW0hp,©,Î©ÁÝ{ï,g?,+bL,ë,"gtC4Ø6uÑ´""éËJQ¬ »Û+Wq··[ö0ï",û},<øèº¾1Nöæ<.wÐ'qsñº~
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,a15982e22237d54cfdb72e0b,ÙÉ#ß¬ LTøItCÕa`¼ª|¾PË,",Ð}",d.ZÑ÷},%,µ3dl|¡,w,¸þ-Íû¸wý3]èÌ|oc8¡(|ÕÅçC ªúÒç¯W,ññ,)d=|¬TïAÏÎ R_ÄV+Ï ³Í
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b901795a8c206b6a4825ece4,éQåo\ò7¢Àäj>aã·ä([Ñ,, ­Í!{oÏÛ,¸z,­§´Ú,£,?±-³6`Öå¬Áv½0ìñ^Ø	©î>¡7mt.¡,ÈÛ,}Dwÿ¶7äCÏa¤!áÓü	ß
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,644efc5b4b89e9059989d983,$8þfÁC\¦ÆÛ»÷¢äj,Àu,1Ú4¸,4E,p½,ÿÜ,äûïG0ßþ@eï*oª>.ú(Äúxþ0Õoß÷'àO,®,à8@lLºm0¶¹tP¥þ0ýÇ^9
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b61c296f9eb86d57f943ec93,jú£ãË[IkÛ'UªYK¤)`ÆIù0,2_,b_ÅÓÃÈ,",Í",7Ì;N,$È,7]:ÍÐCcg»z¥Ï7ñ¨	3Ê)[UúzSÔVÉ¼o,M,­?×û
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,f12e8274acd490a1dcde27ee,÷¯Ï'ÝUç­N>¯Ïó}óYW0hp,©,Î©ÁÝ{ï,g?,+bL,ë,"gtC4Ø6uÑ´""éËJQ¬",û},<øèº¾1Nöæ<.wÐ'qsñº~
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,a15982e22237d54cfdb72e0b,ÙÉ#ß¬ LTøItCÕa`¼ª|¾PË,",Ð}",d.ZÑ÷},%,µ3dl|¡,w,¸þ-Íû¸wý3]èÌ|oc8¡(|ÕÅçC ªúÒç¯W,ññ,)d=|¬TïAÏÎ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b901795a8c206b6a4825ece4,éQåo\ò7¢Àäj>aã·ä([Ñ,,,¸z,­§´Ú,£,?±-³6`Öå¬Áv½0ìñ^Ø	©î>¡7mt.¡,ÈÛ,}Dwÿ¶7äCÏa¤!áÓü	ß
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,1592fa267a2ad3d9570ed2d0,ÿ·èVÚ¾Zðßÿñÿ(þÇÿ/ñÿÌ,ð_p,¡vü_¥,²4,ø~\',ó,ê'Éä9|Äº¼ÆøpUOrS» yô×7^N68°ý	ÐM,ò?,Éÿ.ú /ÃøìÇ¿ÿÑÿMôAk%
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,4bdf6205c9a55011107d6f85,"LJn·ãyÊ}""º©g*¾uw	WVæ",÷}O,j1ÛÉ»,Û§,Ó0-±',,Ë%m1ËFÞ4 [|\3A¹è¹´×ék±<úFD£Ïà,Îw,]²öÑÍ©%'¶¥¤*IàªW=%ûe
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,566907995f4bb1a973b48573,&)?ÿæíùJÂOrÝÝl6µßõÄá¶;,h=,"È¢þ,ÊÏ",?å,' ­§ÿ,sG,ß@Îú8NAÍJàÙ}¤f£KÝÓ5ô3Äû5u²ØÏv,Ú,)ç¶Àê<úVN{ð~ê]ºÛORG;^S
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,566907995f4bb1a973b48573,&)?ÿæíùJÂOrÝÝl6µßõÄá¶;,h=,"È¢þ,ÊÏ",?å,',sG,ß@Îú8NAÍJàÙ}¤f£KÝÓ5ô3Äû5u²ØÏv,Ú,)ç¶Àê<úVN{ð~ê]ºÛORG;^S
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,26182ed3c433018420d28b85,e+Ú2¿ÑÞKZó¤ØÍ.Åº1¯¨,\I,r¢Ú¡*ÒL,Ð,µøÍÁb,],"Ä8rõ©Â »ÔL³õµÉÇ,nÈc%^m+ó",I,"HhkG/zn""ßâîfñXFNÙdæ0U"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,f5af6f3f8d617a0b0ce38ae8,"M¼«¦r5~Lå|Á|""G}]eF",/4/,Q¥Óºmuà7,×V,¤DÞ;,ðÔ,~8!P*ºl)¢Ö2EPÙ¥KÑÑPï@³Lab.Û,[¹,ÞÕòTåXº\§Î*5æ*±ËmúÉB¼
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,61bbc56d2a7005a8f8162b48,»håSéyÆ|È]3À|x¨z÷É_§,²¨X,¢ÀOxlú,´ñ,µãzË<,¿C,ÙÌßR~U3ö®ÛQízÞÁÙæÃÔw­ù÷gQ¬ÂI,Îf,å;½D#åjC`Úm2jî6T['U;Æ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,92409d411ead0252d94e538c,%æÈçØ~ÎÕ¯kò9éÿ&=`óÂÐ,lZË,ÉÜ q§{+,çÔ,£=üý,ä,",ë1ÍxÈFÐlGÞ]ah°î¼ e¢ÿù}OlLX­-",#,mlNiæÒ vy°ØäK²c©9§­Bº
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,f9f9a532d9f127e7983b07b2,(me9srÔó°ÉÕh´ò:4!u!P,N£,TòR~ÕÇ,|y,"§³""á)_",6,zóhtC1©GmpQGôuô^dÄ­»<G­Ny ¼k,,UvõF0¯K0[zÐÛaZîè*Ñ×|¤
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,af86ca87daf4bc69e28eb00d,mîéï_Î©YåTÌù²æý0,[Nu,¶ä¦|¹,G,.¶q\´Â,­F,Ó1ä|ÒçÀWsÔÓ`CÇòL¯cøÔ¹´ÕÁW7ä»ÊJ,ÅM,í®÷â¢ÞûR½Ò§ë ß²ã
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,af86ca87daf4bc69e28eb00d,mîéï_Î©YåTÌù²æý0,[Nu,¶ä¦|¹,G,.¶q\´Â,­F,Ó1ä|ÒçÀWsÔÓ`CÇòL¯cøÔ¹´ÕÁW7ä»ÊJ,ÅM,í®÷â¢ÞûR½Ò§ë
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,aaa3769c1797a6ca973e3f1e,"¤éÑ³¤ÀÖ ýËìø,©R¥4Ûo¥",Xôt,"Ý!M/Û,¹Ë",Àv,~ô	ÐE,äW,ôiÀêÙR~µ»í_©«Á²ª­Ë6¾cr Àx9~¢£ÇøÅ,¤,"ü,»[ÿB5åÇ»÷v+u;6K·+z¡"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,051eeffea87c6983e783dd61,®°K© XÂYXRi*Ùì¯Âhï5LO,»5J,®Áó><),²³,5yôE`,"o,","§g´|¬²yr~î¶<þæ´""kÂ]ÚEñç©Û<y",¸À,#0xZÁë¨§Äbª¬åì¡Éé
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,12cd92bf3defaa41cd0c24af,_NÅÝJÐt÷3YKQhk7Qá=UF,¶(9,AÏIÍÝ,BÅ,VÙÇE,I·,åZ is?ãü]ûà	'\Ýú>e}¤où*,©z,"·ø^b}Ð·<Wp""§ë-/ª^ r9"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,051eeffea87c6983e783dd61,®°K©,»5J,®Áó><),²³,5yôE`,"o,","§g´|¬²yr~î¶<þæ´""kÂ]ÚEñç©Û<y",¸À,#0xZÁë¨§Äbª¬åì¡Éé
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,12cd92bf3defaa41cd0c24af,_NÅÝJÐt÷3YKQhk7Qá=UF,¶(9,AÏIÍÝ,BÅ,VÙÇE,I·,åZ is?ãü]ûà	'\Ýú>e}¤où*,©z,"·ø^b}Ð·<Wp""§ë-/ª^"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,71d28989abac654010da682c,êÇç¨o*½Bë²}¾M¥yòyþõ,ù,>ù¡wpW,G,"6""J",H×,Õé?{7êgçÔÖÖ÷\¢³ÇÈÙL{Ô	ª$ë4,°I,IaVN]ìDm­¯¶6¬­Eº.Ýk
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,03c2ae2c22158b8b34641c46,È9;3úf*i½¯³n 55¦Ï,pÊÎ,Y @49,Ñ,À<A]&m,,Û}ä®Ìj0ù¾'#4ìw¥HßiN¡	÷-.piÿ½,h,"Hg'Ä¥)@""ó`	Õkgµ]vÞèÛý"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,66908c0b3fdb16498ff7e584,4FÙÉ×öÅÇ7Ê¦u^»Û5Î*,èM&,qÖëã,È,Ñü¢iüÁ,",ï",ÛGË 2!Èe6ï¡­} ¼Ø»Öí*Kðìo~­Î,ë,$¶[	vºl'À£{ú*U$mVºn
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,18083c32ab00c6f99e7295cb,?ÒM]u>`{Ò6þù9yÚð#¡,m0,eü§÷t<ê¤,´,hkQzä&,f,"*;6OQlËN&×,0!©½Ü¦§3l)Ùü¹¾ÆÎ",Ò, ^4VZ¥¢$*6OS·nËI¦Õ´·³
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,03c2ae2c22158b8b34641c46,È9;3úf*i½¯³n 55¦Ï,pÊÎ,Y,Ñ,À<A]&m,,Û}ä®Ìj0ù¾'#4ìw¥HßiN¡	÷-.piÿ½,h,"Hg'Ä¥)@""ó`	Õkgµ]vÞèÛý"
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,66908c0b3fdb16498ff7e584,4FÙÉ×öÅÇ7Ê¦u^»Û5Î*,èM&,qÖëã,È,Ñü¢iüÁ,",ï",ÛGË,ë,$¶[	vºl'À£{ú*U$mVºn
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,18083c32ab00c6f99e7295cb,?ÒM]u>`{Ò6þù9yÚð#¡,m0,eü§÷t<ê¤,´,hkQzä&,f,"*;6OQlËN&×,0!©½Ü¦§3l)Ùü¹¾ÆÎ",Ò,
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d562f5babd91eb2625aca17a,OùY¡w¶Öÿ[nýÂz8º.&t¬	$,ýü?,Æa5ÚL,kî,IÒA,)d,ä@rÐ±i­ÛÑÓ¿¸ö32.-¤9ÏVQÁ7ó'JZ,0ü,"°´#¶~yø·b,;#ïî0²Ø±+}d"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,4a5cec796513ee89e5cbb40e,   Á@  H$Á   H(,$P,LL$HT,,L$T, ,  H0PP   Á   H8   P ,H,"Á@  HÁ H,Á   H4Á"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,76e0d0b6416560f8a414c438,  Ã_^[Ãfþ	|8î  G@,G`W,·öÿÿÄ,Ã,3ÀW ,ûB, W#ÐQ2  èlöÿÿÄ_Ã^[ÃSUVW|$,Pè,æÿÿ  3ÒÎæÁéIÆÓæ
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,8b96e697eb96ad46df11b11e,"][Ãæÿÿ  ÞÑëKûw,3Òæ",ÿÄ,þ}¿Æ,_^,Qè öÿ,õÿ,ÿÄÅ_^][Ão@Wjåÿ   è¢õÿÿO@3À,f,ûB ÆËêW@WÓæ#êSîè½
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b78052b608fd9af92cd618d5,ø;Ø|»Ft$L$ð+Èt$,F,ÇèC+,ÂÑ,T$(),,                                    ,,L$u[]_¸   ^Ã
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c40bbbb83bf51443bc0e0130,                         ,   ,        ,  ,  ,  ,                                    ,  ,                         
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7cbbd2c74d2a655cc27ac869,                         ,78,(828î8  ,  ,0Q6ù66,  ,                                    ,8,                         
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,4a5cec796513ee89e5cbb40e,,$P,LL$HT,,L$T,,,H,Á@
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,76e0d0b6416560f8a414c438,,G`W,·öÿÿÄ,Ã,3ÀW ,ûB,,Pè,æÿÿ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,8b96e697eb96ad46df11b11e,][Ãæÿÿ,ÿÄ,þ}¿Æ,_^,Qè,õÿ,ÿÄÅ_^][Ão@Wjåÿ,f,ûB
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,b78052b608fd9af92cd618d5,ø;Ø|»Ft$L$ð+Èt$,F,ÇèC+,ÂÑ,T$(),,,,L$u[]_¸
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c40bbbb83bf51443bc0e0130,,,,,,,,,
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,7cbbd2c74d2a655cc27ac869,,78,(828î8,,0Q6ù66,,,8,
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,13ee7cec6f6ea020eb535454,È2VkÆM¹HnýÐÿâki»,©ïÿ,$]jÈ6½k¯,DÜ,"½Òå""4",ÿù,?Æ_ÿ·pyk!UK¿W÷|÷þñ__¿Ü¸­ì±äþoü,¾,½}|úôþ?VÿüïíôO-äÐö-.ÿüé
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,ffc165bfe48b7a32454ac63f,Ú¸SªtÜºÿ#Í|?¥Êµq§Té¸u;?á,Rå,gõþ¹f¾,Rå,×RJhh´,-,þÑLûqJkãN©rÁ}~zøfâæBÁRåÚ¸Sª|y¸,íÛ,ji}ýh´øW;N©Bp=o)î*ï^ù
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,3481b13e546778570c3fcd78,§ÊûOoß<3ÄJ)ýßøUâ~O«,om,"áäÖ""\¾ÔG",q¿,g½*!î),í¸,÷W|v'·ãà³;¹µ/¸UùÚ³#c8¹µ×Û9Á¥UuW{,Ñ,{E¸¶ªn%M¬qùØn_UçãêNV'ÃÉ­
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,58dd12f6f7e50df13fe7f1b5,÷öZÕÕeu.W×ÕÈûZu}àöeu,áòº,w©¬[,û,wA_¯,äÖ,þÄyÛ¦ÌpëTqqôÙÜÚ_¸·×ÉÌ[KqøÙ­Såó·,:,.®t'àN©ò§Bè+Ïî@ÕÜZ£íî
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,736d4edbf4e9177d1edbef38,[;qæÀ/ä´Guk!V'©2pîT ®NR,ë«,#8IÛP,©,º!.ª[{,A{,#1uk® ]NQÝÚsí¸ºuªØ8ZÝ:UÜA;ÍLuk!,M³,â`u*çÚ#\YV·á2iW·vâÌ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,736d4edbf4e9177d1edbef38,[;qæÀ/ä´Guk!V'©2pîT,ë«,#8IÛP,©,º!.ª[{,A{,#1uk® ]NQÝÚsí¸ºuªØ8ZÝ:UÜA;ÍLuk!,M³,â`u*çÚ#\YV·á2iW·vâÌ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,35d5df236d2d1b03a31ea939,ÁºµçXAç«duk)e¦ºµg,©[,väÖfuk,!.,³ºµQ,V,·NDå¬ní×{sÙb¬p]þY¶P·ââp*îÎ©ö,;p,}3W©rEÜ*U?Ä NÝZcíNÝÚsC
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0f6e463056413ff380797645,Åín*>¿ëTÇ¢euknCû,>$,.uk!V·J,_,µ;ukÎ,BE, ukV'©2q®ÐÐð¢n-ÃUtÐPQ·vàl	¡¢MU,°,ºµ?~	ÆPÑù*EÝZ+là§níÀÙ
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0f6e463056413ff380797645,Åín*>¿ëTÇ¢euknCû,>$,.uk!V·J,_,µ;ukÎ,BE,,°,ºµ?~	ÆPÑù*EÝZ+là§níÀÙ
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,2579353c4498cce9f37db509,ÊÀ¹vZ¸µ«·vâl¥°¢­UÜZ,«¥5,c·âöÄ,¤,jUÜÚ,¶R,H«[§£Ïn*¶R3SÜZ£Ïn*¶RGbâÖBÜÎVI,t,k;[ûsB¶¼[Kq¬Ý[;q
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,3c9ed61ff589e38c51637ddc,¦n-Ã54ðkêÖ¿LÏªS·âÐÀ¯©[,µ,¤ÊíÍ²L,\£,.¢3©º,á,Øæ¦níÄÙËôðÍTa8ØîÔ­8½ëTñçÄÓÞÔ,,;qþ2=Juk!M06ukÎ_¦G&US·
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,25e3605fe5704dad8ffffd11,µçX®hh¤n-Ã¦¥©[;pvD«ÓT,tÊ,¦n-Ã±£Å,º,¬:MÏ`,Ä,ÎÆiêÖ2\aßwêÖÝeö}§n-ÄÁg·N»bÙ*Ë,è>,A8Z¦Êg°E:%6¯¢n-Ã1/º©[;qn
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d4eece27b8c8dc9b661bc687,"®eÜ""U~ $ ûïºs·¬ÎW,Pu+",Kl,k $4VÝ,"""U",×y¬ÜZ,Kp,"ðÍ\¹µ?@Âö,+·àØðcåÖþ 	}vëTñ}XÝ:",½r,"·öHhuT!8ZÝ""U~ $ «["
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d4eece27b8c8dc9b661bc687,"®eÜ""U~",Kl,k,"""U",×y¬ÜZ,Kp,"ðÍ\¹µ?@Âö,+·àØðcåÖþ",½r,"·öHhuT!8ZÝ""U~"
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,93364e4f42f546888b9bebf6,b[¬ºqüØª:7´Õ­}~O®cØÐ,µç,03Õ­E8üì,Ö©,w £Vº,{Y,ÝÚs; Ñ83«[Ëp}à$UÎíð)©q¤JV·v,J,eñYÝZC'!duk'Î¤¢ÕIª \<Ðu
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,aee418c2736a42c1e140ce31,Ç¯ª[;pî°vgzLU·áØ¹µUÝÚ3,çn,taAU·á,:,×ØDºµ,à,©níÀ¹öcüÕÿå[§Û÷Âª[§;hßtè}U·á,ªÚ,µÇÆ2SÝZÛÙ­UÝÚ3§¾q»S·á
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d4489e1fa79e05812d063c17,ùZuèÇT·áj&ÅêÖ^pöUêXª,©Âp,àV©òùæ¿,î,¯áJ­',Á­,Rå9êPCP·áúM·JoðÐKÂ¡n-ÀUº v¨[û,ý,¨[Ëpý=[¥}Ub)ù(·JëÎ
@@ -19057,5 +19057,133 @@ data_captura,conjunto,arquivo_origem,registro_hash,cod_indicador,compl_transacao
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,0c25d39164e7df81f1398415,8õMúÖNÝx¡T4¤o-Å¡Öô­=q,kO,aIhÜIßZ,+è,¸\Ñ)},q¬,¥ÿ&}k¿>~üè?´=± ©qìs¡ô­=qîGXô­¥8,Ûx,nã8î¤o-ÄÁq'}kOÛx¡4víâT±
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,46c51e97e491e5b96e8a9bd1,8´¸JTÝ£û¹Ý¸µGnCÜÚ,ât,í3#ºV,T,:{·,C,y[{âÌ	W§C¯$¸µßîý£4rÉhCÜ!n-Ãe,'n,³?²kw[KqhûÃ!nís¿½Òk§
 2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,d1fc4c60d71d8f7f3090158e,®Ú¯¸µ3SÜÚçªM¬Mî!n-ÄU,[m¢,NÅ­,=q,ÃÑ;3N,ÊÀ,Ù}°ÇZqk)½[{âìÎ?»v*G6ï·ùü¦Õù,×.,"´uå·öûÝ¤5ABûïqkn,ª¤"
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,952f905e6b51b2c2d64e08b0,Qu Ç~LIsÛJ¬ì9SÜZ#ÛZ,ÞÍÇ,TÝVb%ç,n,ý*G,cã,NÜÚç¶XÉ~óÄ­¥8Òô¾%qkÜ?¾ñ°I+ùLß¸,£F,·vâì¶´:Ic×NÜÚç¶ 8I
-2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c14c7c784fe93eeafc785941,·âØ)níÄ¹GØÐq'n-Å±q'níÄ¹,Pf,pö6i%[W,Z,-[·ã,I,CûÍ[·vâÜ¿£evgJª0ÜÂÆ¸µ'Î|ð;úqI'©,[;,GØ¤.1\* «Tùòö)Û~Cb 8
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,952f905e6b51b2c2d64e08b0,Qu,ÞÍÇ,TÝVb%ç,n,ý*G,cã,NÜÚç¶XÉ~óÄ­¥8Òô¾%qkÜ?¾ñ°I+ùLß¸,£F,·vâì¶´:Ic×NÜÚç¶ 8I
+2026-12-02,b3_indicadores_economicos_fwf,ID261201.ex_,c14c7c784fe93eeafc785941,·âØ)níÄ¹GØÐq'n-Å±q'níÄ¹,Pf,pö6i%[W,Z,-[·ã,I,CûÍ[·vâÜ¿£evgJª0ÜÂÆ¸µ'Î|ð;úqI'©,[;,GØ¤.1\*
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,90392e06a58482a665b1b152,   @                   ,  , ÿÿ     ,  ,MZ¡  ,  ,                                    ,  ,                       
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8623fb1342cd9e3d03552388,     @             ,  Ð,       ,  ,   ,  ,                         ÄO d ,  ,         P    Uz    
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e4ab6f4b8c956c784cfc834a, tV V V °V ÊV äV," ""W",W ÜW ,bV,"V ""V",bW, W W W ¶W     úT     T lT, , üV ÊW tW 4W FW VW 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,bcdea266ae864c3830f66dd4,,,,,,,,,
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,0d1019b5bc81e80105652929,,,,,,,,,
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,98b0d9d1005bf388621388f9,,,,,,,,,
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3d9b0c5de1a901c9fd523a93,ê62Ð±úEPI·Xuý·îé¨:¨P-,H%^,¿;9[]Z5,sw,i:^Kþe,},Ðx§¨ÚZÙÖ*ê¤ROìBq¼³%ÂÝ=ÊúA9_ù1,-!,3´mZn ~GºT>Nð-]
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b7d879fd89808c8f0274457d,EE50 P     (8PX 70, ,  ,E,í@   ,xx,x          ( n u l l )   ,  ,0WP        `h````  ppx
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e6311d40a703e24e6368e91c,ram name unknown>  ÿÿÿÿ~$,m:, ... <pr,og,Progra,ÿE,",A I,A GetLastActivePopup  GetActive",  ,A $A     ÿÿÿÿÖ+A Ú+A ÿÿÿ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,62decb11a10739f4273c969f,      ºT ¨T ÈT ÜT    ,   ,        ,  ,U TA,8R, LR jR R R  R ¬R ¸R ÆR ÖR,  , ¤Q ÞQ îQ  R R *R 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e4ab6f4b8c956c784cfc834a, tV V V °V ÊV äV," ""W",W ÜW ,bV,"V ""V",bW, W W W ¶W     úT     T lT, , üV ÊW tW 4W FW VW 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,21ee9b887fc7b79877fe2e43,\ DeviceIoControl uGetVe,leA,ributesA,  ,GetFi,te,sA  ÊLocalFileTimeToFileTime _ DosD,tt,rsionExA hSetFileAttribu
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,5f3802ae78ddbdcbf8c8a8d3,"EL32.dll  ¬wsprintfA , C",cal,nfoA  KE,RN,GetLo,rB,uffA  USER32.dll  zRegQueryValueA  ,eI,harToOemBuffA  ÏOemToCha
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,5340a00fce6e585ceecc1d44,SetConsoleMode  ë GetCons,ons,eInputA ,P,ReadC,  ,                                    ,ol,oleMode                  
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7f0630621330e81a980fae01,"m e     P K W A R E ,   I", m ,a n y N ,a ,  C o,s ,c r i p t i o n     P K U N Z I P C ,p ," n c   l ""  F i l e D e "
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,40e72a6add5f2b534ef8cf12,i l e n a m e   P K U n z, i ,i n a l ,F ,  O r,o ,d u c t N a m e     P K S F X ®   C ,g , i p . e x e   H   P r 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7171d8c2c90daeacff4f1ade,"r s i o n   4 ,   0 ,   0", o ,u c t V ,e ,  P r,i ,l e I n f o     $    T r a n s l a ,d ," ,   0     D    V a r F "
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7cd0da5c289f905dc4444fde,"      ` ""-  í|	\SG·øa ",  ," D3""8", ,  Xô ,oÂ,¦µ¸Ûºa]kµân­¶îUëB­mmë[UÜÒV­ö³vQ[ÿ, c,";u½*(Ê¸¡h""AV¬ääÞx"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,446d8c68539bb49109a9cdd8,Ü3¸	u&É#²òTÖO©FNc2,[ñE,ÐÁJEeÓñ,bo,AËZú4_,,ÉHè%«økJ=:Qs%£ÎÁã`xh$¥fõQ,ê¾,Ò|ÓçÍè¹dõûGÿQõën»çÊPÆ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,537b408ac1ec77017b1b2788,þÕ§>Së½àÈO_ë)nÛw´ùñá,çm«,¥Yü¥§Ì,Þ,xzï­,Ñ,`ò¡|°û)AUÝ»×sÊò98&0ÏÉ9L¥Óâ1,z5,Ü	·äU}Ø¾ÿÑ;[V6ôvïÚçÝ¯z´
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e74d1f9305dccfc1e3075653,~ZdR1ÝÖÑH(¬QgPÕù,ÂÓã,ª^ýéti,N],"á,*f",-£,Ò	Ë&£ÎW1y´&´¡Å}{® RUHk(^W¾°î5\,L4,(1VÖXë¼@i½%«4L¥rÚ<
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e6fa3e4bad76c5f28a9ca860,áÌq*$ØjÃl(çXNCÄ±6Å,·Ì,Gl3c	¶Z,B?,á*,bG,Z¨¡Ê¨²Ús±*£ÒÔã£cÕdù/ÌOÆÄ°&,dÌ,?¿>­OY 5°A¥ë­ßDt±±@q
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f6a9a88f882938f55166f0ea,ÿ çüóZHsükmò<-êO«£¡^,DÞ,^= û@¢ßÈ,ü,¹þ,5_,¿q{×9³VÓ#7wê°ýÕw<Þ^|à>m6ãß,þr,ÓÒéÂ¬óqßvÈ¼=øÆScnnÌ¬_ÚT
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,0b58fc3db274b19083c81c3b,òö·iÆÏ=ýÀî^å±×ÿn®Ôd½,ØôÓ, .l}$11,yÚ,ú¹uyg,£®,ì¾¼4©ézJáÍ=n5§¬Ûo{ß·üÎ©§Û¶n],«ò,ÞÑt¢#Àæö¹·óí×=ZþÉÏ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2f50f1b7c47b5c0114041d51,Ìè:f(Ú$¼ÇT$áì%6jDWÿ,"1""",1_8gßô`,Ç,-dæãc,æM,"Fe¤%TÇrÄÊDQÏ%""×²^ÂuFÕ$ÛWQ^¯Ñ",Ñ,E1_eÄÇr(.ByP¼ ÇT:ò^Û
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e6c318864719ab2e4d0274f8,/§Ô()Q-R£ÎV3ÑÄp0,É%s,ï|²³/,,",û",Âþ,ZiE]h­¶­ëëVsu3k2âT¸ZÂ<AaÛK,=Â,ÿ&=ehj%\hµºîø+ÍE&& 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,1ba015bd44e3173e73720939,<#©Ux[7 Ü¢L ðí|£y,N ,Ý×5tü,¡,=g}õö,Ö,X*¹9-®ºðZ¼ÁÅêQóãm`p©pOÄCÃÉù&1,&U,",:U¹1gÒé(·e]vz ¹£Ñ]"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,29b324bf3e736c0bc31cb02e,¬Ýs¹¤ÃísæO/	HÚív`Â¶,y¿,ô\§¾½fæ,Ýð,u{û#z,Ô×,ÎV·ù×õ+ú¡»ÎþòÅ´3S-Õ5¯ÜX )}óôÎô©Y,5,.A{~ßþP¹Æû£ö¨­cãÇíýùªìà
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,823cc0f96a15d0c0285fb5e0,+Ño¬±ÈÓüÀ.X0()Vªè,E¿,¥ ³ýÞÕ,J0,ýæCÅP0,ß,"ØÁë}Á,CµIA0:LrÕ+¸Âë MÜ°)]",BX,Ã¥àáøàG^/x: ¼ÖºâðÄ>
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,927ae187374d2ab7bb08cee2,  Kº  ¼|TÅÕ?|7ÙÝlMvÑ ,ÿD, 0    ,  ,æÿ@q,î³,"O«÷±$.½ËÚªØjk)µô©mi«EcB,¥Jyü","3""","QÈ?ùc@²lAØM¬7,ÙeE­"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8418d8fc712d068f8819eb1e,õXY6Ö®qÀ?ÙqàëÁJÊÂÎ´6¥@,É>Ã,ÓþWawê,Ý,¿T ó<,¢Ø,_øMñesgû¬î!S8¥)»	hTÛË1j´i,Hi,mBwùò§ú:ð]â èG­	v
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b8afc8d324435d78e0c7dc68,Oò_¶ËÝçê<:©.Pîµ@Re,ïs¯,"µf¡UF_Ì""",fV,'\^§xµ,Aè,"ù\ÉMPrXuVÏ#,=ÁI=»FNZ±¤kN¡'³lq³",÷á,fþF©¡~ím/ÑBbì¶ÕåÜÄ´±6
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3238d0f7e437883dafa46d0f,ÆÐ´m'º¬J[;µÞùRA¼AõV+ÞåE,yÆ,"""i´%",_Ì,wm#çî],Ïñ,Èá¯ôn+6z(¿)¶*µ6n¬¥^páò8¥&êÑ«xm,`Y,Ð6òq÷IÙòn%òîvþ0®ô¤»
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,80f61ca3e77b406e16e6cb9a,DL8­3áÄ0NL¸~ÁÍ1Árç,½©Á,0!]þý/,2a,ç­îâó,8=,ÌåñÏ3^±)RÔ>wÐpz	4ÿöÓpæL,É,0aéH&6ALØýØ¿aÂO3áô%L
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,ac07f6f8c4c5182856d20e48,`(=Å'î4qGÃ£Ô­eÏÚ»T,ã-,Y4 Öoëó,,ËÍ¹Ø,ä,â|w·þfUÂ-'GI×¹vrÃÏBeË];}éÏµ³2ü],Õ½,"/gNÒ¦<@¦¥f)^_¢zcû""ºä"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7f06a34eda8fbfaba81ce0aa,ãi;O¹QÂ-¥s+OùÚÝ¹§òtO,	½,­p5©t~§,;x,·óÇÓ,D,ç¢m4¦¢­|h.¥+ÓjÃEBûx£3ÓÇ¾ÿ®ò;2Ë¯,º,"à)5²íaFS°0¢Ô²,íÒX´Î"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,95bfa666e7e285a327fc8d8a,ºpB=ªèîÏß1Ëïs_Æ\üCîÑØ,ïÅ,|?&£µ,Ú,U°ÆÃ§,,ù´YGóå/3*¥iaáTY ó=Å!iÚ¥ÀkÕ%\,·%,1qQïi Jv3Õ	ïÉÊÂI¥b
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c0aa7049817a4af7d17b507d,#EÛUõ±ßPÔ ­)kÏÄ=gÑÔ,Hº/,¯Ð$gÜ3,¾,{7Ý,Ã÷,ïOòNk]kÍâ±gÂý@;=µÊhr­Éþ¸ó¡,ÂÖ,öùqôû.ß>Ù½^ÒµBb<6µº}
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,6d54347d81c89d1ad5f9b243,"""edODIs¦èÍ½¤£¥qÚèÕh¯""",zgq,£(JMè,HÌ,E'Hö,¯t,¯SGÂköFuxË­=éiÑ+4mìüV/we¨',:2,«8;*H%Þ]ý¢ì°%²éc\I©p
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,4d8513986844b24002c8e9c1,ãª.ÖùÕÕf÷5ÒZm£YÛPÄîº?,WØ,MäâÂ~õN,H¿,vUâmQ,O¨,|sÝ£¤+´ë K³ÒtÔqb	Ñ¥ßõ$ýq¶.#Úø,[O,"¥{ªµëP]k2ZÛ`cué7³á""§ ©Ix"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f555fe3aae589cb19656c9b4,"½Uê×Â,'ÇÞnÛAw¢éJ;9%ÿ",ËÔë,Ñ\90=xà,[@,V`G1,°\,w Ní´õæªC*x4ñXùê+ì£°ÃÍÐAv,Ð³,bmôBÏóK» HAa-Ã}ºBÅ[Ä 
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,863e75774e47aa728c3ea2c3,$.OîCí`ÜôaP@ Q÷.7,h[,Ø-´Òó¯Ó,2,ÌÂèç,>Ó,ë9¡×óÿ0??ýð6yËjÑCD/è·Ë#NÜ5,+ù,Þ²¯@ß_è×ºÐ	÷M)ÆQÚo
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,cf73ac3d486b4add2a4ce2b4,V¢7U¼7Íj~µXyH¿jIQîÃ,ÇI5,¼ûv¥ª½,Ùl,f>¿|,~N,Åö3ñ/òfÈ.!XD»â| bÏÏçã²s.ÖIùp,SÌ,"q,ºFÁ³5Ð=O´c¤Ò£"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f6e9dcacda3500cd89c4bc14,vlIH×vTgvø2:)z.~yÊ«SþØý,ÁxÃ,õÝ8@òÏ,"7""",Ldtí¸,Ù,ÌrÐ§m;&üèpÇXþ ÷3ÃyÞL¯`,ã+,-óå	¿Sþ'§ñ_bvyìÖWÚQ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7d50435c95904aeaabf23a06,ôñ$uõ<n)'^Ó]Ýr1$µäÅöØ,ÀSq,"7,!»w@",QÅ,Zâ5ð,,G5G¨Xå#f­fPz»¡ôäÌ¥z¹k^ÁÍ·k%­ê+,2¦,áý·Äç·I<*ñ[`{]zòÂYÚM
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,718c802dcb56f2743b143b6f,Þç1-ôã@ÑÁð$YÞ_Ä¬¨,"ý,Ð",¥çé%ú¬,,·á¹ü`6,Fü,ÿ'?n¿SðàV¹jV£zwQ£ê+jtÿqcúGÇr÷ì,,¹yð¹j_[)ôàÿeüÿÿøÏ%c
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,9e6aa3b737dbdf2e5e364cef,k:VF½VÛ2l${Ôm|óÿý,"|""î",ù;Ñêc«oâ,Ç¿,wÛÈn,x<,">?gy!®æõSì{ÿ×ÂjÑV]-eá,..e5",¡,P¥<ûûk2å|brö¿ì¿@àí
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,55d8fe4a273fa65429b0a44b,Ö%­ÿ¼ýklñZ	ÒÇþþ4}éÑQ?\,Ñû,ÙødC=W,"ñ,",!þÂ­,áñ,"o	""®þmþÙS@K¤ bßröuZñæÒ5#+ 4þí$¶",=,eÿX¿áìá1ë*ÖB=zé|òO
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,bf2b0f4cb8d551f12adc962e,ÍP3A\rD½¶pPóevSêµ#öX,s©æ,£AîÀÁÙ,Ç&,@<,°ÿ,»4NäBå×&ôuLN&5ð«ä[F7mpE6:ög,óó,²ú=6·×é¸?Î§§¬KÅäÁ|¼+o
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,6b2bd6f6fd8957c3dbba4f1a,ë.ÇâjxFØâPñãÌ¾ªJ0Ð/Ê,jÒ,3 _?`Öî,Un,ôkÇ³ñ,¹,"ÇØ=4)?td)Í²-`Kð°þÐÆü3ê,;WN",Ø,"ÇI×¶Á¤²Ùq#@ùºË;[""#"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,197226807780b4839abfd320,¬&?ÂÞäÆ\þc -Ô5sæ*îZþD«Ú,a&,w>ÿØ,ÜÙ,P&¡¢úô,Ö,"ËÄ¡öm?È±À¹ë¢ÊÅÂv,¨²¥	Þ~ÁÒ",gû,SXÊÎ>³´âÒ-¸t±ÙliÍÂ§f
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,018db340d4261d5847539c99,Tæ;ºÊP1Á\AÙb?Ü9Üø6,Z,¬U`7¨s,Úâ,V/¢¶± ,Fû, 	âr¥oÃ±Å4ÃÙ¼XVÁÞ~>RhPÁn#,ö,m|²J· [Ê\-í.C.?¬§n%
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,307a72c512a5b9fa3f5e1a6f,ò7K¦J8@·á þ/.YruÞ¿ú,KÆ,gLö46B~,L,¾f/qÑë,ð;, ¶hìs¬³çC ´pz{q*I%%Oc_³!Ã8e,f-,CÜ «âZ<gel7æ¼R`Ò®ò§±£
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,32c4c9dd3208c7a17d42872c,0C{;IÜÐÃú4`Ý¬s),?t,Úáè])áA4,DH,¹¢=Ò,A×,¹òMKzÓæßÐêàà×r½ý®k§6ÉäF~%:,AÑ,",eO1÷6åPÇÿø»ÔYM­ð ë"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,19d3bd4456fa3c2587d28658,eû¼J:?äÄÅÚÐ»5Þ%iFå%ª¼,éK(,e¡lµeÿ`A,Jp,ùý@, .,ïçßqAê}¢AivüÀd­ÉâÛÚSíVÛO,ÜH,èÓçPô#i]§£sÓÈ@ö±¾&´û
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,15eddebade3ebd508dc997f0,®HLcpó ¶ut;ÀÃîOKÝ[+TM,ÐæS,^~[øGÏ,+÷,ÒödÏK,çÂ,âòÿ1x(Iº§h£7 \¡*ÚSx!«àµAè¬,ìä,"ªzØ1ÌzÛ""óÊ@j_¡®gµ´Ó¨"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,79a8da72a225f2966e50f881,"Õhteé>z¿DÆ-áW¢è¼""Fw",È¹,¦wA6à ,Ý,æê9M,6G,ZV/]X=+Äq~>Ù$Nmw©4S·ã²3<ËÒt»z,¡ô,"r)ú{òóÜ""6ê+qø-áËõR~ÔX"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b6395fcac73066fdea2bddad,æúNýL_]O& ³ï_-þZ5oìh,Ý:,BxAÓå¹,¾,@04;À·,ÉÇ,© ÿ ÜI[ZqÙ¬Ôvð;Åÿá¦âW=Â¿4§,ýa,5ÖM¤É*Ð1U{õG;ímèù@3J{
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,7b76a22395378fd43d797674,tdG2iqSJ2TwÒ1_ú:Ü¤aE±,Î¬Ð,üÛÔs..Á,·,"ÍÄþ""",Ò_,%[Ê]Ì]¡ö»Ä|¹!9ÑªLÝ´CL¶é7*Ì¤,Ýø,£Ú¼ÁÏªMuËâqÊ\VbÙ±Ù¢l
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,011b9914a937a6903b60aeae,3Ô»CøÓím ÉÄ$Tá(¢ÓÛ´ò2ó,áº,r¸ÖkÙy,º,ª§ÐcÙ,Û,X­5~Êkµjaf?¦/7Ã`Fjrña.Ó·;Â/]M,Á,ßÞD^d_î-ä·Qt3éÚ?¼
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3cc1eb63d448f574b7e01dfd,;WjÛÖå^£ñó{I*º õ¼Þ/O,ëxd,øÌ$:í,,ô!r7`,Î,ÜeÀMÿ.¤þsç°<æ_^¸Y­7é÷B¼>¢?/Ø5,,éðSÜ æJ`ºùD3öTwHAÏ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,5d0e15d64659e3d04ccbea34,ñÿÁéøû&ó;ÙÁãgfv6¶»×(~',sÜ,âUå=¶¯@Ô,½,pF>Òò±,Þ0,Ó~lfgôNhÕð~æÑJvPÙb+|]P¿Ó`Â4¶8QïÞéç,Y&,¨Ì;Ù'{ù­Ç?Uàî0Ûbs\Z_âØb
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,a0813e568132909c7e3607e4,/¾T®q;úÛ+Ì¶§/ßÂÅ®¹Ë¼¡,Öêí,ûñÍ@,èc,§*øI¯,ÏÉ,\ùQD~Àd¹ÞhUnN-ßöN$=·J·Ñ8JpøB,}¾,"¼Q«""iiûëªògÙûbeÛ­? "
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f2e7513f73636c04971dd580,"ÚeÞ:þ}ÍP¹~D3ß,æ2øj!",cà,¾ÅÉªK,&, àÇd¨,d?,à¶ßì¡s­wÚNþÄÏ{ø9[Em´Øf,úó,"b¨ þ­a""UEP=8ÇY;ÛGýÃþ"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,418d2b62073becbab7547cda,5»akÚúÎ¿`ÙvþæìÖV,¥Y,6ï~Ýdï,¨y,ÕÁ@5A,&¨,Ü¦ß«?<;öúÏ{P¥E4×íÁ ¨a=$¶H3×Æ*\,eÆ,<³)|Ñ´iæ1£ã@H*Ã±²	±*
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3d35d9d56727f4b828d3c6e4,ÃÎÀñ¦©Óã¿I°¿¬¦?îw,Yöc,FÈFºtì,;,"M,Õî¦",Î,Æ×>Ò²$ÐùøGú/Ø95í»oÓÀüIÌp]J@Y,D,"¤$Nò' -u­""÷ÂËiñØ`Fµz"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,a9db1f58591c9ecb46db89c4,9¶_ÃOA±³V)>U½$ºÍ]§,ðÅ,÷añéÔ;,/ë,!R·½Ð,æç,+[jf¬Q{üÃigÐ°Q|WZÌ­½6{!_Ý,;±,6ÀW¤RïÄïÅÑÉYÀ+F?ø]E!]
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,56e711123047797e7de5bf48,}/Ì~£Ñj[$ÎÊvnëi)ÿ7Pai,K£V,sòêÕ-ú#,Þ¤,ÓI§x?,½#,}0¨é¸¸Ol6ÁÄâ¨¾Ëqu£É1`yô! |7!cþ,¦ý,"""\@w¯K¼+GÍ¡0Þ+¿:tweènP"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8d3c2133b9377bfe8d2af0ef,$8þfÁC\¦ÆÛ»÷¢äj,Àu,1Ú4¸,4E,p½ ×¸,ÿÜ,äûïG0ßþ@eï*oª>.ú(Äúxþ0Õoß÷'àO,®,à8@lLºm0¶¹tP¥þ0ýÇ^9
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3f510b312b15c135dfbb9abd,jú£ãË[IkÛ'UªYK¤)`ÆIù0,2_,b_ÅÓÃÈ,",Í",7Ì;N,$È,7]:ÍÐCcg»z¥Ï7ñ¨	3Ê)[UúzSÔVÉ¼o,M,­?×û _ÜÚ'ÝÜ¿rWÊª[
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2c2129364d32b6c2b9198f9f,÷¯Ï'ÝUç­N>¯Ïó}óYW0hp,©,Î©ÁÝ{ï,g?,+bL,ë,"gtC4Ø6uÑ´""éËJQ¬ »Û+Wq··[ö0ï",û},<øèº¾1Nöæ<.wÐ'qsñº~
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,d242095324e2a12e08e9589e,ÙÉ#ß¬ LTøItCÕa`¼ª|¾PË,",Ð}",d.ZÑ÷},%,µ3dl|¡,w,¸þ-Íû¸wý3]èÌ|oc8¡(|ÕÅçC ªúÒç¯W,ññ,)d=|¬TïAÏÎ R_ÄV+Ï ³Í
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c2fd3b80feb8d397af16e5ab,éQåo\ò7¢Àäj>aã·ä([Ñ,, ­Í!{oÏÛ,¸z,­§´Ú,£,?±-³6`Öå¬Áv½0ìñ^Ø	©î>¡7mt.¡,ÈÛ,}Dwÿ¶7äCÏa¤!áÓü	ß
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,435216ab34e2bb2ba91e17d2,ÿ·èVÚ¾Zðßÿñÿ(þÇÿ/ñÿÌ,ð_p,¡vü_¥,²4,ø~\',ó,ê'Éä9|Äº¼ÆøpUOrS» yô×7^N68°ý	ÐM,ò?,Éÿ.ú /ÃøìÇ¿ÿÑÿMôAk%
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,ca34fbf1439eea98a41b615a,"LJn·ãyÊ}""º©g*¾uw	WVæ",÷}O,j1ÛÉ»,Û§,Ó0-±',,Ë%m1ËFÞ4 [|\3A¹è¹´×ék±<úFD£Ïà,Îw,]²öÑÍ©%'¶¥¤*IàªW=%ûe
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3af99b8a2d51cec0041e1646,&)?ÿæíùJÂOrÝÝl6µßõÄá¶;,h=,"È¢þ,ÊÏ",?å,' ­§ÿ,sG,ß@Îú8NAÍJàÙ}¤f£KÝÓ5ô3Äû5u²ØÏv,Ú,)ç¶Àê<úVN{ð~ê]ºÛORG;^S
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,4b482453e1218260af676001,e+Ú2¿ÑÞKZó¤ØÍ.Åº1¯¨,\I,r¢Ú¡*ÒL,Ð,µøÍÁb,],"Ä8rõ©Â »ÔL³õµÉÇ,nÈc%^m+ó",I,"HhkG/zn""ßâîfñXFNÙdæ0U"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b5db2c882420349aff5df4dd,"M¼«¦r5~Lå|Á|""G}]eF",/4/,Q¥Óºmuà7,×V,¤DÞ;,ðÔ,~8!P*ºl)¢Ö2EPÙ¥KÑÑPï@³Lab.Û,[¹,ÞÕòTåXº\§Î*5æ*±ËmúÉB¼
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,62f7ff2ff6ff6fecf2812036,»håSéyÆ|È]3À|x¨z÷É_§,²¨X,¢ÀOxlú,´ñ,µãzË<,¿C,ÙÌßR~U3ö®ÛQízÞÁÙæÃÔw­ù÷gQ¬ÂI,Îf,å;½D#åjC`Úm2jî6T['U;Æ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,281a66497eb2182154e5da96,%æÈçØ~ÎÕ¯kò9éÿ&=`óÂÐ,lZË,ÉÜ q§{+,çÔ,£=üý,ä,",ë1ÍxÈFÐlGÞ]ah°î¼ e¢ÿù}OlLX­-",#,mlNiæÒ vy°ØäK²c©9§­Bº
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,90744f353d777308bcf3090f,(me9srÔó°ÉÕh´ò:4!u!P,N£,TòR~ÕÇ,|y,"§³""á)_",6,zóhtC1©GmpQGôuô^dÄ­»<G­Ny ¼k,,UvõF0¯K0[zÐÛaZîè*Ñ×|¤
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c01f2175632727ff02c97fa7,mîéï_Î©YåTÌù²æý0,[Nu,¶ä¦|¹,G,.¶q\´Â,­F,Ó1ä|ÒçÀWsÔÓ`CÇòL¯cøÔ¹´ÕÁW7ä»ÊJ,ÅM,í®÷â¢ÞûR½Ò§ë ß²ã
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8384ab0fd0f69ec7c2ae7d94,"¤éÑ³¤ÀÖ ýËìø,©R¥4Ûo¥",Xôt,"Ý!M/Û,¹Ë",Àv,~ô	ÐE,äW,ôiÀêÙR~µ»í_©«Á²ª­Ë6¾cr Àx9~¢£ÇøÅ,¤,"ü,»[ÿB5åÇ»÷v+u;6K·+z¡"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,829d09348a7d7fc0b9d41928,®°K© XÂYXRi*Ùì¯Âhï5LO,»5J,®Áó><),²³,5yôE`,"o,","§g´|¬²yr~î¶<þæ´""kÂ]ÚEñç©Û<y",¸À,#0xZÁë¨§Äbª¬åì¡Éé
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,1b0a1b0e2a146821d316d6ad,_NÅÝJÐt÷3YKQhk7Qá=UF,¶(9,AÏIÍÝ,BÅ,VÙÇE,I·,åZ is?ãü]ûà	'\Ýú>e}¤où*,©z,"·ø^b}Ð·<Wp""§ë-/ª^ r9"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,fa32db9089663359f76f4e41,êÇç¨o*½Bë²}¾M¥yòyþõ,ù,>ù¡wpW,G,"6""J",H×,Õé?{7êgçÔÖÖ÷\¢³ÇÈÙL{Ô	ª$ë4,°I,IaVN]ìDm­¯¶6¬­Eº.Ýk
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,d27ed7c448725bab45fdaa87,È9;3úf*i½¯³n 55¦Ï,pÊÎ,Y @49,Ñ,À<A]&m,,Û}ä®Ìj0ù¾'#4ìw¥HßiN¡	÷-.piÿ½,h,"Hg'Ä¥)@""ó`	Õkgµ]vÞèÛý"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3a1ad620e2add9405646dfc1,4FÙÉ×öÅÇ7Ê¦u^»Û5Î*,èM&,qÖëã,È,Ñü¢iüÁ,",ï",ÛGË 2!Èe6ï¡­} ¼Ø»Öí*Kðìo~­Î,ë,$¶[	vºl'À£{ú*U$mVºn
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2660ef5f7b84829ce7f1d75e,?ÒM]u>`{Ò6þù9yÚð#¡,m0,eü§÷t<ê¤,´,hkQzä&,f,"*;6OQlËN&×,0!©½Ü¦§3l)Ùü¹¾ÆÎ",Ò, ^4VZ¥¢$*6OS·nËI¦Õ´·³
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,71ac9df5aec5b1cbc91597a4,OùY¡w¶Öÿ[nýÂz8º.&t¬	$,ýü?,Æa5ÚL,kî,IÒA,)d,ä@rÐ±i­ÛÑÓ¿¸ö32.-¤9ÏVQÁ7ó'JZ,0ü,"°´#¶~yø·b,;#ïî0²Ø±+}d"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2d2ea6c6145de5042b073f10,   Á@  H$Á   H(,$P,LL$HT,,L$T, ,  H0PP   Á   H8   P ,H,"Á@  HÁ H,Á   H4Á"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,61c467032f237715b3073037,  Ã_^[Ãfþ	|8î  G@,G`W,·öÿÿÄ,Ã,3ÀW ,ûB, W#ÐQ2  èlöÿÿÄ_Ã^[ÃSUVW|$,Pè,æÿÿ  3ÒÎæÁéIÆÓæ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,89e38113cf23b25bc19023dd,"][Ãæÿÿ  ÞÑëKûw,3Òæ",ÿÄ,þ}¿Æ,_^,Qè öÿ,õÿ,ÿÄÅ_^][Ão@Wjåÿ   è¢õÿÿO@3À,f,ûB ÆËêW@WÓæ#êSîè½
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,10eadac281014f74cea2c95d,ø;Ø|»Ft$L$ð+Èt$,F,ÇèC+,ÂÑ,T$(),,                                    ,,L$u[]_¸   ^Ã
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,edd58f314e842804566f067d,                         ,   ,        ,  ,  ,  ,                                    ,  ,                         
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,9eea898887b6593822e2049f,                         ,78,(828î8  ,  ,0Q6ù66,  ,                                    ,8,                         
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,6112a61e3d6e9d9de89e75cf,?f>U÷ññiþVC¨mC$u;UGq­,êÆ,U·BÜTçã,Z,ÃÕÊÞÌ,À,üÕ³³Wå*×î*îËO×35jçT¡8ÖîÚ9U®,Oé,ÔW÷íëâ.V¸j«³ql^¥Så
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,5efe9fa2d10603e303aae97f,U9¹µ7V¦Ê3#W§©p´:M,*ê^,íûxow@y,íì,jæ'·ã,ã,ìNníß¸O^Dóê4U¾'·öoÙå±}àâTqq©,On,gFtÛlÓÉ­¥¸ñ}Hp*çE4~v'·
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,49c3299a6ef1e15f2a8c0d5d,êNn-ÆÁêNníß8³ZË¹§©Bpµ,­Å¸,ÖK'·öoÙ,á,±µÁÁÃÉ,k=,v\*6n/¨:¹µ¿p^Ä]*6>»8UÌèHÒÌ,,'·öÎëp»;¹µÛÝÉ­ýgv@
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,42f4a1d256f07165b7038dd7,fDïìè¹UÝZë+{U$Un¾g_¡?,pnD,Q·âXª¨[,;q,q¬«[;,ª[,;q®]ôfª[Kqh¬¢níÀÙvÙÑ©n-ÄÁg'©2q®,ÓT,NRâÐ²ÅªníÀÙv©èUQ·âÚ´
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8862db66733b19bd6039d2e7,çNã4tZ·âè)©2pö4¬NÜZ,8{,'©qèÄ­*,ní,ÚM_Å­,h,qk)Ù§UÜÚÛ?ýåÂÒÑµ*n-Å±T·ös-¸.W,V,Õ[{Å¹Ó8'©q¬Ý[{ÅÙ³F;
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2a2c2fcb3fddec723095f199,FtßØÚ«¸µÇ~LMs¯ÛíNÜZ,qnD,Ä­¥8V¸µ,ç,ºè¿[;,Ì,?»8U =»8UÜ>;qk!® ª¸µ·7ÿSplûC,Óê,ó*âÖNûIÒ7t¾J·â*Úo^Å­½â
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,321aa3716e01bd6bf93133b7,«T8[ºÛX»·â2:X¯[{Å¹Ò],·û,'Îîhu*,,qEÜZC,ní,"çJw§c)níçJwìÂñ""n-Å¡¸µwëó°",qk,Agìqk!6ó8Uléî)8qk)U'
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,0af23c7b6b7fe0aa94fb0399,7¢Vuk.!c¿ª[ûé¯7læêÖBÜBV,·â,ºµn,L\,¡6tWU,¹,ªzCfTuk®£«ºµçk;;·¶ª[Ëp=¡a­ºµg,ØT,'«ºµïnüåÞÐ²EU·áv6¯¢níÀ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f959460e15e1098fdbe0ebc0,Ý«ºµºµgüý*º,6uk,U§níÄ¹¿,eG,=ðcÇä,VÝ,Ú?¿Qy]Ðß¸.ï÷ê.íhÖ¨«[;p¶t·£c%ººµ,),µçü(NRâà§=ð£ÕÅ©âãØ°
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,5c1e26619cd98e3fc1e732fd,ÙVB=';¬ùéì£x[ÝëT,Õe,YRU»|ý7²,&À,"A Hþ,",Æ,Ùêæ©>î§ª¾É¬ºðéBS]^àÖ~N/÷ñv.ëbNæø,«$,8[Ý<UÂßw¶ºyªq¶ºyªOÚêæ©
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,1c80f0d9820c6ad815306077,7Oh;ýÛÍS%³¿Ý<U¢í\J3,níÀ,¹Øßn­Ä,j,ÜZã,Á,5s~^àÖ^¸XéêàÖJ¬níÀ_@¾ºIª­n*ñ,EÛ,"y[ëp«:¸µÓKü«,g÷9¤"
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,8a4ddd714c77f16c750eb00c,89îæ©±Ý½àÖJÜVÕÔníçO,pk%,T¸hÙq,T,b»¹%/,c¶,"iÙ7w""»ßtÈêÂ¸êº¥åníç¯·æÊ¶f\£¼À­8uýP",ÎV,¿Ü?¤¥÷ÀE^àÖ\ïÇìpHOÑ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c8c4b45997a9b7c1c8766505,^WVk[RÝKÉ4oá*Q\Yòßÿ.í«,kpI,ní÷§Þå,)ö,ßI¢[,,©òçñÃû©¨c¶n­Ä9Ñ­í¸èñöTÃ!U$ÎÜ,Ú8,Â!U¾?½L{^Xpöo®¹ª?&REàÚQó
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c4ffcaeac8ecbf5ac3602eb4,PèÖ\Tº[Ü¤n­Ä©ý»B·¶ã¢ÓZ,¯ñ,©¸íÂB·Öá,ª:,SEáluL,ÝÚ,"»O)®X,ê:B·ÖáÚÈ.tk;.¬X,îÉ¤[+qêb¬B·",6J,ýdÎS%³Oæ<U¢ÓÚ²»oºµ×Üò)
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,d6e9d9046f4bb923281c0c90,=¿·fÕE3³Éþw·6kÜª?Ôwkÿ,<Å3,â~»ãuuç,.Ï,·¿þc>Ý,Óê,Â8[]WÌL;î¤ÃÙq7Ohf¶¦N¨Õc*a\U73¶,³µ,uÁÌlÛáª+óê¢8bÿîÖþ¿ê¢©««
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,4612a825a611bde5c31e72d1,£[ëpEÝÚèÖv\xÛbUöi£[ëp²:º,£[+,:¦JÇE·-V,7,o[u«f,Öá,²qÝÚïb«wm«Ñ­u8w7}£[ÛqÑÓÕ1UÎVÇ,q²,µÝ¶ãn­Ä¹'níÀE·-ÜF·
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,859cba495427f65c14a1c3bd,·ÖâÜ	·öpH±äQ[kqÎy[{,V8¤,ÉT¹pH±,,Ç{«Åq,u³,T_i3n­ÅÉ0KøE23÷e*§Â·vàª<,Ä,ââAêßn*'»YªÄ/´	·Öâd
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,aa3df8dfe5f7a3d28256e4bb,pk-NõËpkï?¼¦÷Ëªïg¸µ§,87î,Üä®Ä7pJ,TÎ,ÿÌoT,à,ÖZÜªL¸µn4´º¥o¸µ'«cª¼¦÷úÉdª8wp,àÖ,§g¸µÞÈÕÁ­µ8pk/\´ÑÐê¾
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,2340d453e329f8a8d0c5a8b2,âÔ=ËníÀE%s9îèÖZûíæ©Ì7,8õÛ,í¸°dîlJ,·V,få¡Ò­µ,[Û,qáKÃÍREáÌÒw¥[;pÑËê.§J·VâÜ@(³Ts²,Ñ­,µWéÖZ«n*âPURÓ+ÝZSX¥
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b50a471126baee1faaaa7cb1,?I¶]µÉmpk%nsËpk/\pZ««CªH,×àÖ,Rãní,¾Å,ú-:,d,ÛTïÓ·ÖâTGå·öÂ?Iö¤Z4¸µg¸µý$Ù,Z\,êbÑàÖ\ôds÷p5¸µg«Cªt\ô
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,c3dba052db481680bf419d71,U^fÌùhcp³TâÎß®+`§[û,[j,vºµ×Ïâ;,"Ü,",Så{°9[,Ü>,ÄÖþãÝZÛ7õz¥[;p±iíÚïc8ºµçn ßé,ÍÙ,åyþßOô#ç¥µi§[+p-Õó6Cª
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,d99cc0ab66a0becf1ecaaebb,%qk!®g.ÁIªL+»6¶±/n-Å¡{,¥8T,·ö¥Ü½¢,rC,Æ¶qÄ­,qk,1® ¤ÊÄ¹¢òNÜZCãNÜÚó/ñ¸8Ul\Cµqq,¥ð,'qk'Îië$U ¶NReàlQ¹±ÝZ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,160aeb456606bef9a614b1fe,ÖN;áÖ©p°uAª|ô' ´4îÄ­,@iA,vç.lc{,Ñâ,áTùèO,F,"]*>¶.NûÊ6ôìêõ u6,üÆ([ç^Ù¶4ðcö",w,¥8tËØ!ní3' :îÄ­Å8öcÆ©b_Ù
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,ced9f652fc22844c0eb6d85d,ñ}4ÿÄ¸~-	ÂIª\Té¸ ÃÞÂK<,P-l,n-Ãe6½ª[,ûî,|vqª¸,×¤,nmÇE÷ ü;ÏNRâ`ÏT¸ Ï¿S·öZ\*Q	³7p,ñ,kR·âà³T8Í°·pêÖ2ÜN
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,f98ef2afadb5b16745c22634,´ºµçnìÓq'©qpÜÅ©boìWr#jí,;pþ,¹¥&uk®,²U,W74©[,«k,R·vàìËâ¶VQ·âØ+ºµgØHYøÔ­E¸rK«,Æ>,vLØ:Ç^'Õ­}ÿòäX9 n-ÄK
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,4ae6867772cebdeda37ffb48,êÖ>|¸ó7©òÊ¦Wuk);ukÎ.$»,8÷P,jReuk!Õ,èÈ,"q,3Õ­",8ê,Ö]Hv#UykV·âXë$U&Î.$ËÆºµÆºµç,Õ,²vuk!nG«huk'Î-$»1ÅBÝZcÛ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,60e6aad8a58d38eb9e46125c,®¬lë»¨[p)þkQ·öK¸0z×à³,¨[,Õú.êÖ~	,F1,¸V´,ø©,[ÛqÑ¹ª¸u¬\gQ·àÆ·TR%ªæ·.ïû1£T±qý,p,S·áÆzÓT	FoãÐZEÝZëBZ
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,e383f092f61b3d57a5d919f0,"ºµÏ¿Å¿Në¶,ÁÉåçßü¡)¯È¤",íóo,h^wrüaU·,öR,q¨|Ùªn,,óOòS*!\JÏ¿¡¹Âq'®ÅI%çßÀÉÐÜ,àd,Zµníµ89³üü[ü÷ßÂs@«Ö­½'g
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,16426c8da1a89b999d7099bc,·vâÜM*üìâTqqmAßvqkO¹IE,*/þ,Ç¸µ· +,`,×ú¯Cp,wq,k¿ç×g;¢s^^Å­¥86Ä­83¢yë4U¶NRåÝÃ,,¸µ3SÜÚgnRµ6©vqk!nAg
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,b43dc5f4d63345e81be395c2,µ°a~*çmìóÖ[Ëp´uâÖN÷J,UN,Í]?a­»M,+,×wðî6,,¸µwôÿ.Nï$ót§+;º ç·öÄY¯$<3Å,µ¬,·mihi$n-Â2w*'Îz%Éû¶¡²
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,0b427f7fb8671857ee711e66,l9\Ò²¸µ·Z-[û÷»çð,gN@,³¸µzf¿,ä:,ë*YÜÚ,5*,KðöâaAzL¾qk/ÇeiÝÿ}÷ìâ¦­ü&CqEZw)î×Ty,03,SË[ÍmOõMâ$U®W8F¸_Sååî
+2026-12-03,b3_indicadores_economicos_fwf,ID261202.ex_,3d959ad5a133adebb404e15f,"¸ÿóýsPW""ø1kPôcî7­C¸T{	,",¡¸U,pý°Ãm7­,{x,Ý_Li,yã,ÖNÜ·Þ@ØúUNw*û*à~M×ûû;2Ì×nÜ,Z,»I¯/O¯ u½¬/ÀÝ¸µ÷Ï_ÝÑ

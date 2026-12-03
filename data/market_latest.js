@@ -2,7 +2,7 @@ window.PULSEFLAT_MARKET_LATEST = [
   {
     "label": "CDI",
     "value": "13,65%",
-    "reference_date": "2026-12-01",
+    "reference_date": "2026-12-02",
     "type": "neutral"
   },
   {
@@ -39,15 +39,15 @@ window.PULSEFLAT_MARKET_LATEST = [
   },
   {
     "label": "IBOVESPA",
-    "value": "174.631",
-    "reference_date": "2026-12-01",
+    "value": "172.625",
+    "reference_date": "2026-12-02",
     "type": "down",
-    "change": "-2,08%"
+    "change": "-1,15%"
   },
   {
     "label": "IMA-GERAL",
-    "value": "10.786,34",
-    "reference_date": "2026-12-01",
+    "value": "10.802,88",
+    "reference_date": "2026-12-02",
     "type": "neutral"
   }
 ];
