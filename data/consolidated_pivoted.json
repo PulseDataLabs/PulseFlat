@@ -4938,16 +4938,6 @@
   },
   {
     "data_referencia": "2026-12-01",
-    "indicador": "FDS (registro 2)",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "FDS",
-    "metrica": "valor",
-    "Valor": "0,0938"
-  },
-  {
-    "data_referencia": "2026-12-01",
     "indicador": "IGP-M Projeção",
     "fonte": "ANBIMA",
     "dataset": "anbima_indicadores.csv",
@@ -4955,26 +4945,6 @@
     "categoria": "Índice de Preços",
     "metrica": "valor",
     "Valor": "0,5300"
-  },
-  {
-    "data_referencia": "2026-12-01",
-    "indicador": "TBF",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Taxa de Referência",
-    "metrica": "valor",
-    "Valor": "1,04"
-  },
-  {
-    "data_referencia": "2026-12-01",
-    "indicador": "TR",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Taxa de Referência",
-    "metrica": "valor",
-    "Valor": "0,1705"
   },
   {
     "data_referencia": "2026-12-02",
@@ -5463,16 +5433,6 @@
   },
   {
     "data_referencia": "2026-12-02",
-    "indicador": "DI-B3",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Taxa de Juros",
-    "metrica": "valor",
-    "Valor": "13,65"
-  },
-  {
-    "data_referencia": "2026-12-02",
     "indicador": "DI1",
     "fonte": "B3",
     "dataset": "b3_bmf_taxas_juros.csv",
@@ -5500,26 +5460,6 @@
     "categoria": "Ações Internacionais",
     "metrica": "DIS",
     "Valor": "131,35"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "Dólar Comercial Compra",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Câmbio",
-    "metrica": "valor",
-    "Valor": "5,5906"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "Dólar Comercial Venda",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Câmbio",
-    "metrica": "valor",
-    "Valor": "5,5912"
   },
   {
     "data_referencia": "2026-12-02",
@@ -5603,27 +5543,7 @@
   },
   {
     "data_referencia": "2026-12-02",
-    "indicador": "Euro Compra",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Câmbio",
-    "metrica": "valor",
-    "Valor": "6,0686"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "Euro Venda",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Câmbio",
-    "metrica": "valor",
-    "Valor": "6,0698"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "FDS (registro 1)",
+    "indicador": "FDS (registro 2)",
     "fonte": "ANBIMA",
     "dataset": "anbima_indicadores.csv",
     "dataset_label": "ANBIMA Indicadores",
@@ -5650,6 +5570,16 @@
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "FLRY3.SA",
     "Valor": "23,55"
+  },
+  {
+    "data_referencia": "2026-12-02",
+    "indicador": "Fed Funds Effective Rate",
+    "fonte": "FRED",
+    "dataset": "fred_global_liquidity_credit_spreads.csv.gz",
+    "dataset_label": "FRED Liquidez e Spreads",
+    "categoria": "Liquidez & Crédito Global",
+    "metrica": "fed_funds_rate",
+    "Valor": "3,89%"
   },
   {
     "data_referencia": "2026-12-02",
@@ -5770,18 +5700,6 @@
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "IGTI11.SA",
     "Valor": "24,42"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "IMA-GERAL",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indice_imab.csv",
-    "dataset_label": "ANBIMA IMA-B",
-    "categoria": "IMA-B",
-    "metrica": "numero_indice",
-    "Número-índice": "10.803",
-    "Variação diária": "0,15%",
-    "Duration (d.u.)": "485,00"
   },
   {
     "data_referencia": "2026-12-02",
@@ -6345,16 +6263,6 @@
   },
   {
     "data_referencia": "2026-12-02",
-    "indicador": "SELIC (% a.d.)",
-    "fonte": "BCB",
-    "dataset": "bcb_sgs.csv",
-    "dataset_label": "BCB SGS",
-    "categoria": "Séries SGS",
-    "metrica": "11",
-    "Valor": "0,05%"
-  },
-  {
-    "data_referencia": "2026-12-02",
     "indicador": "SI=F",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_commodities.csv",
@@ -6455,23 +6363,13 @@
   },
   {
     "data_referencia": "2026-12-02",
-    "indicador": "TAXA CDI CETIP",
-    "fonte": "B3",
-    "dataset": "b3_indicadores_financeiros.csv",
-    "dataset_label": "B3 Indicadores Financeiros",
-    "categoria": "Indicadores B3",
-    "metrica": "taxa",
-    "Valor": "13,65"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "TAXA SELIC",
-    "fonte": "B3",
-    "dataset": "b3_indicadores_financeiros.csv",
-    "dataset_label": "B3 Indicadores Financeiros",
-    "categoria": "Indicadores B3",
-    "metrica": "taxa",
-    "Valor": "13,65"
+    "indicador": "TBF",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Taxa de Referência",
+    "metrica": "valor",
+    "Valor": "0,9927"
   },
   {
     "data_referencia": "2026-12-02",
@@ -6495,6 +6393,16 @@
   },
   {
     "data_referencia": "2026-12-02",
+    "indicador": "TR",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Taxa de Referência",
+    "metrica": "valor",
+    "Valor": "0,1688"
+  },
+  {
+    "data_referencia": "2026-12-02",
     "indicador": "TSLA",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_acoes_internacionais.csv",
@@ -6512,16 +6420,6 @@
     "categoria": "Ações Internacionais",
     "metrica": "TSM",
     "Valor": "370,61"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "Taxa SELIC (BC)",
-    "fonte": "ANBIMA",
-    "dataset": "anbima_indicadores.csv",
-    "dataset_label": "ANBIMA Indicadores",
-    "categoria": "Taxa de Juros",
-    "metrica": "valor",
-    "Valor": "13,65"
   },
   {
     "data_referencia": "2026-12-02",
@@ -6545,26 +6443,6 @@
   },
   {
     "data_referencia": "2026-12-02",
-    "indicador": "US Breakeven Inflation 10Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t10y_breakeven",
-    "Valor": "2,16%"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "US Breakeven Inflation 5Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t5y_breakeven",
-    "Valor": "2,19%"
-  },
-  {
-    "data_referencia": "2026-12-02",
     "indicador": "US Corp IG Spread",
     "fonte": "FRED",
     "dataset": "fred_global_liquidity_credit_spreads.csv.gz",
@@ -6582,16 +6460,6 @@
     "categoria": "Liquidez & Crédito Global",
     "metrica": "credit_spread_corp_hy",
     "Valor": "3,48"
-  },
-  {
-    "data_referencia": "2026-12-02",
-    "indicador": "US Yield Curve Spread 10Y-2Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t10y2y_spread",
-    "Valor": "0,21%"
   },
   {
     "data_referencia": "2026-12-02",
@@ -6951,7 +6819,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1396"
+    "Valor": "0,1436"
   },
   {
     "data_referencia": "2026-12-03",
@@ -6961,7 +6829,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "ARSBRL=X",
-    "Valor": "0,0033"
+    "Valor": "0,0035"
   },
   {
     "data_referencia": "2026-12-03",
@@ -6971,7 +6839,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6626"
+    "Valor": "0,6636"
   },
   {
     "data_referencia": "2026-12-03",
@@ -6981,7 +6849,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "6,19"
+    "Valor": "6,37"
   },
   {
     "data_referencia": "2026-12-03",
@@ -6991,7 +6859,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "514,07"
+    "Valor": "558,27"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7001,7 +6869,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "BRL=X",
-    "Valor": "5,6698"
+    "Valor": "5,5882"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7011,7 +6879,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "52.438"
+    "Valor": "58.868"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7021,7 +6889,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CHFBRL=X",
-    "Valor": "6,6484"
+    "Valor": "6,5800"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7055,6 +6923,16 @@
   },
   {
     "data_referencia": "2026-12-03",
+    "indicador": "DI-B3",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Taxa de Juros",
+    "metrica": "valor",
+    "Valor": "13,65"
+  },
+  {
+    "data_referencia": "2026-12-03",
     "indicador": "DIF OPER CASADA - COMPRA",
     "fonte": "B3",
     "dataset": "b3_indicadores_financeiros.csv",
@@ -7071,7 +6949,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0558"
+    "Valor": "0,0577"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7091,7 +6969,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,6453"
+    "Valor": "0,6586"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7115,13 +6993,33 @@
   },
   {
     "data_referencia": "2026-12-03",
+    "indicador": "Dólar Comercial Compra",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Câmbio",
+    "metrica": "valor",
+    "Valor": "5,6059"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "Dólar Comercial Venda",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Câmbio",
+    "metrica": "valor",
+    "Valor": "5,6065"
+  },
+  {
+    "data_referencia": "2026-12-03",
     "indicador": "ETH-USD",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_criptoativos.csv",
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.613"
+    "Valor": "1.645"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7131,7 +7029,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURBRL=X",
-    "Valor": "6,1285"
+    "Valor": "6,0533"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7141,7 +7039,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0815"
+    "Valor": "1,0844"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7155,13 +7053,43 @@
   },
   {
     "data_referencia": "2026-12-03",
+    "indicador": "Euro Compra",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Câmbio",
+    "metrica": "valor",
+    "Valor": "6,0678"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "Euro Venda",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Câmbio",
+    "metrica": "valor",
+    "Valor": "6,0696"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "FDS (registro 1)",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "FDS",
+    "metrica": "valor",
+    "Valor": "0,0939"
+  },
+  {
+    "data_referencia": "2026-12-03",
     "indicador": "GBPBRL=X",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_cambio_moedas.csv",
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPBRL=X",
-    "Valor": "7,3495"
+    "Valor": "7,2674"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7171,7 +7099,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,2966"
+    "Valor": "1,3017"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7181,7 +7109,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,85"
+    "Valor": "1,95"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7195,13 +7123,25 @@
   },
   {
     "data_referencia": "2026-12-03",
+    "indicador": "IMA-GERAL",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indice_imab.csv",
+    "dataset_label": "ANBIMA IMA-B",
+    "categoria": "IMA-B",
+    "metrica": "numero_indice",
+    "Número-índice": "10.790",
+    "Variação diária": "-0,12%",
+    "Duration (d.u.)": "481,00"
+  },
+  {
+    "data_referencia": "2026-12-03",
     "indicador": "JPYBRL=X",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_cambio_moedas.csv",
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "JPYBRL=X",
-    "Valor": "0,0351"
+    "Valor": "0,0348"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7211,7 +7151,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "8,52"
+    "Valor": "8,84"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7221,7 +7161,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "40,11"
+    "Valor": "41,64"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7231,7 +7171,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "MXNBRL=X",
-    "Valor": "0,2872"
+    "Valor": "0,2854"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7241,7 +7181,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "3,37"
+    "Valor": "3,14"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7251,7 +7191,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0723"
+    "Valor": "0,0718"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7275,13 +7215,23 @@
   },
   {
     "data_referencia": "2026-12-03",
+    "indicador": "SELIC (% a.d.)",
+    "fonte": "BCB",
+    "dataset": "bcb_sgs.csv",
+    "dataset_label": "BCB SGS",
+    "categoria": "Séries SGS",
+    "metrica": "11",
+    "Valor": "0,05%"
+  },
+  {
+    "data_referencia": "2026-12-03",
     "indicador": "SHIB-USD",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_criptoativos.csv",
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SHIB-USD",
-    "Valor": "0,000003"
+    "Valor": "0,000004"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7291,7 +7241,27 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "68,20"
+    "Valor": "70,44"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "TAXA CDI CETIP",
+    "fonte": "B3",
+    "dataset": "b3_indicadores_financeiros.csv",
+    "dataset_label": "B3 Indicadores Financeiros",
+    "categoria": "Indicadores B3",
+    "metrica": "taxa",
+    "Valor": "13,65"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "TAXA SELIC",
+    "fonte": "B3",
+    "dataset": "b3_indicadores_financeiros.csv",
+    "dataset_label": "B3 Indicadores Financeiros",
+    "categoria": "Indicadores B3",
+    "metrica": "taxa",
+    "Valor": "13,65"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7311,7 +7281,47 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2818"
+    "Valor": "0,2910"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "Taxa SELIC (BC)",
+    "fonte": "ANBIMA",
+    "dataset": "anbima_indicadores.csv",
+    "dataset_label": "ANBIMA Indicadores",
+    "categoria": "Taxa de Juros",
+    "metrica": "valor",
+    "Valor": "13,65"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "US Breakeven Inflation 10Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t10y_breakeven",
+    "Valor": "2,13%"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "US Breakeven Inflation 5Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t5y_breakeven",
+    "Valor": "2,15%"
+  },
+  {
+    "data_referencia": "2026-12-03",
+    "indicador": "US Yield Curve Spread 10Y-2Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t10y2y_spread",
+    "Valor": "0,22%"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7321,7 +7331,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4272"
+    "Valor": "1,4232"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7331,7 +7341,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8525"
+    "Valor": "0,8483"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7341,7 +7351,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,6600"
+    "Valor": "6,6606"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7351,7 +7361,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDINR=X",
-    "Valor": "92,8740"
+    "Valor": "92,9859"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7361,7 +7371,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "160,8680"
+    "Valor": "160,5780"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7371,7 +7381,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,7088"
+    "Valor": "19,5599"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7381,7 +7391,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1169"
+    "Valor": "0,1208"
   },
   {
     "data_referencia": "2026-12-03",
@@ -7391,7 +7401,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,8559"
+    "Valor": "0,9261"
   },
   {
     "data_referencia": "2026-12-03",
