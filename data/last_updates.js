@@ -93,7 +93,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_us_treasuries_yield_curve.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-03"
+    "max": "2026-12-04"
   },
   "ibge_sidra.csv": {
     "min": "2026-12-04",
@@ -141,7 +141,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "yahoo_cambio_moedas.csv": {
     "min": "2026-05-01",
-    "max": "2026-12-04"
+    "max": "2026-12-05"
   },
   "yahoo_commodities.csv": {
     "min": "2026-05-28",
@@ -349,7 +349,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_indice_imab.csv.gz": {
     "min": "2001-12-04",
-    "max": "2026-12-03"
+    "max": "2026-12-04"
   },
   "b3_cotahist_diario.csv.gz": {
     "min": "2026-07-31",
@@ -410,5 +410,13 @@ window.PULSEFLAT_LAST_UPDATES = {
   "bacen_balancetes_bancos.csv.gz": {
     "min": "2026-09-01",
     "max": "2026-09-01"
+  },
+  "anbima_indices_idka_resultados.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-03"
+  },
+  "anbima_matriz_probabilidade_resgate.csv": {
+    "min": "2026-04-30",
+    "max": "2026-10-31"
   }
 };
