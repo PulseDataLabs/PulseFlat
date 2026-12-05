@@ -57,7 +57,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bacen_negociacao_tpf_extragrupo.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-03"
+    "max": "2026-12-04"
   },
   "b3_bdi_trades_acoes_2026_12.csv.gz": {
     "min": "2026-12-01",
@@ -361,7 +361,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "b3_limites_garantias.csv": {
     "min": "2025-06-01",
-    "max": "2026-11-01"
+    "max": "2026-12-01"
   },
   "b3_opcoes_posicoes_resumo.csv.gz": {
     "min": "2026-11-17",
