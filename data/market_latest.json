@@ -39,15 +39,15 @@
   },
   {
     "label": "IBOVESPA",
-    "value": "170.285",
-    "reference_date": "2026-12-04",
+    "value": "168.867",
+    "reference_date": "2026-12-07",
     "type": "down",
-    "change": "-0,24%"
+    "change": "-0,83%"
   },
   {
     "label": "IMA-GERAL",
-    "value": "10.782,35",
-    "reference_date": "2026-12-04",
+    "value": "10.789,90",
+    "reference_date": "2026-12-07",
     "type": "neutral"
   }
 ]
