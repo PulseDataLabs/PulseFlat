@@ -5089,7 +5089,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ABEV3.SA",
-    "Valor": "16,24"
+    "Valor": "16,22"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5109,7 +5109,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ALOS3.SA",
-    "Valor": "27,81"
+    "Valor": "27,52"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5119,7 +5119,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "ALZR11.SA",
-    "Valor": "9,79"
+    "Valor": "9,74"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5149,7 +5149,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ASAI3.SA",
-    "Valor": "10,51"
+    "Valor": "10,00"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5169,7 +5169,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "B3SA3.SA",
-    "Valor": "15,57"
+    "Valor": "15,25"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5199,7 +5199,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBAS3.SA",
-    "Valor": "15,04"
+    "Valor": "16,16"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5209,7 +5209,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBDC3.SA",
-    "Valor": "12,84"
+    "Valor": "12,80"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5219,7 +5219,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBDC4.SA",
-    "Valor": "14,05"
+    "Valor": "14,00"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5229,7 +5229,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BEEF3.SA",
-    "Valor": "3,82"
+    "Valor": "3,70"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5249,7 +5249,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "BOVA11.SA",
-    "Valor": "166,36"
+    "Valor": "165,10"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5259,7 +5259,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BPAC11.SA",
-    "Valor": "55,21"
+    "Valor": "54,35"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5269,7 +5269,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BRAP4.SA",
-    "Valor": "16,18"
+    "Valor": "16,35"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5279,7 +5279,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "BRCO11.SA",
-    "Valor": "106,00"
+    "Valor": "105,20"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5289,7 +5289,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BRKM5.SA",
-    "Valor": "1,90"
+    "Valor": "1,83"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5339,7 +5339,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CMIG4.SA",
-    "Valor": "11,29"
+    "Valor": "11,05"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5349,7 +5349,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CMIN3.SA",
-    "Valor": "4,88"
+    "Valor": "4,92"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5359,7 +5359,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "COGN3.SA",
-    "Valor": "1,79"
+    "Valor": "1,74"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5379,7 +5379,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CPFE3.SA",
-    "Valor": "43,03"
+    "Valor": "42,42"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5409,7 +5409,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CSAN3.SA",
-    "Valor": "3,71"
+    "Valor": "3,65"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5439,7 +5439,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CVCB3.SA",
-    "Valor": "0,7500"
+    "Valor": "0,7300"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5459,7 +5459,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CYRE3.SA",
-    "Valor": "20,32"
+    "Valor": "19,32"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5599,7 +5599,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EGIE3.SA",
-    "Valor": "26,05"
+    "Valor": "25,84"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5609,7 +5609,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ENEV3.SA",
-    "Valor": "27,53"
+    "Valor": "27,48"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5619,7 +5619,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ENGI11.SA",
-    "Valor": "51,12"
+    "Valor": "50,72"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5629,7 +5629,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EQTL3.SA",
-    "Valor": "36,03"
+    "Valor": "35,57"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5649,7 +5649,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EZTC3.SA",
-    "Valor": "9,86"
+    "Valor": "9,75"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5719,7 +5719,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "FLRY3.SA",
-    "Valor": "22,65"
+    "Valor": "22,25"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5739,7 +5739,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "GGBR4.SA",
-    "Valor": "25,36"
+    "Valor": "25,50"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5759,7 +5759,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "HAPV3.SA",
-    "Valor": "7,32"
+    "Valor": "7,14"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5789,7 +5789,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "HGLG11.SA",
-    "Valor": "142,00"
+    "Valor": "141,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5799,7 +5799,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "HGRU11.SA",
-    "Valor": "114,00"
+    "Valor": "113,75"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5819,7 +5819,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "HYPE3.SA",
-    "Valor": "23,72"
+    "Valor": "23,25"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5849,7 +5849,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "IGTI11.SA",
-    "Valor": "23,46"
+    "Valor": "23,22"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5881,7 +5881,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "IRBR3.SA",
-    "Valor": "62,52"
+    "Valor": "63,08"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5891,7 +5891,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ITSA4.SA",
-    "Valor": "13,11"
+    "Valor": "12,95"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5901,7 +5901,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ITUB4.SA",
-    "Valor": "39,79"
+    "Valor": "39,14"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5911,7 +5911,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "IVVB11.SA",
-    "Valor": "464,00"
+    "Valor": "468,39"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5931,7 +5931,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "JHSF3.SA",
-    "Valor": "9,92"
+    "Valor": "9,82"
   },
   {
     "data_referencia": "2026-12-08",
@@ -5991,7 +5991,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "KNCR11.SA",
-    "Valor": "102,44"
+    "Valor": "101,94"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6001,7 +6001,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "KNIP11.SA",
-    "Valor": "86,74"
+    "Valor": "86,30"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6031,7 +6031,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "LOGN3.SA",
-    "Valor": "25,86"
+    "Valor": "25,90"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6051,7 +6051,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "LREN3.SA",
-    "Valor": "8,88"
+    "Valor": "8,87"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6081,7 +6081,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MDIA3.SA",
-    "Valor": "15,36"
+    "Valor": "15,12"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6101,7 +6101,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MGLU3.SA",
-    "Valor": "8,67"
+    "Valor": "8,75"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6121,7 +6121,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MRVE3.SA",
-    "Valor": "5,39"
+    "Valor": "5,10"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6141,7 +6141,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MULT3.SA",
-    "Valor": "28,91"
+    "Valor": "28,63"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6151,7 +6151,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "MXRF11.SA",
-    "Valor": "8,75"
+    "Valor": "8,73"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6231,7 +6231,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PCAR3.SA",
-    "Valor": "3,52"
+    "Valor": "4,05"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6251,7 +6251,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PETR3.SA",
-    "Valor": "47,41"
+    "Valor": "45,94"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6261,7 +6261,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PETR4.SA",
-    "Valor": "42,18"
+    "Valor": "40,59"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6301,7 +6301,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PRIO3.SA",
-    "Valor": "57,72"
+    "Valor": "59,21"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6331,7 +6331,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "PVBI11.SA",
-    "Valor": "61,00"
+    "Valor": "61,68"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6361,7 +6361,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "QUAL3.SA",
-    "Valor": "1,71"
+    "Valor": "1,72"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6371,7 +6371,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RADL3.SA",
-    "Valor": "16,77"
+    "Valor": "16,15"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6381,7 +6381,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RECV3.SA",
-    "Valor": "9,91"
+    "Valor": "9,94"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6391,7 +6391,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RENT3.SA",
-    "Valor": "28,12"
+    "Valor": "27,41"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6411,7 +6411,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SANB11.SA",
-    "Valor": "27,49"
+    "Valor": "27,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6431,7 +6431,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SBSP3.SA",
-    "Valor": "28,70"
+    "Valor": "28,05"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6471,7 +6471,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SLCE3.SA",
-    "Valor": "17,52"
+    "Valor": "17,44"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6481,7 +6481,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "SMAL11.SA",
-    "Valor": "102,56"
+    "Valor": "100,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6501,7 +6501,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SMTO3.SA",
-    "Valor": "15,87"
+    "Valor": "15,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6521,7 +6521,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SUZB3.SA",
-    "Valor": "52,34"
+    "Valor": "51,95"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6531,7 +6531,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TAEE11.SA",
-    "Valor": "38,89"
+    "Valor": "38,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6571,7 +6571,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TEND3.SA",
-    "Valor": "15,19"
+    "Valor": "14,26"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6581,7 +6581,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TIMS3.SA",
-    "Valor": "21,81"
+    "Valor": "21,59"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6621,7 +6621,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "UGPA3.SA",
-    "Valor": "30,89"
+    "Valor": "30,78"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6671,7 +6671,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "USIM5.SA",
-    "Valor": "4,74"
+    "Valor": "4,67"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6691,7 +6691,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VALE3.SA",
-    "Valor": "58,31"
+    "Valor": "58,60"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6701,7 +6701,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VBBR3.SA",
-    "Valor": "31,80"
+    "Valor": "31,67"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6731,7 +6731,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "VISC11.SA",
-    "Valor": "100,00"
+    "Valor": "99,51"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6741,7 +6741,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VIVT3.SA",
-    "Valor": "34,84"
+    "Valor": "34,57"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6761,7 +6761,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "WEGE3.SA",
-    "Valor": "49,10"
+    "Valor": "49,23"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6821,7 +6821,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "XPML11.SA",
-    "Valor": "89,00"
+    "Valor": "89,35"
   },
   {
     "data_referencia": "2026-12-08",
@@ -6831,7 +6831,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "YDUQ3.SA",
-    "Valor": "10,70"
+    "Valor": "10,30"
   },
   {
     "data_referencia": "2026-12-08",
@@ -7021,7 +7021,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1271"
+    "Valor": "0,1287"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7041,7 +7041,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6591"
+    "Valor": "0,6582"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7051,7 +7051,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,65"
+    "Valor": "5,71"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7061,7 +7061,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "446,00"
+    "Valor": "449,56"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7071,7 +7071,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "BRL=X",
-    "Valor": "5,7107"
+    "Valor": "5,7035"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7081,7 +7081,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "47.579"
+    "Valor": "48.673"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7091,7 +7091,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CHFBRL=X",
-    "Valor": "6,6742"
+    "Valor": "6,6640"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7111,7 +7111,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CNYBRL=X",
-    "Valor": "0,8554"
+    "Valor": "0,8541"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7131,7 +7131,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0483"
+    "Valor": "0,0488"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7141,7 +7141,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5159"
+    "Valor": "0,5172"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7151,7 +7151,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.421"
+    "Valor": "1.448"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7161,7 +7161,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURBRL=X",
-    "Valor": "6,2024"
+    "Valor": "6,1944"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7171,7 +7171,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0867"
+    "Valor": "1,0864"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7181,7 +7181,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPBRL=X",
-    "Valor": "7,4329"
+    "Valor": "7,4248"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7191,7 +7191,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,3016"
+    "Valor": "1,3019"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7201,7 +7201,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,55"
+    "Valor": "1,57"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7211,7 +7211,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "JPYBRL=X",
-    "Valor": "0,0354"
+    "Valor": "0,0352"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7221,7 +7221,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,17"
+    "Valor": "7,31"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7231,7 +7231,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "34,44"
+    "Valor": "35,58"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7241,7 +7241,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "MXNBRL=X",
-    "Valor": "0,2873"
+    "Valor": "0,2876"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7251,7 +7251,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,84"
+    "Valor": "2,81"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7261,7 +7261,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0619"
+    "Valor": "0,0620"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7281,7 +7281,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "59,53"
+    "Valor": "60,84"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7291,7 +7291,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2680"
+    "Valor": "0,2695"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7301,7 +7301,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4243"
+    "Valor": "1,4261"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7311,7 +7311,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8555"
+    "Valor": "0,8558"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7321,7 +7321,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,6742"
+    "Valor": "6,6629"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7331,7 +7331,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDINR=X",
-    "Valor": "92,4100"
+    "Valor": "92,4800"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7341,7 +7341,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "160,9580"
+    "Valor": "161,3070"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7351,7 +7351,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,8360"
+    "Valor": "19,8110"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7361,7 +7361,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1220"
+    "Valor": "0,1219"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7371,7 +7371,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,7869"
+    "Valor": "0,7973"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7381,7 +7381,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^AXJO",
-    "Valor": "9.088"
+    "Valor": "9.084"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7391,7 +7391,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^HSI",
-    "Valor": "22.364"
+    "Valor": "22.443"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7401,7 +7401,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^JKSE",
-    "Valor": "5.280"
+    "Valor": "5.263"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7411,7 +7411,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KLSE",
-    "Valor": "1.535"
+    "Valor": "1.539"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7421,7 +7421,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KS11",
-    "Valor": "5.272"
+    "Valor": "5.261"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7431,7 +7431,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^N225",
-    "Valor": "59.338"
+    "Valor": "59.355"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7441,7 +7441,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^STI",
-    "Valor": "4.889"
+    "Valor": "4.906"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7451,6 +7451,6 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^TWII",
-    "Valor": "38.687"
+    "Valor": "38.633"
   }
 ];
