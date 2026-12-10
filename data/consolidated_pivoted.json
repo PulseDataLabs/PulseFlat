@@ -7391,7 +7391,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^HSI",
-    "Valor": "22.553"
+    "Valor": "22.443"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7401,7 +7401,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^JKSE",
-    "Valor": "5.353"
+    "Valor": "5.263"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7411,7 +7411,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KLSE",
-    "Valor": "1.547"
+    "Valor": "1.539"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7421,7 +7421,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KS11",
-    "Valor": "5.328"
+    "Valor": "5.261"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7431,7 +7431,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^N225",
-    "Valor": "60.012"
+    "Valor": "59.355"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7441,7 +7441,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^STI",
-    "Valor": "4.940"
+    "Valor": "4.906"
   },
   {
     "data_referencia": "2026-12-09",
@@ -7451,6 +7451,6 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^TWII",
-    "Valor": "38.977"
+    "Valor": "38.633"
   }
 ]
