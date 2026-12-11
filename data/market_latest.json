@@ -13,8 +13,8 @@
   },
   {
     "label": "IPCA 12m",
-    "value": "0,14%",
-    "reference_date": "2026-10-01",
+    "value": "0,36%",
+    "reference_date": "2026-11-01",
     "type": "neutral"
   },
   {
@@ -25,17 +25,17 @@
   },
   {
     "label": "PTAX USD Venda",
-    "value": "5,7344",
-    "reference_date": "2026-12-10",
+    "value": "5,7407",
+    "reference_date": "2026-12-11",
     "type": "up",
-    "change": "+0,86%"
+    "change": "+0,11%"
   },
   {
     "label": "PTAX USD Compra",
-    "value": "5,7338",
-    "reference_date": "2026-12-10",
+    "value": "5,7401",
+    "reference_date": "2026-12-11",
     "type": "up",
-    "change": "+0,86%"
+    "change": "+0,11%"
   },
   {
     "label": "IBOVESPA",
