@@ -1,111 +1,11 @@
 window.PULSEFLAT_LAST_UPDATES = {
-  "bacen_lfs_prazo_vencimento_segmento.csv.gz": {
-    "min": "2010-03-01",
-    "max": "2025-12-01"
-  },
-  "bcb_ptax.csv": {
-    "min": "2020-01-02",
-    "max": "2026-12-11"
-  },
-  "b3_termo_posicoes_resumo.csv": {
-    "min": "2026-09-04",
-    "max": "2026-12-10"
-  },
-  "b3_termo_posicoes_aberto.csv": {
-    "min": "2026-09-04",
-    "max": "2026-12-10"
-  },
-  "bcb_sgs.csv": {
-    "min": "2020-01-01",
-    "max": "2026-12-12"
-  },
-  "cvm_cadastro_companhias_abertas.csv": {
-    "min": "2026-12-12",
-    "max": "2026-12-12"
-  },
-  "debentures_emissoes_caracteristicas.csv.gz": {
-    "min": "2026-12-12",
-    "max": "2026-12-12"
-  },
-  "debentures_emissoes_caracteristicas_api.csv": {
-    "min": "2026-12-11",
-    "max": "2026-12-11"
-  },
-  "bacen_parcelas_capital_basileia.csv.gz": {
-    "min": "2026-06-05",
-    "max": "2026-12-12"
-  },
-  "fred_brazil_export_commodities.csv.gz": {
-    "min": "2020-01-01",
-    "max": "2026-10-01"
-  },
-  "fred_brazil_macro_fx_and_cycles.csv.gz": {
-    "min": "2020-01-01",
-    "max": "2026-12-10"
-  },
-  "fred_global_liquidity_credit_spreads.csv.gz": {
-    "min": "2020-01-01",
-    "max": "2026-12-10"
-  },
-  "bacen_negociacao_tpf_extragrupo.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-11"
-  },
-  "fred_us_macro_indicators.csv.gz": {
-    "min": "2020-01-01",
-    "max": "2026-11-01"
-  },
-  "fred_us_treasuries_yield_curve.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-11"
-  },
-  "ibge_sidra.csv": {
-    "min": "2026-12-12",
-    "max": "2026-12-12"
-  },
-  "ipea_calendario.csv": {
-    "min": "1970-01-01",
-    "max": "2030-12-01"
-  },
-  "ipea_comercio_exterior.csv": {
-    "min": "1977-01-01",
-    "max": "2026-09-01"
-  },
-  "ipea_fbcf.csv": {
-    "min": "1996-01-01",
-    "max": "2026-09-01"
-  },
-  "ipea_macroeconomia.csv": {
-    "min": "1940-07-01",
-    "max": "2026-12-01"
-  },
-  "cvm_fundos_informe_diario.csv.gz": {
-    "min": "2026-12-01",
-    "max": "2026-12-11"
-  },
-  "ipea_precos_inflacao.csv": {
-    "min": "1944-01-01",
-    "max": "2026-11-01"
-  },
-  "ipea_producao_mineral.csv": {
-    "min": "1980-01-01",
-    "max": "2026-10-01"
-  },
-  "registro_fundo_classe.csv.gz": {
-    "min": "2026-12-12",
-    "max": "2026-12-12"
-  },
-  "ipea_taxas_juros.csv": {
-    "min": "1966-12-01",
-    "max": "2026-12-01"
-  },
   "wikipedia_global_indices.csv": {
     "min": "2026-12-12",
     "max": "2026-12-12"
   },
-  "ipea_mercados_diarios.csv": {
-    "min": "1900-01-02",
-    "max": "2026-12-10"
+  "bacen_negociacao_tpf_extragrupo.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-11"
   },
   "yahoo_cambio_moedas.csv": {
     "min": "2026-05-01",
@@ -115,6 +15,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-05-28",
     "max": "2026-12-11"
   },
+  "ipea_mercados_diarios.csv": {
+    "min": "1900-01-02",
+    "max": "2026-12-10"
+  },
   "yahoo_criptoativos.csv": {
     "min": "2015-01-01",
     "max": "2026-12-12"
@@ -122,18 +26,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   "onu_pacto_global.csv": {
     "min": "2026-12-12",
     "max": "2026-12-12"
-  },
-  "yahoo_etfs.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-11"
-  },
-  "anbima_reune_negociacoes.csv.gz": {
-    "min": "2026-09-11",
-    "max": "2026-12-11"
-  },
-  "yahoo_acoes_brasileiras.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-11"
   },
   "yahoo_indices_globais.csv": {
     "min": "2026-05-28",
@@ -143,7 +35,11 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-05-29",
     "max": "2026-12-11"
   },
-  "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
+  "yahoo_etfs.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-11"
+  },
+  "yahoo_acoes_brasileiras.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-11"
   },
@@ -152,6 +48,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "max": "2026-12-11"
   },
   "yahoo_fiis_fiagros.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-11"
+  },
+  "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-11"
   },

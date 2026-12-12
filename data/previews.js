@@ -263,1206 +263,6 @@ window.PULSEFLAT_PREVIEWS = {
       ]
     ]
   },
-  "b3_termo_posicoes_resumo.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "total_empresas_termo",
-      "quantidade_contratos",
-      "quantidade_ativos",
-      "valor_contratos"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "372",
-        "28735",
-        "320022260",
-        "4753057387.3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "373",
-        "28659",
-        "320697053",
-        "4877619082.31"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "372",
-        "28396",
-        "312305772",
-        "4656999781.57"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "371",
-        "28209",
-        "317586905",
-        "4765754057.6"
-      ],
-      [
-        "2026-12-11",
-        "2026-12-04",
-        "371",
-        "28097",
-        "317522382",
-        "4744832895.26"
-      ],
-      [
-        "2026-12-10",
-        "2026-12-03",
-        "371",
-        "28497",
-        "320705335",
-        "4801602000.58"
-      ],
-      [
-        "2026-12-09",
-        "2026-12-02",
-        "370",
-        "28300",
-        "320106939",
-        "4807228010.07"
-      ],
-      [
-        "2026-12-08",
-        "2026-12-01",
-        "370",
-        "28294",
-        "310828149",
-        "4740971820.74"
-      ],
-      [
-        "2026-12-07",
-        "2026-11-30",
-        "367",
-        "28203",
-        "307699997",
-        "4717888486.19"
-      ],
-      [
-        "2026-12-04",
-        "2026-11-27",
-        "367",
-        "28643",
-        "314357549",
-        "4932413015.45"
-      ],
-      [
-        "2026-12-02",
-        "2026-11-25",
-        "362",
-        "28672",
-        "317016710",
-        "5023964622.16"
-      ],
-      [
-        "2026-12-01",
-        "2026-11-24",
-        "361",
-        "28902",
-        "319404779",
-        "5130046194.83"
-      ],
-      [
-        "2026-11-30",
-        "2026-11-23",
-        "361",
-        "28928",
-        "319565237",
-        "5229979578.4"
-      ],
-      [
-        "2026-11-27",
-        "2026-11-19",
-        "363",
-        "29511",
-        "332900179",
-        "5725153877.79"
-      ],
-      [
-        "2026-11-26",
-        "2026-11-18",
-        "363",
-        "29993",
-        "338317578",
-        "5874057300.09"
-      ]
-    ]
-  },
-  "b3_isin_ativos.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_geracao",
-      "acao",
-      "codigo_isin",
-      "codigo_emissor",
-      "codigo_cfi",
-      "descricao_ativo",
-      "ano_emissao",
-      "data_emissao",
-      "ano_expiracao",
-      "data_expiracao",
-      "taxa_juros",
-      "moeda",
-      "valor_nominal",
-      "preco_exercicio",
-      "indexador",
-      "percentual_indexador",
-      "data_acao",
-      "codigo_cetip",
-      "codigo_selic",
-      "codigo_pais",
-      "tipo_ativo",
-      "codigo_categoria",
-      "codigo_especie",
-      "data_base",
-      "numero_emissao",
-      "numero_serie",
-      "tipo_emissao",
-      "tipo_ativo_objeto",
-      "tipo_entrega",
-      "tipo_fundo",
-      "tipo_garantias",
-      "tipo_juros",
-      "tipo_mercado",
-      "tipo_status_isin",
-      "tipo_vencimento",
-      "tipo_protecao",
-      "tipo_politica_distribuicao_fundos",
-      "tipo_politica_investimento_fundo",
-      "tipo_forma",
-      "tipo_estilo_opcao",
-      "numero_serie_opcao",
-      "codigo_frequencia_juros",
-      "situacao_isin",
-      "data_primeiro_pagamento_juros",
-      "exchange"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZWZZACNOR0",
-        "ZWZZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZXAZACNOR1",
-        "ZXAZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZZXAACNOR1",
-        "ZZXA",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZZGRCTF003",
-        "ZZGR",
-        "CMXXXS",
-        "COTAS COTAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "CTF",
-        "C",
-        "ZZ",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "C",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "",
-        "G",
-        "L",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZZF1CTF007",
-        "ZZF1",
-        "CMXXXS",
-        "COTAS COTAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "CTF",
-        "C",
-        "ZZ",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "O",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "",
-        "I",
-        "L",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZZDTDBS021",
-        "ZZDT",
-        "DBVUBR",
-        "DEBENTURES SIMPLES 2 EMISSAO SERIE UNICA",
-        "2023",
-        "2023-03-28",
-        "2028",
-        "2028-03-28",
-        "2.95",
-        "BRL",
-        "1000",
-        "",
-        "DI1",
-        "100",
-        "",
-        "",
-        "",
-        "BR",
-        "DBS",
-        "D",
-        "ZZ",
-        "",
-        "2",
-        "1",
-        "D",
-        "",
-        "",
-        "",
-        "UQ",
-        "V",
-        "",
-        "N",
-        "B",
-        "",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "M",
-        "A",
-        "2023-06-28",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "N",
-        "BRZZAKACNPE3",
-        "ZZAK",
-        "EPNNPR",
-        "ACOES NOMINATIVAS ACOES PREFERENCIAIS CLASSE E",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "PE",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYQZACNOR5",
-        "ZYQZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYMZACNPR1",
-        "ZYMZ",
-        "EPNNPR",
-        "ACOES NOMINATIVAS ACOES PREFERENCIAIS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "PR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYMZACNOR4",
-        "ZYMZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYIZACNOR2",
-        "ZYIZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYGZACNOR6",
-        "ZYGZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYFZACNOR8",
-        "ZYFZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZYCZACNOR5",
-        "ZYCZ",
-        "ESVUFR",
-        "ACOES NOMINATIVAS ACOES ORDINARIAS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "OR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "A",
-        "BRZXQZACNPR4",
-        "ZXQZ",
-        "EPNNPR",
-        "ACOES NOMINATIVAS ACOES PREFERENCIAIS",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BRL",
-        "0",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "BR",
-        "ACN",
-        "E",
-        "PR",
-        "",
-        "",
-        "",
-        "D",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "N",
-        "",
-        "N",
-        "",
-        "",
-        "R",
-        "",
-        "",
-        "",
-        "A",
-        "",
-        "B3"
-      ]
-    ]
-  },
-  "b3_termo_posicoes_aberto.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo",
-      "empresa",
-      "tipo",
-      "quantidade_contratos",
-      "quantidade_ativos",
-      "valor_contratos",
-      "preco_medio_termo"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "FIQE3T",
-        "UNIFIQUE TELECOMUNICAÇÕES S.A.",
-        "ON NM",
-        "20",
-        "1087600",
-        "6059855.11",
-        "5.57"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "UNIP6T",
-        "UNIPAR CARBOCLORO S.A.",
-        "PNB",
-        "89",
-        "10100",
-        "591297.92",
-        "58.54"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "YDUQ3T",
-        "YDUQS PARTICIPACOES S.A.",
-        "ON NM",
-        "28",
-        "79600",
-        "959308.36",
-        "12.05"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "XPSF11T",
-        "XP SELECTION FDO DE FII RESP LIM",
-        "CI ER",
-        "2",
-        "245812",
-        "1655234.1",
-        "6.73"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "XPML11T",
-        "XP MALLS FDO INV IMOB FII RESP LIM",
-        "CI",
-        "29",
-        "90020",
-        "9579833.56",
-        "106.42"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "XPLG11T",
-        "XP LOG FDO INV IMOB - FII",
-        "CI ER",
-        "11",
-        "23552",
-        "2242658.54",
-        "95.22"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "XPBR31T",
-        "XP INC.",
-        "DR1",
-        "66",
-        "77582",
-        "7602588.73",
-        "97.99"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "WIZC3T",
-        "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
-        "ON NM",
-        "18",
-        "19000",
-        "136443.41",
-        "7.18"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "WHRL4T",
-        "WHIRLPOOL S.A.",
-        "PN",
-        "4",
-        "8500",
-        "29120.0",
-        "3.43"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "WEST3T",
-        "WESTWING COMERCIO VAREJISTA S.A.",
-        "ON NM",
-        "5",
-        "101589",
-        "369220.91",
-        "3.63"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "WEGE3T",
-        "WEG S.A.",
-        "ON NM",
-        "82",
-        "55428",
-        "2837512.61",
-        "51.19"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "WALM34T",
-        "WALMART INC.",
-        "DRN",
-        "2",
-        "10000",
-        "362290.27",
-        "36.23"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "VULC3T",
-        "VULCABRAS S.A.",
-        "ON NM",
-        "80",
-        "71299",
-        "904970.91",
-        "12.69"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "VIVA3T",
-        "VIVARA PARTICIPAÇOES S.A",
-        "ON NM",
-        "194",
-        "227600",
-        "4194813.31",
-        "18.43"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "VITT3T",
-        "VITTIA S.A.",
-        "ON NM",
-        "2",
-        "15000",
-        "51351.98",
-        "3.42"
-      ]
-    ]
-  },
-  "bcb_sgs.csv": {
-    "headers": [
-      "data_captura",
-      "codigo_serie",
-      "nome_serie",
-      "data_referencia",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-11",
-        "5.7407"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-10",
-        "5.7344"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-09",
-        "5.6853"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-08",
-        "5.7726"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-07",
-        "5.6706"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-04",
-        "5.6934"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-03",
-        "5.6065"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-02",
-        "5.5912"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-12-01",
-        "5.5686"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-30",
-        "5.5501"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-27",
-        "5.5430"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-26",
-        "5.7446"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-25",
-        "5.8825"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-24",
-        "5.8573"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "Dólar americano - venda (R$/US$)",
-        "2026-11-23",
-        "5.9708"
-      ]
-    ]
-  },
   "cvm_cadastro_companhias_abertas.csv": {
     "headers": [
       "data_captura",
@@ -2312,6 +1112,434 @@ window.PULSEFLAT_PREVIEWS = {
         "DIRETOR DE RELAÇÕES COM INVESTIDORES",
         "RJ",
         ""
+      ]
+    ]
+  },
+  "bcb_sgs.csv": {
+    "headers": [
+      "data_captura",
+      "codigo_serie",
+      "nome_serie",
+      "data_referencia",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-11",
+        "5.7407"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-10",
+        "5.7344"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-09",
+        "5.6853"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-08",
+        "5.7726"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-07",
+        "5.6706"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-04",
+        "5.6934"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-03",
+        "5.6065"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-02",
+        "5.5912"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-12-01",
+        "5.5686"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-30",
+        "5.5501"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-27",
+        "5.5430"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-26",
+        "5.7446"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-25",
+        "5.8825"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-24",
+        "5.8573"
+      ],
+      [
+        "2026-12-12",
+        "1",
+        "Dólar americano - venda (R$/US$)",
+        "2026-11-23",
+        "5.9708"
+      ]
+    ]
+  },
+  "b3_termo_posicoes_resumo.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "total_empresas_termo",
+      "quantidade_contratos",
+      "quantidade_ativos",
+      "valor_contratos"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "372",
+        "28735",
+        "320022260",
+        "4753057387.3"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "373",
+        "28659",
+        "320697053",
+        "4877619082.31"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "372",
+        "28396",
+        "312305772",
+        "4656999781.57"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "371",
+        "28209",
+        "317586905",
+        "4765754057.6"
+      ],
+      [
+        "2026-12-11",
+        "2026-12-04",
+        "371",
+        "28097",
+        "317522382",
+        "4744832895.26"
+      ],
+      [
+        "2026-12-10",
+        "2026-12-03",
+        "371",
+        "28497",
+        "320705335",
+        "4801602000.58"
+      ],
+      [
+        "2026-12-09",
+        "2026-12-02",
+        "370",
+        "28300",
+        "320106939",
+        "4807228010.07"
+      ],
+      [
+        "2026-12-08",
+        "2026-12-01",
+        "370",
+        "28294",
+        "310828149",
+        "4740971820.74"
+      ],
+      [
+        "2026-12-07",
+        "2026-11-30",
+        "367",
+        "28203",
+        "307699997",
+        "4717888486.19"
+      ],
+      [
+        "2026-12-04",
+        "2026-11-27",
+        "367",
+        "28643",
+        "314357549",
+        "4932413015.45"
+      ],
+      [
+        "2026-12-02",
+        "2026-11-25",
+        "362",
+        "28672",
+        "317016710",
+        "5023964622.16"
+      ],
+      [
+        "2026-12-01",
+        "2026-11-24",
+        "361",
+        "28902",
+        "319404779",
+        "5130046194.83"
+      ],
+      [
+        "2026-11-30",
+        "2026-11-23",
+        "361",
+        "28928",
+        "319565237",
+        "5229979578.4"
+      ],
+      [
+        "2026-11-27",
+        "2026-11-19",
+        "363",
+        "29511",
+        "332900179",
+        "5725153877.79"
+      ],
+      [
+        "2026-11-26",
+        "2026-11-18",
+        "363",
+        "29993",
+        "338317578",
+        "5874057300.09"
+      ]
+    ]
+  },
+  "b3_termo_posicoes_aberto.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo",
+      "empresa",
+      "tipo",
+      "quantidade_contratos",
+      "quantidade_ativos",
+      "valor_contratos",
+      "preco_medio_termo"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "FIQE3T",
+        "UNIFIQUE TELECOMUNICAÇÕES S.A.",
+        "ON NM",
+        "20",
+        "1087600",
+        "6059855.11",
+        "5.57"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "UNIP6T",
+        "UNIPAR CARBOCLORO S.A.",
+        "PNB",
+        "89",
+        "10100",
+        "591297.92",
+        "58.54"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "YDUQ3T",
+        "YDUQS PARTICIPACOES S.A.",
+        "ON NM",
+        "28",
+        "79600",
+        "959308.36",
+        "12.05"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "XPSF11T",
+        "XP SELECTION FDO DE FII RESP LIM",
+        "CI ER",
+        "2",
+        "245812",
+        "1655234.1",
+        "6.73"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "XPML11T",
+        "XP MALLS FDO INV IMOB FII RESP LIM",
+        "CI",
+        "29",
+        "90020",
+        "9579833.56",
+        "106.42"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "XPLG11T",
+        "XP LOG FDO INV IMOB - FII",
+        "CI ER",
+        "11",
+        "23552",
+        "2242658.54",
+        "95.22"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "XPBR31T",
+        "XP INC.",
+        "DR1",
+        "66",
+        "77582",
+        "7602588.73",
+        "97.99"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "WIZC3T",
+        "WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A.",
+        "ON NM",
+        "18",
+        "19000",
+        "136443.41",
+        "7.18"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "WHRL4T",
+        "WHIRLPOOL S.A.",
+        "PN",
+        "4",
+        "8500",
+        "29120.0",
+        "3.43"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "WEST3T",
+        "WESTWING COMERCIO VAREJISTA S.A.",
+        "ON NM",
+        "5",
+        "101589",
+        "369220.91",
+        "3.63"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "WEGE3T",
+        "WEG S.A.",
+        "ON NM",
+        "82",
+        "55428",
+        "2837512.61",
+        "51.19"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "WALM34T",
+        "WALMART INC.",
+        "DRN",
+        "2",
+        "10000",
+        "362290.27",
+        "36.23"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "VULC3T",
+        "VULCABRAS S.A.",
+        "ON NM",
+        "80",
+        "71299",
+        "904970.91",
+        "12.69"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "VIVA3T",
+        "VIVARA PARTICIPAÇOES S.A",
+        "ON NM",
+        "194",
+        "227600",
+        "4194813.31",
+        "18.43"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "VITT3T",
+        "VITTIA S.A.",
+        "ON NM",
+        "2",
+        "15000",
+        "51351.98",
+        "3.42"
       ]
     ]
   },
@@ -4195,790 +3423,6 @@ window.PULSEFLAT_PREVIEWS = {
       ]
     ]
   },
-  "bacen_parcelas_capital_basileia.csv.gz": {
-    "headers": [
-      "data_captura",
-      "TipoInstituicao",
-      "CodInst",
-      "AnoMes",
-      "NomeRelatorio",
-      "NumeroRelatorio",
-      "Grupo",
-      "Conta",
-      "NomeColuna",
-      "DescricaoColuna",
-      "Saldo",
-      "tipo_instituicao_label"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "1",
-        "C0089007",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79655",
-        "RWAacs \n(g4)",
-        "Parcela do RWA referente ao risco das operações sujeitas à variação do preço de ações",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089007",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Patrimônio de Referência para Comparação com o RWA",
-        "79648",
-        "Capital Nível II \n(d)",
-        "Parcela do capital composta por instrumentos subordinados, elegíveis como patrimônio regulatório, aptos a absorver perdas durante o funcionamento da instituição",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Patrimônio de Referência para Comparação com o RWA - Patrimônio de Referência Nível I para Comparação com RWA",
-        "79646",
-        "Capital Complementar \n(b)",
-        "Instrumentos de capital e dívida perpétuos, elegíveis como patrimônio regulatório",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Patrimônio de Referência para Comparação com o RWA - Patrimônio de Referência Nível I para Comparação com RWA",
-        "79645",
-        "Capital Principal para Comparação com RWA \n(a)",
-        "Parcela do capital de melhor qualidade e imediatamente disponível para absorver perdas",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Patrimônio de Referência para Comparação com o RWA",
-        "79649",
-        "Patrimônio de Referência para Comparação com o RWA \n(e)",
-        "Montante de capital regulatório formado pela soma das parcelas de Capital Nível I e Capital Nível II",
-        "9221928.17",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Patrimônio de Referência para Comparação com o RWA",
-        "79648",
-        "Capital Nível II \n(d)",
-        "Parcela do capital composta por instrumentos subordinados, elegíveis como patrimônio regulatório, aptos a absorver perdas durante o funcionamento da instituição",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79655",
-        "RWAacs \n(g4)",
-        "Parcela do RWA referente ao risco das operações sujeitas à variação do preço de ações",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79654",
-        "RWAjur \n(g3)",
-        "Parcela do RWA referente às exposições sujeitas à variação de taxas de juros e cupons",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79653",
-        "RWAcom \n(g2)",
-        "Parcela do RWA referente ao risco das operações sujeitas à variação do preço de mercadorias (commodities)",
-        "",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79652",
-        "RWAcam \n(g1)",
-        "Parcela do RWA referente às exposições em ouro, em moeda estrangeira e em ativos sujeitos à variação cambial",
-        "0",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "79651",
-        "RWA para Risco de Mercado \n(g) = (g1) + (g2) + (g3) + (g4) + (g5) + (g6)",
-        "Parcela do RWA referente à exposição ao risco de mercado",
-        "0",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "142840",
-        "RWAdrc \n(g6)",
-        "Parcela do RWA relativa às exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação.",
-        "0",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA) - RWA para Risco de Mercado",
-        "134460",
-        "RWAcva \n(g5)",
-        "CVA - Ajuste para derivativos decorrente de variação da qualidade creditícia da contraparte",
-        "0",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA)",
-        "79665",
-        "Ativos Ponderados pelo Risco (RWA) \n(j) = (f) + (g) + (h) + (i)",
-        "Corresponde à soma das parcelas referentes à exposição aos riscos de Crédito, de Mercado e Operacional",
-        "47726539.35",
-        "conglomerados_prudenciais"
-      ],
-      [
-        "2026-12-12",
-        "1",
-        "C0089021",
-        "202609",
-        "Informações de Capital",
-        "5",
-        "Ativos Ponderados pelo Risco (RWA)",
-        "79656",
-        "RWA para Risco Operacional \n(h)",
-        "Parcela do RWA referente à exposição ao risco operacional",
-        "0",
-        "conglomerados_prudenciais"
-      ]
-    ]
-  },
-  "fred_brazil_export_commodities.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "minerio_ferro_global_usd",
-      "soja_global_usd",
-      "petroleo_brent_global_usd",
-      "acucar_global_usd",
-      "cafe_arabica_global_usd",
-      "registro_hash"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "94.31",
-        "458.83",
-        "108.41",
-        "41.5614",
-        "335.1427",
-        "db66f6d4088738ded95f353a"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "100.44",
-        "481.72",
-        "102.09",
-        "38.33",
-        "330.0345",
-        "9c8ebe7e3af0962015c3519f"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "99.62",
-        "449.04",
-        "88.07",
-        "37.2095",
-        "360.6319",
-        "7b6b4eef22c13f3816e65153"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "101.6",
-        "442.45",
-        "83.73",
-        "36.0586",
-        "359.1623",
-        "9a941b535c236aa2b1e2b8f6"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "103.79",
-        "414.54",
-        "84.49",
-        "35.5",
-        "307.8264",
-        "01522f99b6ca05e89a42343f"
-      ],
-      [
-        "2026-12-12",
-        "2026-05-01",
-        "111.63",
-        "439.15",
-        "103.84",
-        "36.0048",
-        "315.0595",
-        "7c2748ca3e534492d0d5c1a1"
-      ],
-      [
-        "2026-12-12",
-        "2026-04-01",
-        "109.39",
-        "425.29",
-        "102.81",
-        "34.7568",
-        "331.2227",
-        "cbd1854b6a2c6695b30df1c2"
-      ],
-      [
-        "2026-12-12",
-        "2026-03-01",
-        "107.58",
-        "426.6",
-        "99.41",
-        "33.4045",
-        "334.1118",
-        "b788d8732cce9fc5e7f6fbce"
-      ],
-      [
-        "2026-12-12",
-        "2026-02-01",
-        "100.97",
-        "409.48",
-        "69.41",
-        "31.8245",
-        "321.3525",
-        "466350c28a85c1bed3081fb0"
-      ],
-      [
-        "2026-12-12",
-        "2026-01-01",
-        "107.45",
-        "383.24",
-        "64.59",
-        "33.3745",
-        "363.9105",
-        "1455b90d31e597fc109ab256"
-      ],
-      [
-        "2026-12-12",
-        "2025-12-01",
-        "107.59",
-        "391.55",
-        "61.81",
-        "33.1723",
-        "380.4173",
-        "7c98190918465a45e225c485"
-      ],
-      [
-        "2026-12-12",
-        "2025-11-01",
-        "106.23",
-        "410.17",
-        "63.69",
-        "33.6075",
-        "409.679",
-        "255afa6e1186b7f5bda5234d"
-      ],
-      [
-        "2026-12-12",
-        "2025-10-01",
-        "106.87",
-        "371.57",
-        "63.98",
-        "34.75",
-        "403.7926",
-        "e5f0c21eac6e2a61565215e2"
-      ],
-      [
-        "2026-12-12",
-        "2025-09-01",
-        "106.41",
-        "368.57",
-        "67.61",
-        "36.0932",
-        "399.5514",
-        "52c18d44b537adf367f65ca1"
-      ],
-      [
-        "2026-12-12",
-        "2025-08-01",
-        "103.29",
-        "372.96",
-        "67.24",
-        "36.9219",
-        "365.6857",
-        "63374b57730fa55806da3648"
-      ]
-    ]
-  },
-  "fred_brazil_macro_fx_and_cycles.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "cambio_brl_usd_fed",
-      "reer_bis_brasil",
-      "neer_bis_brasil",
-      "cli_ocde_brasil",
-      "confianca_consumidor_ocde",
-      "confianca_empresarial_ocde",
-      "spread_high_yield_emergentes_oas",
-      "registro_hash"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.22",
-        "622f0885d28db0019103fa3e"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.17",
-        "7489874491d0a7ee5faf4aba"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.15",
-        "5922c7e6360a5d09fbca7b8f"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.18",
-        "92a2e0050ffc3f48f2761f1c"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "5.6746",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.15",
-        "26df929660be5549812e80f8"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "5.6163",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.09",
-        "1db262807747cfbb522b7035"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "5.5865",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.07",
-        "6534fc1bc87a39c4937c722a"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "5.5697",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.09",
-        "b5893dc889c738d194576171"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-30",
-        "5.5675",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.15",
-        "6c10589654d60856016a62cb"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-27",
-        "5.5338",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.34",
-        "a08340c87fefc43fbadb252e"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-26",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.52",
-        "d1d82426bce2ed9862046d0a"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-25",
-        "5.8265",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.52",
-        "2f3e32e444a53ead110e9f8e"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-24",
-        "5.8964",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.38",
-        "4b608fcad3824ea470800d95"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-23",
-        "5.9847",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.32",
-        "aea058a1de516dcaa68adfe9"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-20",
-        "5.9488",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4.35",
-        "35f1ff97ed7dc4d417e93658"
-      ]
-    ]
-  },
-  "fred_global_liquidity_credit_spreads.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "fed_funds_rate",
-      "sofr_rate",
-      "credit_spread_corp_ig",
-      "credit_spread_corp_hy",
-      "credit_spread_em_hy",
-      "vix",
-      "dxy_broad",
-      "registro_hash"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "4.14",
-        "4.15",
-        "0.97",
-        "3.76",
-        "9.2",
-        "26.23",
-        "",
-        "639a801f99cad7a1ccc0e6c1"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "3.89",
-        "3.91",
-        "0.95",
-        "3.65",
-        "9.18",
-        "20.73",
-        "",
-        "92cf7d17006fae3415d9e5bf"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "3.89",
-        "3.91",
-        "0.95",
-        "3.6",
-        "9.2",
-        "21.83",
-        "",
-        "ec7209a59738b9cbfd34e885"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "3.89",
-        "3.91",
-        "0.96",
-        "3.63",
-        "9.21",
-        "23.26",
-        "",
-        "545f24bd34a1b4abc60e753c"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-06",
-        "3.89",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "9d343648d1f042405fabe7bf"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-05",
-        "3.89",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "3b75e4e046c9ce2b1348146f"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "3.89",
-        "3.91",
-        "0.94",
-        "3.55",
-        "8.98",
-        "21.67",
-        "124.5892",
-        "127e4d92de9c0ecac4549818"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "3.89",
-        "3.93",
-        "0.93",
-        "3.48",
-        "9",
-        "18.46",
-        "124.6154",
-        "2dd7840e6a9c0a2c02bfd5a5"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "3.89",
-        "3.99",
-        "0.94",
-        "3.48",
-        "8.98",
-        "18.21",
-        "124.4114",
-        "1b7d807a80b2e52f38889236"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "3.89",
-        "4.02",
-        "0.95",
-        "3.51",
-        "8.98",
-        "19.08",
-        "124.3031",
-        "590542330cdb84bf66299a35"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-30",
-        "3.89",
-        "4.03",
-        "0.96",
-        "3.6",
-        "8.93",
-        "21.85",
-        "124.3334",
-        "112e855b709e6ed479d4bf1e"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-29",
-        "3.88",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "56118a5b2cc7fe68e0923ea6"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-28",
-        "3.88",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "e780a45abd942c428f07efb9"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-27",
-        "3.88",
-        "3.98",
-        "0.97",
-        "3.68",
-        "9.06",
-        "23.76",
-        "123.9881",
-        "b59cfc438607d47822d6a167"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-26",
-        "3.88",
-        "",
-        "0.99",
-        "3.77",
-        "9.18",
-        "26.8",
-        "",
-        "8f075004c4ca88990ff266c4"
-      ]
-    ]
-  },
   "bacen_negociacao_tpf_extragrupo.csv.gz": {
     "headers": [
       "data_mov",
@@ -5383,1435 +3827,167 @@ window.PULSEFLAT_PREVIEWS = {
       ]
     ]
   },
-  "fred_us_macro_indicators.csv.gz": {
+  "fred_brazil_export_commodities.csv.gz": {
     "headers": [
       "data_captura",
       "data_referencia",
-      "cpi_headline",
-      "cpi_core",
-      "pce_headline",
-      "pce_core",
-      "nonfarm_payroll",
-      "unemployment_rate",
+      "minerio_ferro_global_usd",
+      "soja_global_usd",
+      "petroleo_brent_global_usd",
+      "acucar_global_usd",
+      "cafe_arabica_global_usd",
       "registro_hash"
     ],
     "rows": [
       [
         "2026-12-12",
-        "2026-11-01",
-        "337.196",
-        "340.732",
-        "",
-        "",
-        "159209",
-        "4",
-        "4023ee08eb62c0ca0f577171"
-      ],
-      [
-        "2026-12-12",
         "2026-10-01",
-        "337.476",
-        "339.9",
-        "132.703",
-        "131.312",
-        "159215",
-        "4.1",
-        "2da1f1e759c9d9fb1f9a0adc"
+        "94.31",
+        "458.83",
+        "108.41",
+        "41.5614",
+        "335.1427",
+        "db66f6d4088738ded95f353a"
       ],
       [
         "2026-12-12",
         "2026-09-01",
-        "336.298",
-        "338.896",
-        "132.283",
-        "130.929",
-        "159071",
-        "4.2",
-        "edb9262cf61d79cbc9f553bd"
+        "100.44",
+        "481.72",
+        "102.09",
+        "38.33",
+        "330.0345",
+        "9c8ebe7e3af0962015c3519f"
       ],
       [
         "2026-12-12",
         "2026-08-01",
-        "334.131",
-        "337.765",
-        "131.625",
-        "130.505",
-        "159068",
-        "4.1",
-        "d0c24e7081725d9904e28bda"
+        "99.62",
+        "449.04",
+        "88.07",
+        "37.2095",
+        "360.6319",
+        "7b6b4eef22c13f3816e65153"
       ],
       [
         "2026-12-12",
         "2026-07-01",
-        "332.813",
-        "336.789",
-        "131.185",
-        "130.148",
-        "158882",
-        "4.1",
-        "d7e959b523a9ad57c6af9b3b"
+        "101.6",
+        "442.45",
+        "83.73",
+        "36.0586",
+        "359.1623",
+        "9a941b535c236aa2b1e2b8f6"
       ],
       [
         "2026-12-12",
         "2026-06-01",
-        "332.568",
-        "336.065",
-        "131.106",
-        "129.969",
-        "158892",
-        "4.2",
-        "392130a495078b35e118fa44"
+        "103.79",
+        "414.54",
+        "84.49",
+        "35.5",
+        "307.8264",
+        "01522f99b6ca05e89a42343f"
       ],
       [
         "2026-12-12",
         "2026-05-01",
-        "333.979",
-        "336.121",
-        "131.241",
-        "129.796",
-        "158861",
-        "4.3",
-        "7409ac9828d62656176835bd"
+        "111.63",
+        "439.15",
+        "103.84",
+        "36.0048",
+        "315.0595",
+        "7c2748ca3e534492d0d5c1a1"
       ],
       [
         "2026-12-12",
         "2026-04-01",
-        "332.407",
-        "335.423",
-        "130.672",
-        "129.395",
-        "158798",
-        "4.3",
-        "00718ec3e85da7c2d26c28df"
+        "109.39",
+        "425.29",
+        "102.81",
+        "34.7568",
+        "331.2227",
+        "cbd1854b6a2c6695b30df1c2"
       ],
       [
         "2026-12-12",
         "2026-03-01",
-        "330.293",
-        "334.165",
-        "130.105",
-        "129.03",
-        "158650",
-        "4.3",
-        "5e61a77dde01c0e38597e124"
+        "107.58",
+        "426.6",
+        "99.41",
+        "33.4045",
+        "334.1118",
+        "b788d8732cce9fc5e7f6fbce"
       ],
       [
         "2026-12-12",
         "2026-02-01",
-        "327.46",
-        "333.512",
-        "129.293",
-        "128.701",
-        "158436",
-        "4.4",
-        "5afd3bbc67295707edb0be1e"
+        "100.97",
+        "409.48",
+        "69.41",
+        "31.8245",
+        "321.3525",
+        "466350c28a85c1bed3081fb0"
       ],
       [
         "2026-12-12",
         "2026-01-01",
-        "326.588",
-        "332.793",
-        "128.845",
-        "128.27",
-        "158592",
-        "4.3",
-        "24f8716f10b1dc311a355e0a"
+        "107.45",
+        "383.24",
+        "64.59",
+        "33.3745",
+        "363.9105",
+        "1455b90d31e597fc109ab256"
       ],
       [
         "2026-12-12",
         "2025-12-01",
-        "326.031",
-        "331.814",
-        "128.455",
-        "127.765",
-        "158432",
-        "4.4",
-        "89db8c0f4c1b1df6490d9b6a"
+        "107.59",
+        "391.55",
+        "61.81",
+        "33.1723",
+        "380.4173",
+        "7c98190918465a45e225c485"
       ],
       [
-        "2026-11-30",
+        "2026-12-12",
         "2025-11-01",
-        "325.063",
-        "331.043",
-        "128.045",
-        "127.363",
-        "158449",
-        "4.5",
-        "596790616b8cbfe2164c2fb0"
+        "106.23",
+        "410.17",
+        "63.69",
+        "33.6075",
+        "409.679",
+        "255afa6e1186b7f5bda5234d"
       ],
       [
-        "2026-10-31",
+        "2026-12-12",
         "2025-10-01",
-        "",
-        "",
-        "127.79",
-        "127.165",
-        "158408",
-        "",
-        "71b3a60688f830b05fabfda4"
+        "106.87",
+        "371.57",
+        "63.98",
+        "34.75",
+        "403.7926",
+        "e5f0c21eac6e2a61565215e2"
       ],
       [
-        "2026-09-30",
+        "2026-12-12",
         "2025-09-01",
-        "324.245",
-        "330.418",
-        "127.601",
-        "126.94",
-        "158548",
-        "4.4",
-        "21fff5577bfb7da924204ba2"
-      ]
-    ]
-  },
-  "fred_us_treasuries_yield_curve.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "dgs3mo",
-      "dgs2",
-      "dgs5",
-      "dgs10",
-      "dgs30",
-      "t10y2y_spread",
-      "t5y_breakeven",
-      "t10y_breakeven",
-      "registro_hash"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "0.14",
-        "2.09",
-        "2.09",
-        "b325ac45cf93eec84b0ea2fc"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "4.36",
-        "4.78",
-        "4.78",
-        "4.93",
-        "5.3",
-        "0.15",
-        "2.14",
-        "2.13",
-        "859701cd3c5e0ffd5d4de82e"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "4.38",
-        "4.78",
-        "4.78",
-        "4.92",
-        "5.31",
-        "0.14",
-        "2.14",
-        "2.11",
-        "d5eec36fdb262fbddddb653c"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "4.37",
-        "4.83",
-        "4.85",
-        "5.01",
-        "5.38",
-        "0.18",
-        "2.13",
-        "2.13",
-        "981a7e2458f32e1bcdf66d93"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "4.37",
-        "4.79",
-        "4.84",
-        "5.01",
-        "5.37",
-        "0.22",
-        "2.11",
-        "2.12",
-        "f3d99e59af04f67f4c06b374"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "4.34",
-        "4.79",
-        "4.85",
-        "5.01",
-        "5.37",
-        "0.22",
-        "2.12",
-        "2.11",
-        "b49047da51dea71bdd8c04ed"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "4.34",
-        "4.86",
-        "4.92",
-        "5.08",
-        "5.42",
-        "0.22",
-        "2.15",
-        "2.13",
-        "14c568dca29f3a5deb2728fc"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "4.33",
-        "4.86",
-        "4.91",
-        "5.07",
-        "5.42",
-        "0.21",
-        "2.19",
-        "2.16",
-        "9dc247f74144e69b38c99fd0"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "4.32",
-        "4.84",
-        "4.89",
-        "5.06",
-        "5.41",
-        "0.22",
-        "2.2",
-        "2.18",
-        "1a5e4aaecc83625075ae622b"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-30",
-        "4.32",
-        "4.74",
-        "4.76",
-        "4.93",
-        "5.31",
-        "0.19",
-        "2.17",
-        "2.15",
-        "1d3adfbb67903a05a43fd603"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-27",
-        "4.35",
-        "4.69",
-        "4.74",
-        "4.94",
-        "5.33",
-        "0.25",
-        "2.16",
-        "2.15",
-        "0f27d2db81c9493dcaac27fa"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-25",
-        "4.34",
-        "4.61",
-        "4.65",
-        "4.85",
-        "5.24",
-        "0.24",
-        "2.13",
-        "2.12",
-        "a6304e49966fc3d2760669ef"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-24",
-        "4.36",
-        "4.63",
-        "4.69",
-        "4.91",
-        "5.3",
-        "0.28",
-        "2.11",
-        "2.12",
-        "e922d50cb31085cc7db17229"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-23",
-        "4.37",
-        "4.63",
-        "4.74",
-        "4.92",
-        "5.29",
-        "0.29",
-        "2.15",
-        "2.13",
-        "1ba8d4a3381525ff2ee145f4"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-20",
-        "4.32",
-        "4.63",
-        "4.71",
-        "4.92",
-        "5.31",
-        "0.29",
-        "2.18",
-        "2.15",
-        "20624398f7237c00c3ef3094"
-      ]
-    ]
-  },
-  "ibge_sidra.csv": {
-    "headers": [
-      "data_captura",
-      "serie_id",
-      "nome_serie",
-      "fonte",
-      "periodo_referencia",
-      "data_modificacao"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "2º Trimestre de 2019",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "3º Trimestre de 2019",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "2º Trimestre de 2026",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "1º Trimestre de 2026",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "4º Trimestre de 2025",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "3º Trimestre de 2025",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "2º Trimestre de 2025",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "1º Trimestre de 2025",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "4º Trimestre de 2024",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "3º Trimestre de 2024",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "2º Trimestre de 2024",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "1º Trimestre de 2024",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "4º Trimestre de 2023",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "3º Trimestre de 2023",
-        "2026-12-02"
-      ],
-      [
-        "2026-12-12",
-        "1621",
-        "INPC — Variação por item",
-        "IBGE",
-        "2º Trimestre de 2023",
-        "2026-12-02"
-      ]
-    ]
-  },
-  "ipea_calendario.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2030-12-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "21.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-11-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "20.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-10-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "23.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-09-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "21.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-08-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "22.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-07-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "23.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-06-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "19.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-05-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "22.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-04-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "21.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-03-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "20.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-02-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "20.0"
-      ],
-      [
-        "2026-12-12",
-        "2030-01-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "22.0"
-      ],
-      [
-        "2026-12-12",
-        "2029-12-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "20.0"
-      ],
-      [
-        "2026-12-12",
-        "2029-11-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "20.0"
-      ],
-      [
-        "2026-12-12",
-        "2029-10-01",
-        "SGS12_NDIASUTEISFUT12",
-        "Dias Úteis Futuros",
-        "22.0"
-      ]
-    ]
-  },
-  "ipea_comercio_exterior.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "126.65"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "115.79"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "125.08"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "116.59"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "126.92"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "115.74"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "129.87"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "115.47"
-      ],
-      [
-        "2026-12-12",
-        "2026-05-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "128.76"
-      ],
-      [
-        "2026-12-12",
-        "2026-05-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "115.3"
-      ],
-      [
-        "2026-12-12",
-        "2026-04-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "126.83"
-      ],
-      [
-        "2026-12-12",
-        "2026-04-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "110.95"
-      ],
-      [
-        "2026-12-12",
-        "2026-03-01",
-        "FUNCEX12_MDPT12",
-        "Importações Preços Índice",
-        "109.5"
-      ],
-      [
-        "2026-12-12",
-        "2026-03-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "120.84"
-      ],
-      [
-        "2026-12-12",
-        "2026-02-01",
-        "FUNCEX12_XPT12",
-        "Exportações Preços Índice",
-        "119.0"
-      ]
-    ]
-  },
-  "ipea_fbcf.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "GAC12_INDFBCFDESSAZ12",
-        "FBCF Geral Dessazonalizado",
-        "175.129791121285"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "GAC12_INDFBCFCCDESSAZ12",
-        "FBCF Construção Civil Dessazonalizado",
-        "161.575217391453"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "GAC12_INDFBCFCC12",
-        "FBCF Construção Civil",
-        "162.043420629514"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "GAC12_INDFBCF12",
-        "FBCF Índice Geral",
-        "180.685441610903"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "GAC12_INDFBCFDESSAZ12",
-        "FBCF Geral Dessazonalizado",
-        "184.072312118833"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "GAC12_INDFBCFCCDESSAZ12",
-        "FBCF Construção Civil Dessazonalizado",
-        "164.753942065598"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "GAC12_INDFBCFCC12",
-        "FBCF Construção Civil",
-        "168.428525865918"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "GAC12_INDFBCF12",
-        "FBCF Índice Geral",
-        "188.384370636167"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "GAC12_INDFBCFDESSAZ12",
-        "FBCF Geral Dessazonalizado",
-        "186.827896759882"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "GAC12_INDFBCFCCDESSAZ12",
-        "FBCF Construção Civil Dessazonalizado",
-        "170.006406006827"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "GAC12_INDFBCFCC12",
-        "FBCF Construção Civil",
-        "174.595787551663"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "GAC12_INDFBCF12",
-        "FBCF Índice Geral",
-        "192.32018775293"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "GAC12_INDFBCFCCDESSAZ12",
-        "FBCF Construção Civil Dessazonalizado",
-        "166.072920355309"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "GAC12_INDFBCFDESSAZ12",
-        "FBCF Geral Dessazonalizado",
-        "183.763595250752"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "GAC12_INDFBCFCC12",
-        "FBCF Construção Civil",
-        "163.91557766117"
-      ]
-    ]
-  },
-  "ipea_macroeconomia.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "MTE12_SALMIN12",
-        "Salário Mínimo Vigente",
-        "1621.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "SGS12_7836",
-        "Saldo da Poupança",
-        "1004828.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "MTE12_SALMIN12",
-        "Salário Mínimo Vigente",
-        "1621.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "GAC12_SALMINRE12",
-        "Salário Mínimo Real",
-        "1621.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "SGS12_7836",
-        "Saldo da Poupança",
-        "1010036.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "PNADC12_TDESOC12",
-        "Taxa de Desocupação",
-        "5.1"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "MTE12_SALMIN12",
-        "Salário Mínimo Vigente",
-        "1621.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "GAC12_SALMINRE12",
-        "Salário Mínimo Real",
-        "1627.64508423674"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "BM12_PIBAC12",
-        "PIB Acumulado 12m",
-        "13462356.1"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "BM12_PIBAC12",
-        "PIB Acumulado 12m",
-        "13398451.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "SGS12_7836",
-        "Saldo da Poupança",
-        "1012597.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "PNADC12_TDESOC12",
-        "Taxa de Desocupação",
-        "5.2"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "MTE12_SALMIN12",
-        "Salário Mínimo Vigente",
-        "1621.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "GAC12_SALMINRE12",
-        "Salário Mínimo Real",
-        "1631.2252655214"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "SGS12_7836",
-        "Saldo da Poupança",
-        "1015786.0"
-      ]
-    ]
-  },
-  "cvm_fundos_informe_diario.csv.gz": {
-    "headers": [
-      "data_captura",
-      "tp_fundo_classe",
-      "cnpj_fundo_classe",
-      "id_subclasse",
-      "data_referencia",
-      "valor_total",
-      "valor_cota",
-      "patrimonio_liquido",
-      "captc_dia",
-      "resg_dia",
-      "nr_cotst"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.213/0001-34",
-        "",
-        "2026-12-10",
-        "70085350.32",
-        "16.072824328300",
-        "70199817.10",
-        "0.00",
-        "0.00",
-        "7"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.167/0001-23",
-        "",
-        "2026-12-10",
-        "2286445988.83",
-        "7.282067960000",
-        "2216836894.32",
-        "0.00",
-        "1157363.03",
-        "10"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.197/0001-80",
-        "",
-        "2026-12-10",
-        "94297105.04",
-        "7.024624230000",
-        "94289865.32",
-        "0.00",
-        "0.00",
-        "9"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.164/0001-90",
-        "",
-        "2026-12-10",
-        "11557371.20",
-        "0.133290538367",
-        "11866017.05",
-        "0.00",
-        "0.00",
-        "1"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.213/0001-34",
-        "",
-        "2026-12-09",
-        "70173083.91",
-        "16.064890400800",
-        "70165164.67",
-        "0.00",
-        "0.00",
-        "7"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.167/0001-23",
-        "",
-        "2026-12-09",
-        "2303386850.70",
-        "7.277199250000",
-        "2216511330.48",
-        "1000.00",
-        "11816524.73",
-        "10"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.197/0001-80",
-        "",
-        "2026-12-09",
-        "96385636.03",
-        "7.180613980000",
-        "96383678.82",
-        "0.00",
-        "0.00",
-        "9"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.164/0001-90",
-        "",
-        "2026-12-09",
-        "11688566.34",
-        "0.129784881427",
-        "11553930.49",
-        "0.00",
-        "0.00",
-        "1"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.213/0001-34",
-        "",
-        "2026-12-08",
-        "70012431.50",
-        "16.031521762100",
-        "70019423.40",
-        "0.00",
-        "0.00",
-        "7"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.167/0001-23",
-        "",
-        "2026-12-08",
-        "2234602702.29",
-        "7.284401700000",
-        "2230532293.19",
-        "0.00",
-        "0.00",
-        "10"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.164/0001-90",
-        "",
-        "2026-12-08",
-        "11681118.78",
-        "0.131253767076",
-        "11684696.13",
-        "0.00",
-        "0.00",
-        "1"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.197/0001-80",
-        "",
-        "2026-12-08",
-        "95741204.16",
-        "7.132994610000",
-        "95744495.22",
-        "0.00",
-        "0.00",
-        "9"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.213/0001-34",
-        "",
-        "2026-12-07",
-        "69989820.34",
-        "16.056882135600",
-        "70130187.94",
-        "0.00",
-        "0.00",
-        "7"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.548.164/0001-90",
-        "",
-        "2026-12-07",
-        "11711957.90",
-        "0.131187447923",
-        "11678792.15",
-        "0.00",
-        "0.00",
-        "1"
-      ],
-      [
-        "2026-12-12",
-        "CLASSES - FIF",
-        "97.929.197/0001-80",
-        "",
-        "2026-12-07",
-        "96505910.47",
-        "7.190359540000",
-        "96514491.05",
-        "0.00",
-        "0.00",
-        "9"
-      ]
-    ]
-  },
-  "ipea_precos_inflacao.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "PRECOS12_INPCBR12",
-        "INPC Taxa de Variação",
-        "0.41"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "PRECOS12_INPC12",
-        "INPC Índice Geral",
-        "7923.8"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "PRECOS12_INPCBR12",
-        "INPC Taxa de Variação",
-        "0.22"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "PRECOS12_INPC12",
-        "INPC Índice Geral",
-        "7891.45"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "IGP12_INCC12",
-        "INCC-DI Índice Geral",
-        "1304.539"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "IGP12_IGPDI12",
-        "IGP-DI Índice Geral",
-        "1224.608"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "PRECOS12_INPCBR12",
-        "INPC Taxa de Variação",
-        "0.82"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "PRECOS12_INPC12",
-        "INPC Índice Geral",
-        "7874.13"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "IGP12_INCC12",
-        "INCC-DI Índice Geral",
-        "1299.713"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "IGP12_IGPDI12",
-        "IGP-DI Índice Geral",
-        "1210.686"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "IGP12_IGPDI12",
-        "IGP-DI Índice Geral",
-        "1192.769"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "PRECOS12_INPCBR12",
-        "INPC Taxa de Variação",
-        "-0.32"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "PRECOS12_INPC12",
-        "INPC Índice Geral",
-        "7810.09"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "IGP12_INCC12",
-        "INCC-DI Índice Geral",
-        "1296.889"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "PRECOS12_INPCBR12",
-        "INPC Taxa de Variação",
-        "-0.01"
-      ]
-    ]
-  },
-  "ipea_producao_mineral.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2004.772"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2233.036"
-      ],
-      [
-        "2026-12-12",
-        "2026-10-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2838.642"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2023.346"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2206.525"
-      ],
-      [
-        "2026-12-12",
-        "2026-09-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2772.735"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2017.788"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2080.601"
-      ],
-      [
-        "2026-12-12",
-        "2026-08-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2674.576"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2064.651"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2189.854"
-      ],
-      [
-        "2026-12-12",
-        "2026-07-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2787.574"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2220.306"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "1843.093"
-      ],
-      [
-        "2026-12-12",
-        "2026-06-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2840.114"
+        "106.41",
+        "368.57",
+        "67.61",
+        "36.0932",
+        "399.5514",
+        "52c18d44b537adf367f65ca1"
+      ],
+      [
+        "2026-12-12",
+        "2025-08-01",
+        "103.29",
+        "372.96",
+        "67.24",
+        "36.9219",
+        "365.6857",
+        "63374b57730fa55806da3648"
       ]
     ]
   },
@@ -7651,950 +4827,6 @@ window.PULSEFLAT_PREVIEWS = {
       ]
     ]
   },
-  "ipea_taxas_juros.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_TJTR12",
-        "Taxa TR",
-        "0.1705"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_TJTBF12",
-        "Taxa TBF",
-        "1.0366"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_TJOVER12",
-        "Taxa Selic Mensal",
-        "0.41"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_TJLP12",
-        "Taxa TJLP",
-        "0.74"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_TJCDI12",
-        "Taxa CDI Mensal",
-        "0.41"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "BM12_RNDPO12",
-        "Poupança Rentabilidade Nova",
-        "0.6714"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "ANBIMA12_TJPOUP12",
-        "Poupança Rentabilidade Antiga",
-        "0.6714"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "ANBIMA12_TJTLN612",
-        "Taxa LTN 6m",
-        "13.8513894736842"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_TJTR12",
-        "Taxa TR",
-        "0.1196"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_TJTBF12",
-        "Taxa TBF",
-        "0.9125"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_TJOVER12",
-        "Taxa Selic Mensal",
-        "0.97"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_TJLP12",
-        "Taxa TJLP",
-        "0.74"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_TJCDI12",
-        "Taxa CDI Mensal",
-        "0.97"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "BM12_RNDPO12",
-        "Poupança Rentabilidade Nova",
-        "0.6202"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-01",
-        "ANBIMA12_TJTLN312",
-        "Taxa LTN 3m",
-        "13.6953263157895"
-      ]
-    ]
-  },
-  "wikipedia_global_indices.csv": {
-    "headers": [
-      "data_captura",
-      "codigo_ativo",
-      "nome_ativo",
-      "indice_origem"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "DTE.DE",
-        "Deutsche Telekom",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "ENEL.MI",
-        "Enel",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "DG.PA",
-        "Vinci SA",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "TTE.PA",
-        "TotalEnergies",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "ENR.DE",
-        "Siemens Energy",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SIE.DE",
-        "Siemens",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SU.PA",
-        "Schneider Electric",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SAP.DE",
-        "SAP",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SAN.PA",
-        "Sanofi",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SGO.PA",
-        "Saint-Gobain",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "SAF.PA",
-        "Safran",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "RHM.DE",
-        "Rheinmetall",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "PRX.AS",
-        "Prosus",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "NDA-FI.HE",
-        "Nordea",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-12",
-        "NOKIA.HE",
-        "Nokia",
-        "Euro Stoxx 50"
-      ]
-    ]
-  },
-  "ipea_mercados_diarios.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23334.33984375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "49148.58984375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "24063.380859375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "50735.171875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "24026.109375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "50738.80078125"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "84.21"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "EIA366_PBRENT366",
-        "Petróleo Brent",
-        "101.36"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23826.0390625"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "50420.609375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "83.58"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "EIA366_PBRENT366",
-        "Petróleo Brent",
-        "95.19"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "50760.7890625"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "24186.779296875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "85.15"
-      ]
-    ]
-  },
-  "yahoo_cambio_moedas.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-12",
-        "USDINR=X",
-        "USD_INR",
-        "92.41999816894531"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-12",
-        "USDKRW=X",
-        "USD_KRW",
-        "1323.699951171875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "USDKRW=X",
-        "USD_KRW",
-        "1325.9100341796875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "USDINR=X",
-        "USD_INR",
-        "92.74600219726562"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "USDKRW=X",
-        "USD_KRW",
-        "1317.0999755859375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "USDINR=X",
-        "USD_INR",
-        "92.49759674072266"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "USDKRW=X",
-        "USD_KRW",
-        "1317.260009765625"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "USDINR=X",
-        "USD_INR",
-        "92.54229736328125"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "USDKRW=X",
-        "USD_KRW",
-        "1311.7099609375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "USDINR=X",
-        "USD_INR",
-        "92.72730255126953"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "USDKRW=X",
-        "USD_KRW",
-        "1315.9100341796875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "USDINR=X",
-        "USD_INR",
-        "92.9729995727539"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "USDINR=X",
-        "USD_INR",
-        "92.25"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "USDKRW=X",
-        "USD_KRW",
-        "1316.3900146484375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "USDINR=X",
-        "USD_INR",
-        "92.98590087890625"
-      ]
-    ]
-  },
-  "yahoo_commodities.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.75"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "320.9750061035156"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "325.32501220703125"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.474998474121094"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "322.79998779296875"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.45000076293945"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "324.82501220703125"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "HE=F",
-        "LEAN_HOGS",
-        "53.92499923706055"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "326.6499938964844"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.29999923706055"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "323.8999938964844"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.150001525878906"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "327.57501220703125"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "HE=F",
-        "LEAN_HOGS",
-        "53.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "325.3999938964844"
-      ]
-    ]
-  },
-  "yahoo_criptoativos.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-12",
-        "ARB-USD",
-        "ARB",
-        "0.0006290287710726261"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-06",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-05",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-01",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-30",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-29",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-12",
-        "2026-11-28",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ]
-    ]
-  },
-  "onu_pacto_global.csv": {
-    "headers": [
-      "data_captura",
-      "name",
-      "type",
-      "sector",
-      "country",
-      "joined_on",
-      "link"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "Enel Cien",
-        "Small or Medium-sized Enterprise",
-        "Conventional Electricity",
-        "Brazil",
-        "2005-08-23",
-        "https://unglobalcompact.org/what-is-gc/participants/2359-Enel-Cien"
-      ],
-      [
-        "2026-12-12",
-        "Eletropaulo Metropolitana Eletricidade de Sao Paulo S/A",
-        "Company",
-        "Conventional Electricity",
-        "Brazil",
-        "2005-06-28",
-        "https://unglobalcompact.org/what-is-gc/participants/3230-Eletropaulo-Metropolitana-Eletricidade-de-Sao-Paulo-S-A"
-      ],
-      [
-        "2026-12-12",
-        "COPEL- Companhia Paranaense de Energia",
-        "Company",
-        "Conventional Electricity",
-        "Brazil",
-        "2001-07-26",
-        "https://unglobalcompact.org/what-is-gc/participants/2549-COPEL-Companhia-Paranaense-de-Energia"
-      ],
-      [
-        "2026-12-12",
-        "Samarco Mineracao S.A.",
-        "Company",
-        "Iron and Steel",
-        "Brazil",
-        "2002-08-31",
-        "https://unglobalcompact.org/what-is-gc/participants/8168-Samarco-Mineracao-S-A-"
-      ],
-      [
-        "2026-12-12",
-        "Suzano S/A",
-        "Company",
-        "Paper",
-        "Brazil",
-        "2003-01-07",
-        "https://unglobalcompact.org/what-is-gc/participants/8921-Suzano-S-A"
-      ],
-      [
-        "2026-12-12",
-        "FIEP - Federação das Indústrias do Estado do Paraná",
-        "Business Association",
-        "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/8364-FIEP-Federa-o-das-Ind-strias-do-Estado-do-Paran-"
-      ],
-      [
-        "2026-12-12",
-        "Instituto Ethos de Empresas e Responsibilidade Social",
-        "Business Association",
-        "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/5314-Instituto-Ethos-de-Empresas-e-Responsibilidade-Social"
-      ],
-      [
-        "2026-12-12",
-        "Fundacao Dom Cabral",
-        "Civil Society Organization & Other",
-        "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/3921-Fundacao-Dom-Cabral"
-      ],
-      [
-        "2026-12-12",
-        "FIESP- Federacao das Industrias do Estado de Sao Paulo",
-        "Business Association",
-        "",
-        "Brazil",
-        "2003-06-25",
-        "https://unglobalcompact.org/what-is-gc/participants/3733-FIESP-Federacao-das-Industrias-do-Estado-de-Sao-Paulo"
-      ],
-      [
-        "2026-12-12",
-        "GS1 Brasil - Associacao Brasileira de Automocao",
-        "Business Association",
-        "",
-        "Brazil",
-        "2003-06-25",
-        "https://unglobalcompact.org/what-is-gc/participants/3059-GS1-Brasil-Associacao-Brasileira-de-Automocao"
-      ],
-      [
-        "2026-12-12",
-        "Klabin S.A.",
-        "Company",
-        "Paper",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/5833-Klabin-S-A-"
-      ],
-      [
-        "2026-12-12",
-        "Grupo Pao de Acucar - Companhia Brasileira de Distribuicao",
-        "Company",
-        "Diversified Retailers",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/4651-Grupo-Pao-de-Acucar-Companhia-Brasileira-de-Distribuicao"
-      ],
-      [
-        "2026-12-12",
-        "Colegio Lacordaire Sant-Anna SC Ltda",
-        "Civil Society Organization & Other",
-        "",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/2291-Colegio-Lacordaire-Sant-Anna-SC-Ltda"
-      ],
-      [
-        "2026-12-12",
-        "Copa Energia",
-        "Company",
-        "Gas Distribution",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/2543-Copa-Energia"
-      ],
-      [
-        "2026-12-12",
-        "Itau Unibanco SA",
-        "Company",
-        "Banks",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/1132-Itau-Unibanco-SA"
-      ]
-    ]
-  },
-  "yahoo_etfs.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "PREX11.SA",
-        "PREX11",
-        "53.75"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "PREX11.SA",
-        "PREX11",
-        "53.75"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "PREX11.SA",
-        "PREX11",
-        "53.7599983215332"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.350000381469727"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "PREX11.SA",
-        "PREX11",
-        "53.5099983215332"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.329999923706055"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "PREX11.SA",
-        "PREX11",
-        "53.63999938964844"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "PREX11.SA",
-        "PREX11",
-        "53.54999923706055"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.440000534057617"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "PREX11.SA",
-        "PREX11",
-        "53.81999969482422"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.329999923706055"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "PREX11.SA",
-        "PREX11",
-        "53.79999923706055"
-      ]
-    ]
-  },
   "anbima_reune_negociacoes.csv.gz": {
     "headers": [
       "data_captura",
@@ -8951,7 +5183,2163 @@ window.PULSEFLAT_PREVIEWS = {
       ]
     ]
   },
-  "yahoo_acoes_brasileiras.csv.gz": {
+  "fred_brazil_macro_fx_and_cycles.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "cambio_brl_usd_fed",
+      "reer_bis_brasil",
+      "neer_bis_brasil",
+      "cli_ocde_brasil",
+      "confianca_consumidor_ocde",
+      "confianca_empresarial_ocde",
+      "spread_high_yield_emergentes_oas",
+      "registro_hash"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.22",
+        "622f0885d28db0019103fa3e"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.17",
+        "7489874491d0a7ee5faf4aba"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.15",
+        "5922c7e6360a5d09fbca7b8f"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.18",
+        "92a2e0050ffc3f48f2761f1c"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "5.6746",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.15",
+        "26df929660be5549812e80f8"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "5.6163",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.09",
+        "1db262807747cfbb522b7035"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "5.5865",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.07",
+        "6534fc1bc87a39c4937c722a"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "5.5697",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.09",
+        "b5893dc889c738d194576171"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-30",
+        "5.5675",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.15",
+        "6c10589654d60856016a62cb"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-27",
+        "5.5338",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.34",
+        "a08340c87fefc43fbadb252e"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-26",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.52",
+        "d1d82426bce2ed9862046d0a"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-25",
+        "5.8265",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.52",
+        "2f3e32e444a53ead110e9f8e"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-24",
+        "5.8964",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.38",
+        "4b608fcad3824ea470800d95"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-23",
+        "5.9847",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.32",
+        "aea058a1de516dcaa68adfe9"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-20",
+        "5.9488",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "4.35",
+        "35f1ff97ed7dc4d417e93658"
+      ]
+    ]
+  },
+  "fred_global_liquidity_credit_spreads.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "fed_funds_rate",
+      "sofr_rate",
+      "credit_spread_corp_ig",
+      "credit_spread_corp_hy",
+      "credit_spread_em_hy",
+      "vix",
+      "dxy_broad",
+      "registro_hash"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "4.14",
+        "4.15",
+        "0.97",
+        "3.76",
+        "9.2",
+        "26.23",
+        "",
+        "639a801f99cad7a1ccc0e6c1"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "3.89",
+        "3.91",
+        "0.95",
+        "3.65",
+        "9.18",
+        "20.73",
+        "",
+        "92cf7d17006fae3415d9e5bf"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "3.89",
+        "3.91",
+        "0.95",
+        "3.6",
+        "9.2",
+        "21.83",
+        "",
+        "ec7209a59738b9cbfd34e885"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "3.89",
+        "3.91",
+        "0.96",
+        "3.63",
+        "9.21",
+        "23.26",
+        "",
+        "545f24bd34a1b4abc60e753c"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-06",
+        "3.89",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "9d343648d1f042405fabe7bf"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-05",
+        "3.89",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "3b75e4e046c9ce2b1348146f"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "3.89",
+        "3.91",
+        "0.94",
+        "3.55",
+        "8.98",
+        "21.67",
+        "124.5892",
+        "127e4d92de9c0ecac4549818"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "3.89",
+        "3.93",
+        "0.93",
+        "3.48",
+        "9",
+        "18.46",
+        "124.6154",
+        "2dd7840e6a9c0a2c02bfd5a5"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "3.89",
+        "3.99",
+        "0.94",
+        "3.48",
+        "8.98",
+        "18.21",
+        "124.4114",
+        "1b7d807a80b2e52f38889236"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "3.89",
+        "4.02",
+        "0.95",
+        "3.51",
+        "8.98",
+        "19.08",
+        "124.3031",
+        "590542330cdb84bf66299a35"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-30",
+        "3.89",
+        "4.03",
+        "0.96",
+        "3.6",
+        "8.93",
+        "21.85",
+        "124.3334",
+        "112e855b709e6ed479d4bf1e"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-29",
+        "3.88",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "56118a5b2cc7fe68e0923ea6"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-28",
+        "3.88",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "e780a45abd942c428f07efb9"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-27",
+        "3.88",
+        "3.98",
+        "0.97",
+        "3.68",
+        "9.06",
+        "23.76",
+        "123.9881",
+        "b59cfc438607d47822d6a167"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-26",
+        "3.88",
+        "",
+        "0.99",
+        "3.77",
+        "9.18",
+        "26.8",
+        "",
+        "8f075004c4ca88990ff266c4"
+      ]
+    ]
+  },
+  "fred_us_macro_indicators.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "cpi_headline",
+      "cpi_core",
+      "pce_headline",
+      "pce_core",
+      "nonfarm_payroll",
+      "unemployment_rate",
+      "registro_hash"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "337.196",
+        "340.732",
+        "",
+        "",
+        "159209",
+        "4",
+        "4023ee08eb62c0ca0f577171"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "337.476",
+        "339.9",
+        "132.703",
+        "131.312",
+        "159215",
+        "4.1",
+        "2da1f1e759c9d9fb1f9a0adc"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "336.298",
+        "338.896",
+        "132.283",
+        "130.929",
+        "159071",
+        "4.2",
+        "edb9262cf61d79cbc9f553bd"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "334.131",
+        "337.765",
+        "131.625",
+        "130.505",
+        "159068",
+        "4.1",
+        "d0c24e7081725d9904e28bda"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "332.813",
+        "336.789",
+        "131.185",
+        "130.148",
+        "158882",
+        "4.1",
+        "d7e959b523a9ad57c6af9b3b"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "332.568",
+        "336.065",
+        "131.106",
+        "129.969",
+        "158892",
+        "4.2",
+        "392130a495078b35e118fa44"
+      ],
+      [
+        "2026-12-12",
+        "2026-05-01",
+        "333.979",
+        "336.121",
+        "131.241",
+        "129.796",
+        "158861",
+        "4.3",
+        "7409ac9828d62656176835bd"
+      ],
+      [
+        "2026-12-12",
+        "2026-04-01",
+        "332.407",
+        "335.423",
+        "130.672",
+        "129.395",
+        "158798",
+        "4.3",
+        "00718ec3e85da7c2d26c28df"
+      ],
+      [
+        "2026-12-12",
+        "2026-03-01",
+        "330.293",
+        "334.165",
+        "130.105",
+        "129.03",
+        "158650",
+        "4.3",
+        "5e61a77dde01c0e38597e124"
+      ],
+      [
+        "2026-12-12",
+        "2026-02-01",
+        "327.46",
+        "333.512",
+        "129.293",
+        "128.701",
+        "158436",
+        "4.4",
+        "5afd3bbc67295707edb0be1e"
+      ],
+      [
+        "2026-12-12",
+        "2026-01-01",
+        "326.588",
+        "332.793",
+        "128.845",
+        "128.27",
+        "158592",
+        "4.3",
+        "24f8716f10b1dc311a355e0a"
+      ],
+      [
+        "2026-12-12",
+        "2025-12-01",
+        "326.031",
+        "331.814",
+        "128.455",
+        "127.765",
+        "158432",
+        "4.4",
+        "89db8c0f4c1b1df6490d9b6a"
+      ],
+      [
+        "2026-11-30",
+        "2025-11-01",
+        "325.063",
+        "331.043",
+        "128.045",
+        "127.363",
+        "158449",
+        "4.5",
+        "596790616b8cbfe2164c2fb0"
+      ],
+      [
+        "2026-10-31",
+        "2025-10-01",
+        "",
+        "",
+        "127.79",
+        "127.165",
+        "158408",
+        "",
+        "71b3a60688f830b05fabfda4"
+      ],
+      [
+        "2026-09-30",
+        "2025-09-01",
+        "324.245",
+        "330.418",
+        "127.601",
+        "126.94",
+        "158548",
+        "4.4",
+        "21fff5577bfb7da924204ba2"
+      ]
+    ]
+  },
+  "ibge_sidra.csv": {
+    "headers": [
+      "data_captura",
+      "serie_id",
+      "nome_serie",
+      "fonte",
+      "periodo_referencia",
+      "data_modificacao"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "2º Trimestre de 2019",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "3º Trimestre de 2019",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "2º Trimestre de 2026",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "1º Trimestre de 2026",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "4º Trimestre de 2025",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "3º Trimestre de 2025",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "2º Trimestre de 2025",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "1º Trimestre de 2025",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "4º Trimestre de 2024",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "3º Trimestre de 2024",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "2º Trimestre de 2024",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "1º Trimestre de 2024",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "4º Trimestre de 2023",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "3º Trimestre de 2023",
+        "2026-12-02"
+      ],
+      [
+        "2026-12-12",
+        "1621",
+        "INPC — Variação por item",
+        "IBGE",
+        "2º Trimestre de 2023",
+        "2026-12-02"
+      ]
+    ]
+  },
+  "fred_us_treasuries_yield_curve.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "dgs3mo",
+      "dgs2",
+      "dgs5",
+      "dgs10",
+      "dgs30",
+      "t10y2y_spread",
+      "t5y_breakeven",
+      "t10y_breakeven",
+      "registro_hash"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "0.14",
+        "2.09",
+        "2.09",
+        "b325ac45cf93eec84b0ea2fc"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "4.36",
+        "4.78",
+        "4.78",
+        "4.93",
+        "5.3",
+        "0.15",
+        "2.14",
+        "2.13",
+        "859701cd3c5e0ffd5d4de82e"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "4.38",
+        "4.78",
+        "4.78",
+        "4.92",
+        "5.31",
+        "0.14",
+        "2.14",
+        "2.11",
+        "d5eec36fdb262fbddddb653c"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "4.37",
+        "4.83",
+        "4.85",
+        "5.01",
+        "5.38",
+        "0.18",
+        "2.13",
+        "2.13",
+        "981a7e2458f32e1bcdf66d93"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "4.37",
+        "4.79",
+        "4.84",
+        "5.01",
+        "5.37",
+        "0.22",
+        "2.11",
+        "2.12",
+        "f3d99e59af04f67f4c06b374"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "4.34",
+        "4.79",
+        "4.85",
+        "5.01",
+        "5.37",
+        "0.22",
+        "2.12",
+        "2.11",
+        "b49047da51dea71bdd8c04ed"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "4.34",
+        "4.86",
+        "4.92",
+        "5.08",
+        "5.42",
+        "0.22",
+        "2.15",
+        "2.13",
+        "14c568dca29f3a5deb2728fc"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "4.33",
+        "4.86",
+        "4.91",
+        "5.07",
+        "5.42",
+        "0.21",
+        "2.19",
+        "2.16",
+        "9dc247f74144e69b38c99fd0"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "4.32",
+        "4.84",
+        "4.89",
+        "5.06",
+        "5.41",
+        "0.22",
+        "2.2",
+        "2.18",
+        "1a5e4aaecc83625075ae622b"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-30",
+        "4.32",
+        "4.74",
+        "4.76",
+        "4.93",
+        "5.31",
+        "0.19",
+        "2.17",
+        "2.15",
+        "1d3adfbb67903a05a43fd603"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-27",
+        "4.35",
+        "4.69",
+        "4.74",
+        "4.94",
+        "5.33",
+        "0.25",
+        "2.16",
+        "2.15",
+        "0f27d2db81c9493dcaac27fa"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-25",
+        "4.34",
+        "4.61",
+        "4.65",
+        "4.85",
+        "5.24",
+        "0.24",
+        "2.13",
+        "2.12",
+        "a6304e49966fc3d2760669ef"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-24",
+        "4.36",
+        "4.63",
+        "4.69",
+        "4.91",
+        "5.3",
+        "0.28",
+        "2.11",
+        "2.12",
+        "e922d50cb31085cc7db17229"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-23",
+        "4.37",
+        "4.63",
+        "4.74",
+        "4.92",
+        "5.29",
+        "0.29",
+        "2.15",
+        "2.13",
+        "1ba8d4a3381525ff2ee145f4"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-20",
+        "4.32",
+        "4.63",
+        "4.71",
+        "4.92",
+        "5.31",
+        "0.29",
+        "2.18",
+        "2.15",
+        "20624398f7237c00c3ef3094"
+      ]
+    ]
+  },
+  "ipea_calendario.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2030-12-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "21.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-11-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "20.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-10-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "23.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-09-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "21.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-08-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "22.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-07-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "23.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-06-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "19.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-05-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "22.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-04-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "21.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-03-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "20.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-02-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "20.0"
+      ],
+      [
+        "2026-12-12",
+        "2030-01-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "22.0"
+      ],
+      [
+        "2026-12-12",
+        "2029-12-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "20.0"
+      ],
+      [
+        "2026-12-12",
+        "2029-11-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "20.0"
+      ],
+      [
+        "2026-12-12",
+        "2029-10-01",
+        "SGS12_NDIASUTEISFUT12",
+        "Dias Úteis Futuros",
+        "22.0"
+      ]
+    ]
+  },
+  "ipea_comercio_exterior.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "126.65"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "115.79"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "125.08"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "116.59"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "126.92"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "115.74"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "129.87"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "115.47"
+      ],
+      [
+        "2026-12-12",
+        "2026-05-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "128.76"
+      ],
+      [
+        "2026-12-12",
+        "2026-05-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "115.3"
+      ],
+      [
+        "2026-12-12",
+        "2026-04-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "126.83"
+      ],
+      [
+        "2026-12-12",
+        "2026-04-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "110.95"
+      ],
+      [
+        "2026-12-12",
+        "2026-03-01",
+        "FUNCEX12_MDPT12",
+        "Importações Preços Índice",
+        "109.5"
+      ],
+      [
+        "2026-12-12",
+        "2026-03-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "120.84"
+      ],
+      [
+        "2026-12-12",
+        "2026-02-01",
+        "FUNCEX12_XPT12",
+        "Exportações Preços Índice",
+        "119.0"
+      ]
+    ]
+  },
+  "cvm_fundos_informe_diario.csv.gz": {
+    "headers": [
+      "data_captura",
+      "tp_fundo_classe",
+      "cnpj_fundo_classe",
+      "id_subclasse",
+      "data_referencia",
+      "valor_total",
+      "valor_cota",
+      "patrimonio_liquido",
+      "captc_dia",
+      "resg_dia",
+      "nr_cotst"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.213/0001-34",
+        "",
+        "2026-12-10",
+        "70085350.32",
+        "16.072824328300",
+        "70199817.10",
+        "0.00",
+        "0.00",
+        "7"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.167/0001-23",
+        "",
+        "2026-12-10",
+        "2286445988.83",
+        "7.282067960000",
+        "2216836894.32",
+        "0.00",
+        "1157363.03",
+        "10"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.197/0001-80",
+        "",
+        "2026-12-10",
+        "94297105.04",
+        "7.024624230000",
+        "94289865.32",
+        "0.00",
+        "0.00",
+        "9"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.164/0001-90",
+        "",
+        "2026-12-10",
+        "11557371.20",
+        "0.133290538367",
+        "11866017.05",
+        "0.00",
+        "0.00",
+        "1"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.213/0001-34",
+        "",
+        "2026-12-09",
+        "70173083.91",
+        "16.064890400800",
+        "70165164.67",
+        "0.00",
+        "0.00",
+        "7"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.167/0001-23",
+        "",
+        "2026-12-09",
+        "2303386850.70",
+        "7.277199250000",
+        "2216511330.48",
+        "1000.00",
+        "11816524.73",
+        "10"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.197/0001-80",
+        "",
+        "2026-12-09",
+        "96385636.03",
+        "7.180613980000",
+        "96383678.82",
+        "0.00",
+        "0.00",
+        "9"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.164/0001-90",
+        "",
+        "2026-12-09",
+        "11688566.34",
+        "0.129784881427",
+        "11553930.49",
+        "0.00",
+        "0.00",
+        "1"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.213/0001-34",
+        "",
+        "2026-12-08",
+        "70012431.50",
+        "16.031521762100",
+        "70019423.40",
+        "0.00",
+        "0.00",
+        "7"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.167/0001-23",
+        "",
+        "2026-12-08",
+        "2234602702.29",
+        "7.284401700000",
+        "2230532293.19",
+        "0.00",
+        "0.00",
+        "10"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.164/0001-90",
+        "",
+        "2026-12-08",
+        "11681118.78",
+        "0.131253767076",
+        "11684696.13",
+        "0.00",
+        "0.00",
+        "1"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.197/0001-80",
+        "",
+        "2026-12-08",
+        "95741204.16",
+        "7.132994610000",
+        "95744495.22",
+        "0.00",
+        "0.00",
+        "9"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.213/0001-34",
+        "",
+        "2026-12-07",
+        "69989820.34",
+        "16.056882135600",
+        "70130187.94",
+        "0.00",
+        "0.00",
+        "7"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.548.164/0001-90",
+        "",
+        "2026-12-07",
+        "11711957.90",
+        "0.131187447923",
+        "11678792.15",
+        "0.00",
+        "0.00",
+        "1"
+      ],
+      [
+        "2026-12-12",
+        "CLASSES - FIF",
+        "97.929.197/0001-80",
+        "",
+        "2026-12-07",
+        "96505910.47",
+        "7.190359540000",
+        "96514491.05",
+        "0.00",
+        "0.00",
+        "9"
+      ]
+    ]
+  },
+  "ipea_fbcf.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "GAC12_INDFBCFDESSAZ12",
+        "FBCF Geral Dessazonalizado",
+        "175.129791121285"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "GAC12_INDFBCFCCDESSAZ12",
+        "FBCF Construção Civil Dessazonalizado",
+        "161.575217391453"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "GAC12_INDFBCFCC12",
+        "FBCF Construção Civil",
+        "162.043420629514"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "GAC12_INDFBCF12",
+        "FBCF Índice Geral",
+        "180.685441610903"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "GAC12_INDFBCFDESSAZ12",
+        "FBCF Geral Dessazonalizado",
+        "184.072312118833"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "GAC12_INDFBCFCCDESSAZ12",
+        "FBCF Construção Civil Dessazonalizado",
+        "164.753942065598"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "GAC12_INDFBCFCC12",
+        "FBCF Construção Civil",
+        "168.428525865918"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "GAC12_INDFBCF12",
+        "FBCF Índice Geral",
+        "188.384370636167"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "GAC12_INDFBCFDESSAZ12",
+        "FBCF Geral Dessazonalizado",
+        "186.827896759882"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "GAC12_INDFBCFCCDESSAZ12",
+        "FBCF Construção Civil Dessazonalizado",
+        "170.006406006827"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "GAC12_INDFBCFCC12",
+        "FBCF Construção Civil",
+        "174.595787551663"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "GAC12_INDFBCF12",
+        "FBCF Índice Geral",
+        "192.32018775293"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "GAC12_INDFBCFCCDESSAZ12",
+        "FBCF Construção Civil Dessazonalizado",
+        "166.072920355309"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "GAC12_INDFBCFDESSAZ12",
+        "FBCF Geral Dessazonalizado",
+        "183.763595250752"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "GAC12_INDFBCFCC12",
+        "FBCF Construção Civil",
+        "163.91557766117"
+      ]
+    ]
+  },
+  "ipea_macroeconomia.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "MTE12_SALMIN12",
+        "Salário Mínimo Vigente",
+        "1621.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "SGS12_7836",
+        "Saldo da Poupança",
+        "1004828.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "MTE12_SALMIN12",
+        "Salário Mínimo Vigente",
+        "1621.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "GAC12_SALMINRE12",
+        "Salário Mínimo Real",
+        "1621.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "SGS12_7836",
+        "Saldo da Poupança",
+        "1010036.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "PNADC12_TDESOC12",
+        "Taxa de Desocupação",
+        "5.1"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "MTE12_SALMIN12",
+        "Salário Mínimo Vigente",
+        "1621.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "GAC12_SALMINRE12",
+        "Salário Mínimo Real",
+        "1627.64508423674"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "BM12_PIBAC12",
+        "PIB Acumulado 12m",
+        "13462356.1"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "BM12_PIBAC12",
+        "PIB Acumulado 12m",
+        "13398451.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "SGS12_7836",
+        "Saldo da Poupança",
+        "1012597.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "PNADC12_TDESOC12",
+        "Taxa de Desocupação",
+        "5.2"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "MTE12_SALMIN12",
+        "Salário Mínimo Vigente",
+        "1621.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "GAC12_SALMINRE12",
+        "Salário Mínimo Real",
+        "1631.2252655214"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "SGS12_7836",
+        "Saldo da Poupança",
+        "1015786.0"
+      ]
+    ]
+  },
+  "ipea_producao_mineral.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "IBSIE12_QSCL12",
+        "Produção de Laminados",
+        "2004.772"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "IBSIE12_QSCFG12",
+        "Produção de Ferro-Gusa",
+        "2233.036"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "IBSIE12_QSCAB12",
+        "Produção de Aço Bruto",
+        "2838.642"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "IBSIE12_QSCL12",
+        "Produção de Laminados",
+        "2023.346"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "IBSIE12_QSCFG12",
+        "Produção de Ferro-Gusa",
+        "2206.525"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "IBSIE12_QSCAB12",
+        "Produção de Aço Bruto",
+        "2772.735"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "IBSIE12_QSCL12",
+        "Produção de Laminados",
+        "2017.788"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "IBSIE12_QSCFG12",
+        "Produção de Ferro-Gusa",
+        "2080.601"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "IBSIE12_QSCAB12",
+        "Produção de Aço Bruto",
+        "2674.576"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "IBSIE12_QSCL12",
+        "Produção de Laminados",
+        "2064.651"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "IBSIE12_QSCFG12",
+        "Produção de Ferro-Gusa",
+        "2189.854"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "IBSIE12_QSCAB12",
+        "Produção de Aço Bruto",
+        "2787.574"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "IBSIE12_QSCFG12",
+        "Produção de Ferro-Gusa",
+        "2220.306"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "IBSIE12_QSCL12",
+        "Produção de Laminados",
+        "1843.093"
+      ],
+      [
+        "2026-12-12",
+        "2026-06-01",
+        "IBSIE12_QSCAB12",
+        "Produção de Aço Bruto",
+        "2840.114"
+      ]
+    ]
+  },
+  "ipea_precos_inflacao.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "PRECOS12_INPCBR12",
+        "INPC Taxa de Variação",
+        "0.41"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "PRECOS12_INPC12",
+        "INPC Índice Geral",
+        "7923.8"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "PRECOS12_INPCBR12",
+        "INPC Taxa de Variação",
+        "0.22"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "PRECOS12_INPC12",
+        "INPC Índice Geral",
+        "7891.45"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "IGP12_INCC12",
+        "INCC-DI Índice Geral",
+        "1304.539"
+      ],
+      [
+        "2026-12-12",
+        "2026-10-01",
+        "IGP12_IGPDI12",
+        "IGP-DI Índice Geral",
+        "1224.608"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "PRECOS12_INPCBR12",
+        "INPC Taxa de Variação",
+        "0.82"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "PRECOS12_INPC12",
+        "INPC Índice Geral",
+        "7874.13"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "IGP12_INCC12",
+        "INCC-DI Índice Geral",
+        "1299.713"
+      ],
+      [
+        "2026-12-12",
+        "2026-09-01",
+        "IGP12_IGPDI12",
+        "IGP-DI Índice Geral",
+        "1210.686"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "IGP12_IGPDI12",
+        "IGP-DI Índice Geral",
+        "1192.769"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "PRECOS12_INPCBR12",
+        "INPC Taxa de Variação",
+        "-0.32"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "PRECOS12_INPC12",
+        "INPC Índice Geral",
+        "7810.09"
+      ],
+      [
+        "2026-12-12",
+        "2026-08-01",
+        "IGP12_INCC12",
+        "INCC-DI Índice Geral",
+        "1296.889"
+      ],
+      [
+        "2026-12-12",
+        "2026-07-01",
+        "PRECOS12_INPCBR12",
+        "INPC Taxa de Variação",
+        "-0.01"
+      ]
+    ]
+  },
+  "ipea_taxas_juros.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_TJTR12",
+        "Taxa TR",
+        "0.1705"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_TJTBF12",
+        "Taxa TBF",
+        "1.0366"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_TJOVER12",
+        "Taxa Selic Mensal",
+        "0.41"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_TJLP12",
+        "Taxa TJLP",
+        "0.74"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_TJCDI12",
+        "Taxa CDI Mensal",
+        "0.41"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "BM12_RNDPO12",
+        "Poupança Rentabilidade Nova",
+        "0.6714"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "ANBIMA12_TJPOUP12",
+        "Poupança Rentabilidade Antiga",
+        "0.6714"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "ANBIMA12_TJTLN612",
+        "Taxa LTN 6m",
+        "13.8513894736842"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_TJTR12",
+        "Taxa TR",
+        "0.1196"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_TJTBF12",
+        "Taxa TBF",
+        "0.9125"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_TJOVER12",
+        "Taxa Selic Mensal",
+        "0.97"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_TJLP12",
+        "Taxa TJLP",
+        "0.74"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_TJCDI12",
+        "Taxa CDI Mensal",
+        "0.97"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "BM12_RNDPO12",
+        "Poupança Rentabilidade Nova",
+        "0.6202"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-01",
+        "ANBIMA12_TJTLN312",
+        "Taxa LTN 3m",
+        "13.6953263157895"
+      ]
+    ]
+  },
+  "wikipedia_global_indices.csv": {
+    "headers": [
+      "data_captura",
+      "codigo_ativo",
+      "nome_ativo",
+      "indice_origem"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "DTE.DE",
+        "Deutsche Telekom",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "ENEL.MI",
+        "Enel",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "DG.PA",
+        "Vinci SA",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "TTE.PA",
+        "TotalEnergies",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "ENR.DE",
+        "Siemens Energy",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SIE.DE",
+        "Siemens",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SU.PA",
+        "Schneider Electric",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SAP.DE",
+        "SAP",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SAN.PA",
+        "Sanofi",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SGO.PA",
+        "Saint-Gobain",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "SAF.PA",
+        "Safran",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "RHM.DE",
+        "Rheinmetall",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "PRX.AS",
+        "Prosus",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "NDA-FI.HE",
+        "Nordea",
+        "Euro Stoxx 50"
+      ],
+      [
+        "2026-12-12",
+        "NOKIA.HE",
+        "Nokia",
+        "Euro Stoxx 50"
+      ]
+    ]
+  },
+  "yahoo_cambio_moedas.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-12",
+        "USDINR=X",
+        "USD_INR",
+        "92.41999816894531"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-12",
+        "USDKRW=X",
+        "USD_KRW",
+        "1323.699951171875"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "USDKRW=X",
+        "USD_KRW",
+        "1325.9100341796875"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "USDINR=X",
+        "USD_INR",
+        "92.74600219726562"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "USDKRW=X",
+        "USD_KRW",
+        "1317.0999755859375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "USDINR=X",
+        "USD_INR",
+        "92.49759674072266"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "USDKRW=X",
+        "USD_KRW",
+        "1317.260009765625"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "USDINR=X",
+        "USD_INR",
+        "92.54229736328125"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "USDKRW=X",
+        "USD_KRW",
+        "1311.7099609375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "USDINR=X",
+        "USD_INR",
+        "92.72730255126953"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "USDKRW=X",
+        "USD_KRW",
+        "1315.9100341796875"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "USDINR=X",
+        "USD_INR",
+        "92.9729995727539"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "USDINR=X",
+        "USD_INR",
+        "92.25"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "USDKRW=X",
+        "USD_KRW",
+        "1316.3900146484375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "USDINR=X",
+        "USD_INR",
+        "92.98590087890625"
+      ]
+    ]
+  },
+  "yahoo_commodities.csv": {
     "headers": [
       "data_captura",
       "data_referencia",
@@ -8963,107 +7351,487 @@ window.PULSEFLAT_PREVIEWS = {
       [
         "2026-12-12",
         "2026-12-11",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6800000071525574"
+        "HE=F",
+        "LEAN_HOGS",
+        "54.75"
       ],
       [
         "2026-12-12",
         "2026-12-11",
-        "PASS3.SA",
-        "PASS3",
-        "21.809999465942383"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "320.9750061035156"
       ],
       [
         "2026-12-12",
         "2026-12-10",
-        "PASS3.SA",
-        "PASS3",
-        "21.809999465942383"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "325.32501220703125"
       ],
       [
         "2026-12-12",
         "2026-12-10",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6800000071525574"
+        "HE=F",
+        "LEAN_HOGS",
+        "54.474998474121094"
       ],
       [
         "2026-12-12",
         "2026-12-09",
-        "PASS3.SA",
-        "PASS3",
-        "22.469999313354492"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "322.79998779296875"
       ],
       [
         "2026-12-12",
         "2026-12-09",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6800000071525574"
+        "HE=F",
+        "LEAN_HOGS",
+        "54.45000076293945"
       ],
       [
         "2026-12-12",
         "2026-12-08",
-        "PASS3.SA",
-        "PASS3",
-        "23.229999542236328"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "324.82501220703125"
       ],
       [
         "2026-12-12",
         "2026-12-08",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.75"
+        "HE=F",
+        "LEAN_HOGS",
+        "53.92499923706055"
       ],
       [
         "2026-12-12",
         "2026-12-07",
-        "PASS3.SA",
-        "PASS3",
-        "23.40999984741211"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "326.6499938964844"
       ],
       [
         "2026-12-12",
         "2026-12-07",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.7400000095367432"
+        "HE=F",
+        "LEAN_HOGS",
+        "54.29999923706055"
       ],
       [
         "2026-12-12",
         "2026-12-04",
-        "PASS3.SA",
-        "PASS3",
-        "24.079999923706055"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "323.8999938964844"
       ],
       [
         "2026-12-12",
         "2026-12-04",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.7099999785423279"
+        "HE=F",
+        "LEAN_HOGS",
+        "54.150001525878906"
       ],
       [
         "2026-12-12",
         "2026-12-03",
-        "PASS3.SA",
-        "PASS3",
-        "23.799999237060547"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "327.57501220703125"
       ],
       [
         "2026-12-12",
         "2026-12-03",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.7300000190734863"
+        "HE=F",
+        "LEAN_HOGS",
+        "53.0"
       ],
       [
         "2026-12-12",
         "2026-12-02",
-        "PASS3.SA",
-        "PASS3",
-        "24.65999984741211"
+        "GF=F",
+        "FEEDER_CATTLE",
+        "325.3999938964844"
+      ]
+    ]
+  },
+  "ipea_mercados_diarios.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "valor"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "SGS366_NASDAQ366",
+        "Índice NASDAQ",
+        "23334.33984375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "GM366_DOW366",
+        "Índice Dow Jones",
+        "49148.58984375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "SGS366_NASDAQ366",
+        "Índice NASDAQ",
+        "24063.380859375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "GM366_DOW366",
+        "Índice Dow Jones",
+        "50735.171875"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "SGS366_NASDAQ366",
+        "Índice NASDAQ",
+        "24026.109375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "GM366_DOW366",
+        "Índice Dow Jones",
+        "50738.80078125"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "EIA366_PWTI366",
+        "Petróleo WTI",
+        "84.21"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "EIA366_PBRENT366",
+        "Petróleo Brent",
+        "101.36"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "SGS366_NASDAQ366",
+        "Índice NASDAQ",
+        "23826.0390625"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "GM366_DOW366",
+        "Índice Dow Jones",
+        "50420.609375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "EIA366_PWTI366",
+        "Petróleo WTI",
+        "83.58"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "EIA366_PBRENT366",
+        "Petróleo Brent",
+        "95.19"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "GM366_DOW366",
+        "Índice Dow Jones",
+        "50760.7890625"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "SGS366_NASDAQ366",
+        "Índice NASDAQ",
+        "24186.779296875"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "EIA366_PWTI366",
+        "Petróleo WTI",
+        "85.15"
+      ]
+    ]
+  },
+  "yahoo_criptoativos.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-12",
+        "ARB-USD",
+        "ARB",
+        "0.0006290287710726261"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-06",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-05",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-01",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-30",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-29",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ],
+      [
+        "2026-12-12",
+        "2026-11-28",
+        "ARB-USD",
+        "ARB",
+        "0.0006290000164881349"
+      ]
+    ]
+  },
+  "onu_pacto_global.csv": {
+    "headers": [
+      "data_captura",
+      "name",
+      "type",
+      "sector",
+      "country",
+      "joined_on",
+      "link"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "Enel Cien",
+        "Small or Medium-sized Enterprise",
+        "Conventional Electricity",
+        "Brazil",
+        "2005-08-23",
+        "https://unglobalcompact.org/what-is-gc/participants/2359-Enel-Cien"
+      ],
+      [
+        "2026-12-12",
+        "Eletropaulo Metropolitana Eletricidade de Sao Paulo S/A",
+        "Company",
+        "Conventional Electricity",
+        "Brazil",
+        "2005-06-28",
+        "https://unglobalcompact.org/what-is-gc/participants/3230-Eletropaulo-Metropolitana-Eletricidade-de-Sao-Paulo-S-A"
+      ],
+      [
+        "2026-12-12",
+        "COPEL- Companhia Paranaense de Energia",
+        "Company",
+        "Conventional Electricity",
+        "Brazil",
+        "2001-07-26",
+        "https://unglobalcompact.org/what-is-gc/participants/2549-COPEL-Companhia-Paranaense-de-Energia"
+      ],
+      [
+        "2026-12-12",
+        "Samarco Mineracao S.A.",
+        "Company",
+        "Iron and Steel",
+        "Brazil",
+        "2002-08-31",
+        "https://unglobalcompact.org/what-is-gc/participants/8168-Samarco-Mineracao-S-A-"
+      ],
+      [
+        "2026-12-12",
+        "Suzano S/A",
+        "Company",
+        "Paper",
+        "Brazil",
+        "2003-01-07",
+        "https://unglobalcompact.org/what-is-gc/participants/8921-Suzano-S-A"
+      ],
+      [
+        "2026-12-12",
+        "FIEP - Federação das Indústrias do Estado do Paraná",
+        "Business Association",
+        "",
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/8364-FIEP-Federa-o-das-Ind-strias-do-Estado-do-Paran-"
+      ],
+      [
+        "2026-12-12",
+        "Instituto Ethos de Empresas e Responsibilidade Social",
+        "Business Association",
+        "",
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/5314-Instituto-Ethos-de-Empresas-e-Responsibilidade-Social"
+      ],
+      [
+        "2026-12-12",
+        "Fundacao Dom Cabral",
+        "Civil Society Organization & Other",
+        "",
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/3921-Fundacao-Dom-Cabral"
+      ],
+      [
+        "2026-12-12",
+        "FIESP- Federacao das Industrias do Estado de Sao Paulo",
+        "Business Association",
+        "",
+        "Brazil",
+        "2003-06-25",
+        "https://unglobalcompact.org/what-is-gc/participants/3733-FIESP-Federacao-das-Industrias-do-Estado-de-Sao-Paulo"
+      ],
+      [
+        "2026-12-12",
+        "GS1 Brasil - Associacao Brasileira de Automocao",
+        "Business Association",
+        "",
+        "Brazil",
+        "2003-06-25",
+        "https://unglobalcompact.org/what-is-gc/participants/3059-GS1-Brasil-Associacao-Brasileira-de-Automocao"
+      ],
+      [
+        "2026-12-12",
+        "Klabin S.A.",
+        "Company",
+        "Paper",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/5833-Klabin-S-A-"
+      ],
+      [
+        "2026-12-12",
+        "Grupo Pao de Acucar - Companhia Brasileira de Distribuicao",
+        "Company",
+        "Diversified Retailers",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/4651-Grupo-Pao-de-Acucar-Companhia-Brasileira-de-Distribuicao"
+      ],
+      [
+        "2026-12-12",
+        "Colegio Lacordaire Sant-Anna SC Ltda",
+        "Civil Society Organization & Other",
+        "",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/2291-Colegio-Lacordaire-Sant-Anna-SC-Ltda"
+      ],
+      [
+        "2026-12-12",
+        "Copa Energia",
+        "Company",
+        "Gas Distribution",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/2543-Copa-Energia"
+      ],
+      [
+        "2026-12-12",
+        "Itau Unibanco SA",
+        "Company",
+        "Banks",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/1132-Itau-Unibanco-SA"
       ]
     ]
   },
@@ -9296,6 +8064,470 @@ window.PULSEFLAT_PREVIEWS = {
         "^TNX",
         "TREASURY_10Y",
         "5.076000213623047"
+      ]
+    ]
+  },
+  "yahoo_etfs.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.3700008392334"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "PREX11.SA",
+        "PREX11",
+        "53.7599983215332"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "PREX11.SA",
+        "PREX11",
+        "53.75"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.3700008392334"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "PREX11.SA",
+        "PREX11",
+        "53.7599983215332"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.350000381469727"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "PREX11.SA",
+        "PREX11",
+        "53.5099983215332"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.329999923706055"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "PREX11.SA",
+        "PREX11",
+        "53.63999938964844"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.3700008392334"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "PREX11.SA",
+        "PREX11",
+        "53.54999923706055"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.440000534057617"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "PREX11.SA",
+        "PREX11",
+        "53.81999969482422"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.329999923706055"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "PREX11.SA",
+        "PREX11",
+        "53.79999923706055"
+      ]
+    ]
+  },
+  "yahoo_acoes_brasileiras.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6700000166893005"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "PASS3.SA",
+        "PASS3",
+        "21.920000076293945"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "PASS3.SA",
+        "PASS3",
+        "21.809999465942383"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6800000071525574"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "PASS3.SA",
+        "PASS3",
+        "22.469999313354492"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6800000071525574"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "PASS3.SA",
+        "PASS3",
+        "23.229999542236328"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.75"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "PASS3.SA",
+        "PASS3",
+        "23.40999984741211"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.7400000095367432"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "PASS3.SA",
+        "PASS3",
+        "24.079999923706055"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.7099999785423279"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "PASS3.SA",
+        "PASS3",
+        "23.799999237060547"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.7300000190734863"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "PASS3.SA",
+        "PASS3",
+        "24.65999984741211"
+      ]
+    ]
+  },
+  "yahoo_acoes_internacionais.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "UCG.MI",
+        "UCG.MI",
+        "77.69000244140625"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "PRX.AS",
+        "PRX.AS",
+        "32.22999954223633"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "PRX.AS",
+        "PRX.AS",
+        "31.450000762939453"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "UCG.MI",
+        "UCG.MI",
+        "79.20999908447266"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "PRX.AS",
+        "PRX.AS",
+        "32.01499938964844"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "UCG.MI",
+        "UCG.MI",
+        "80.80000305175781"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "PRX.AS",
+        "PRX.AS",
+        "31.350000381469727"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "UCG.MI",
+        "UCG.MI",
+        "79.0"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "PRX.AS",
+        "PRX.AS",
+        "31.1200008392334"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "UCG.MI",
+        "UCG.MI",
+        "77.51000213623047"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "PRX.AS",
+        "PRX.AS",
+        "30.559999465942383"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "UCG.MI",
+        "UCG.MI",
+        "77.80999755859375"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "PRX.AS",
+        "PRX.AS",
+        "30.53499984741211"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "UCG.MI",
+        "UCG.MI",
+        "78.25"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "UCG.MI",
+        "UCG.MI",
+        "80.23999786376953"
+      ]
+    ]
+  },
+  "yahoo_fiis_fiagros.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.289999961853027"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-11",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.97999954223633"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.97999954223633"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-10",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.289999961853027"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.4900016784668"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-09",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.340000152587891"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "VCRA11.SA",
+        "VCRA11",
+        "47.33000183105469"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-08",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.5"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.20000076293945"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-07",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.590000152587891"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.939998626708984"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-04",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.639999866485596"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.5"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-03",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.679999828338623"
+      ],
+      [
+        "2026-12-12",
+        "2026-12-02",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.400001525878906"
       ]
     ]
   },
@@ -9652,238 +8884,6 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "b8040745df094f50ccd28b9a"
-      ]
-    ]
-  },
-  "yahoo_acoes_internacionais.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "UCG.MI",
-        "UCG.MI",
-        "79.20999908447266"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "PRX.AS",
-        "PRX.AS",
-        "31.450000762939453"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "PRX.AS",
-        "PRX.AS",
-        "31.450000762939453"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "UCG.MI",
-        "UCG.MI",
-        "79.20999908447266"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "PRX.AS",
-        "PRX.AS",
-        "32.01499938964844"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "UCG.MI",
-        "UCG.MI",
-        "80.80000305175781"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "PRX.AS",
-        "PRX.AS",
-        "31.350000381469727"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "UCG.MI",
-        "UCG.MI",
-        "79.0"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "PRX.AS",
-        "PRX.AS",
-        "31.1200008392334"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "UCG.MI",
-        "UCG.MI",
-        "77.51000213623047"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "PRX.AS",
-        "PRX.AS",
-        "30.559999465942383"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "UCG.MI",
-        "UCG.MI",
-        "77.80999755859375"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "PRX.AS",
-        "PRX.AS",
-        "30.53499984741211"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "UCG.MI",
-        "UCG.MI",
-        "78.25"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "UCG.MI",
-        "UCG.MI",
-        "80.23999786376953"
-      ]
-    ]
-  },
-  "yahoo_fiis_fiagros.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.289999961853027"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-11",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.97999954223633"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.97999954223633"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-10",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.289999961853027"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.4900016784668"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-09",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.340000152587891"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "VCRA11.SA",
-        "VCRA11",
-        "47.33000183105469"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-08",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.5"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.20000076293945"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-07",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.590000152587891"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.939998626708984"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-04",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.639999866485596"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.5"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-03",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.679999828338623"
-      ],
-      [
-        "2026-12-12",
-        "2026-12-02",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.400001525878906"
       ]
     ]
   },
