@@ -564,7 +564,6 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,ORLABR PARTICIPACOES LTDA,Small or Medium-sized Enterprise,Travel and Tourism,Brazil,2024-09-03,https://unglobalcompact.org/what-is-gc/participants/166780-ORLABR-PARTICIPACOES-LTDA
 2026-12-12,Santa Casa de Misericórdia da Bahia,Company,Health Care Facilities,Brazil,2024-09-02,https://unglobalcompact.org/what-is-gc/participants/166779-Santa-Casa-de-Miseric-rdia-da-Bahia
 2026-12-12,Acelen Renováveis,Small or Medium-sized Enterprise,Alternative Fuels,Brazil,2024-08-30,https://unglobalcompact.org/what-is-gc/participants/166448-Acelen-Renov-veis
-2026-12-12,SYX Global,Small or Medium-sized Enterprise,Software,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166623-SYX-Global
 2026-12-12,INSPIRA MUDANÇA PARTICIPAÇÕES S.A.,Company,Education Services,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/165062-INSPIRA-MUDAN-A-PARTICIPA-ES-S-A-
 2026-12-12,Origem Energia,Company,Integrated Oil and Gas,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166286-Origem-Energia
 2026-12-12,Andrade Paulista Serviços Empresariais LTDA,Small or Medium-sized Enterprise,Professional Business Support Services,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166552-Andrade-Paulista-Servi-os-Empresariais-LTDA
@@ -573,6 +572,7 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,ALELO INSITITUIÇÃO DE PAGAMENTO S.A.,Company,Consumer Lending,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166571-ALELO-INSITITUI-O-DE-PAGAMENTO-S-A-
 2026-12-12,LIVELO S.A.,Company,Consumer Lending,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166572-LIVELO-S-A-
 2026-12-12,Mental One Psicologia,Small or Medium-sized Enterprise,Health Care Services,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166622-Mental-One-Psicologia
+2026-12-12,SYX Global,Small or Medium-sized Enterprise,Software,Brazil,2024-08-26,https://unglobalcompact.org/what-is-gc/participants/166623-SYX-Global
 2026-12-12,Instituto Ramacrisna,Company,Education Services,Brazil,2024-08-22,https://unglobalcompact.org/what-is-gc/participants/166255-Instituto-Ramacrisna
 2026-12-12,Petrobras Biocombustivel S.A,Company,Alternative Fuels,Brazil,2024-08-22,https://unglobalcompact.org/what-is-gc/participants/166257-Petrobras-Biocombustivel-S-A
 2026-12-12,Work Industrial Engenharia de Fluidos Ltda,Small or Medium-sized Enterprise,Professional Business Support Services,Brazil,2024-08-22,https://unglobalcompact.org/what-is-gc/participants/166356-Work-Industrial-Engenharia-de-Fluidos-Ltda
@@ -755,10 +755,10 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,MINASLIGAS S.A.,Company,Nonferrous Metals,Brazil,2024-02-26,https://unglobalcompact.org/what-is-gc/participants/162809-MINASLIGAS-S-A-
 2026-12-12,DOLP ENGENHARIA,Company,Engineering and Contracting Services,Brazil,2024-02-26,https://unglobalcompact.org/what-is-gc/participants/162847-DOLP-ENGENHARIA
 2026-12-12,TIMBRO TRADING S.A.,Company,Professional Business Support Services,Brazil,2024-02-26,https://unglobalcompact.org/what-is-gc/participants/162874-TIMBRO-TRADING-S-A-
-2026-12-12,LINGOPASS TECNOLOGIA LTDA,Small or Medium-sized Enterprise,Education Services,Brazil,2024-02-23,https://unglobalcompact.org/what-is-gc/participants/162752-LINGOPASS-TECNOLOGIA-LTDA
 2026-12-12,Picorelli S A Transportes,Small or Medium-sized Enterprise,Trucking,Brazil,2024-02-23,https://unglobalcompact.org/what-is-gc/participants/162452-Picorelli-S-A-Transportes
 2026-12-12,The Forest Company,Small or Medium-sized Enterprise,Forestry,Brazil,2024-02-23,https://unglobalcompact.org/what-is-gc/participants/162689-The-Forest-Company
 2026-12-12,Purpple,Small or Medium-sized Enterprise,Media Agencies,Brazil,2024-02-23,https://unglobalcompact.org/what-is-gc/participants/162773-Purpple
+2026-12-12,LINGOPASS TECNOLOGIA LTDA,Small or Medium-sized Enterprise,Education Services,Brazil,2024-02-23,https://unglobalcompact.org/what-is-gc/participants/162752-LINGOPASS-TECNOLOGIA-LTDA
 2026-12-12,Index Design Criação e Editoração ltda,Small or Medium-sized Enterprise,Media Agencies,Brazil,2024-02-16,https://unglobalcompact.org/what-is-gc/participants/160034-Index-Design-Cria-o-e-Editora-o-ltda
 2026-12-12,BH PRESS COMUNICAÇÃO,Small or Medium-sized Enterprise,Media Agencies,Brazil,2024-02-16,https://unglobalcompact.org/what-is-gc/participants/162615-BH-PRESS-COMUNICA-O
 2026-12-12,Guarany Industria e Comercio Ltda,Company,Containers and Packaging,Brazil,2024-02-16,https://unglobalcompact.org/what-is-gc/participants/162640-Guarany-Industria-e-Comercio-Ltda
@@ -1073,13 +1073,13 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,General Motors do Brasil Ltda.,Company,Automobiles,Brazil,2023-01-09,https://unglobalcompact.org/what-is-gc/participants/155733-General-Motors-do-Brasil-Ltda-
 2026-12-12,BANCO VOLKSWAGEN S.A.,Company,Consumer Lending,Brazil,2023-01-09,https://unglobalcompact.org/what-is-gc/participants/155887-BANCO-VOLKSWAGEN-S-A-
 2026-12-12,Multilog SA,Company,Transportation Services,Brazil,2022-12-19,https://unglobalcompact.org/what-is-gc/participants/155395-Multilog-SA
-2026-12-12,SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI,Labour Organization,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/152152-SERVI-O-NACIONAL-DE-APRENDIZAGEM-INDUSTRIAL-SENAI
 2026-12-12,Município de Hortolândia,Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/152103-Munic-pio-de-Hortol-ndia
 2026-12-12,CENTRO UNIVERSITÁRIO FACENS (Associação Cultural de Renovação Tecnológica Sorocabana – ACRTS),Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/153974-CENTRO-UNIVERSIT-RIO-FACENS-Associa-o-Cultural-de-Renova-o-Tecnol-gica-Sorocabana-ACRTS-
 2026-12-12,Fundação 1Bi,Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/155481-Funda-o-1Bi
 2026-12-12,Instituto Alok,Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/155497-Instituto-Alok
 2026-12-12,CCEE - Câmara de Comercialização de Energia Elétrica,Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/155348-CCEE-C-mara-de-Comercializa-o-de-Energia-El-trica
 2026-12-12,Serviço Brasileiro de Apoio às Micro e Pequenas Empresas do Estado de São Paulo – SEBRAE/SP,Civil Society Organization & Other,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/154388-Servi-o-Brasileiro-de-Apoio-s-Micro-e-Pequenas-Empresas-do-Estado-de-S-o-Paulo-SEBRAE-SP
+2026-12-12,SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL SENAI,Labour Organization,,Brazil,2022-12-16,https://unglobalcompact.org/what-is-gc/participants/152152-SERVI-O-NACIONAL-DE-APRENDIZAGEM-INDUSTRIAL-SENAI
 2026-12-12,PWTech,Small or Medium-sized Enterprise,Waste and Disposal Services,Brazil,2022-12-15,https://unglobalcompact.org/what-is-gc/participants/155111-PWTech
 2026-12-12,South System,Small or Medium-sized Enterprise,Software,Brazil,2022-12-15,https://unglobalcompact.org/what-is-gc/participants/155329-South-System
 2026-12-12,A.W. Faber-Catell SA,Company,Luxury Items,Brazil,2022-12-15,https://unglobalcompact.org/what-is-gc/participants/155658-A-W-Faber-Catell-SA
@@ -1477,7 +1477,6 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,SOCIEDADE INDUSTRIAL DAC LTDA.,Company,Plastics,Brazil,2021-01-04,https://unglobalcompact.org/what-is-gc/participants/141875-SOCIEDADE-INDUSTRIAL-DAC-LTDA-
 2026-12-12,RHMED CONSULTORES ASSOCIADOS S.A,Company,Medical Services,Brazil,2020-12-16,https://unglobalcompact.org/what-is-gc/participants/142220-RHMED-CONSULTORES-ASSOCIADOS-S-A
 2026-12-12,Banco BV,Company,Banks,Brazil,2020-12-14,https://unglobalcompact.org/what-is-gc/participants/142069-Banco-BV
-2026-12-12,ACP BIOENERGIA LTDA,Small or Medium-sized Enterprise,Sugar,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/142075-ACP-BIOENERGIA-LTDA
 2026-12-12,INSTITUTO FASHION REVOLUTION BRASIL,Civil Society Organization & Other,,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/137475-INSTITUTO-FASHION-REVOLUTION-BRASIL
 2026-12-12,Instituto 5 Elementos - Educacao para Sustentabilidade,Civil Society Organization & Other,,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/137492-Instituto-5-Elementos-Educacao-para-Sustentabilidade
 2026-12-12,Planetapontocom,Civil Society Organization & Other,,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/137866-Planetapontocom
@@ -1490,6 +1489,7 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,Hypera S.A.,Company,Pharmaceuticals,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/142300-Hypera-S-A-
 2026-12-12,Rumo S.A.,Company,Transportation Services,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/142462-Rumo-S-A-
 2026-12-12,2Tree Ambiental,Small or Medium-sized Enterprise,,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/141061-2Tree-Ambiental
+2026-12-12,ACP BIOENERGIA LTDA,Small or Medium-sized Enterprise,Sugar,Brazil,2020-12-11,https://unglobalcompact.org/what-is-gc/participants/142075-ACP-BIOENERGIA-LTDA
 2026-12-12,"Instituto INOVA/BR Para Promocao do Empreendedorismo, Inovacao e Educacao",Civil Society Organization & Other,,Brazil,2020-12-10,https://unglobalcompact.org/what-is-gc/participants/137674-Instituto-INOVA-BR-Para-Promocao-do-Empreendedorismo-Inovacao-e-Educacao
 2026-12-12,GLORIA - ASSOCIACAO EM DEFESA DE MULHERES E MENINAS,Civil Society Organization & Other,,Brazil,2020-12-10,https://unglobalcompact.org/what-is-gc/participants/138575-GLORIA-ASSOCIACAO-EM-DEFESA-DE-MULHERES-E-MENINAS
 2026-12-12,"Faculdade de Economia, Administracao e Contabilidade de Ribeirão Preto da Universidade de Sao Paulo - FEARP/USP-",Civil Society Organization & Other,,Brazil,2020-12-10,https://unglobalcompact.org/what-is-gc/participants/138631-Faculdade-de-Economia-Administracao-e-Contabilidade-de-Ribeir-o-Preto-da-Universidade-de-Sao-Paulo-FEARP-USP-
@@ -1618,8 +1618,8 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-12,OHquidea,Business Association,,Brazil,2020-01-30,https://unglobalcompact.org/what-is-gc/participants/133179-OHquidea
 2026-12-12,Companhia Brasileira de Aluminio,Company,Aluminum,Brazil,2020-01-22,https://unglobalcompact.org/what-is-gc/participants/138299-Companhia-Brasileira-de-Aluminio
 2026-12-12,M. DIAS BRANCO S.A IND. E COM. DE ALIMENTOS,Company,Food Products,Brazil,2020-01-16,https://unglobalcompact.org/what-is-gc/participants/136544-M-DIAS-BRANCO-S-A-IND-E-COM-DE-ALIMENTOS
-2026-12-12,Vivara,Company,Luxury Items,Brazil,2020-01-14,https://unglobalcompact.org/what-is-gc/participants/138149-Vivara
 2026-12-12,Sicredi Participacoes S.A.,Company,Diversified Financial Services,Brazil,2020-01-14,https://unglobalcompact.org/what-is-gc/participants/138303-Sicredi-Participacoes-S-A-
+2026-12-12,Vivara,Company,Luxury Items,Brazil,2020-01-14,https://unglobalcompact.org/what-is-gc/participants/138149-Vivara
 2026-12-12,Servico de Apoio as Micro e Pequenas Empresas no Amazonas (SEBRAE/AM),Business Association,,Brazil,2020-01-07,https://unglobalcompact.org/what-is-gc/participants/136564-Servico-de-Apoio-as-Micro-e-Pequenas-Empresas-no-Amazonas-SEBRAE-AM-
 2026-12-12,Solidaridad Brasil,Civil Society Organization & Other,,Brazil,2020-01-07,https://unglobalcompact.org/what-is-gc/participants/137173-Solidaridad-Brasil
 2026-12-12,BrD Brasil Distressed Consultoria Empresarial S.A.,Small or Medium-sized Enterprise,Open End and Miscellaneous Investment Vehicles,Brazil,2019-12-30,https://unglobalcompact.org/what-is-gc/participants/137758-BrD-Brasil-Distressed-Consultoria-Empresarial-S-A-
