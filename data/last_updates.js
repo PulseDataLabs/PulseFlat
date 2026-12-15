@@ -189,7 +189,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_brazil_macro_fx_and_cycles.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-11"
+    "max": "2026-12-14"
   },
   "bacen_negociacao_tpf_extragrupo.csv.gz": {
     "min": "2020-01-02",
@@ -413,10 +413,14 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bcb_ptax.csv": {
     "min": "2020-01-02",
-    "max": "2026-12-14"
+    "max": "2026-12-15"
   },
   "registro_fundo_classe.csv.gz": {
     "min": "2026-12-15",
+    "max": "2026-12-15"
+  },
+  "anbima_indicadores.csv": {
+    "min": "2026-04-01",
     "max": "2026-12-15"
   }
 };
