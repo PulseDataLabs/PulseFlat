@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T17:18:17.754837",
-  "elapsed_seconds": 295.5718264579773,
+  "timestamp": "2026-12-16T01:23:09.789210",
+  "elapsed_seconds": 435.1008722782135,
   "status": "success",
   "summary": {
     "total": 108,
@@ -11,651 +11,651 @@
   "scrapers": {
     "onu_pacto_global": {
       "status": "success",
-      "elapsed_seconds": 61.98736882209778,
+      "elapsed_seconds": 57.34990429878235,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indicadores": {
       "status": "success",
-      "elapsed_seconds": 2.260862112045288,
+      "elapsed_seconds": 2.1561689376831055,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_projecoes": {
       "status": "success",
-      "elapsed_seconds": 2.6341888904571533,
+      "elapsed_seconds": 2.936521530151367,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_titulos_publicos": {
       "status": "success",
-      "elapsed_seconds": 2.1517937183380127,
+      "elapsed_seconds": 2.9576172828674316,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_debentures": {
       "status": "success",
-      "elapsed_seconds": 9.743057012557983,
+      "elapsed_seconds": 13.60731053352356,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_ima_completo": {
       "status": "success",
-      "elapsed_seconds": 2.372457504272461,
+      "elapsed_seconds": 2.9577434062957764,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_550": {
       "status": "success",
-      "elapsed_seconds": 8.088500022888184,
+      "elapsed_seconds": 8.353384017944336,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_idka": {
       "status": "success",
-      "elapsed_seconds": 6.7920496463775635,
+      "elapsed_seconds": 7.365312814712524,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_ranking_global": {
       "status": "success",
-      "elapsed_seconds": 9.206050395965576,
+      "elapsed_seconds": 12.244538068771362,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_matriz_probabilidade_resgate": {
       "status": "success",
-      "elapsed_seconds": 4.096643686294556,
+      "elapsed_seconds": 5.073949337005615,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indice_imab": {
       "status": "success",
-      "elapsed_seconds": 28.957955598831177,
+      "elapsed_seconds": 73.45367932319641,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "debentures_emissoes_caracteristicas": {
       "status": "success",
-      "elapsed_seconds": 24.407910108566284,
+      "elapsed_seconds": 47.66561961174011,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "debentures_mercado_secundario_precos_negociacao": {
       "status": "success",
-      "elapsed_seconds": 165.29863667488098,
+      "elapsed_seconds": 267.91698718070984,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_fiis": {
       "status": "success",
-      "elapsed_seconds": 5.745007753372192,
+      "elapsed_seconds": 5.904132604598999,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_etfs": {
       "status": "success",
-      "elapsed_seconds": 3.2832694053649902,
+      "elapsed_seconds": 4.608015537261963,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_indicadores_financeiros": {
       "status": "success",
-      "elapsed_seconds": 1.8851079940795898,
+      "elapsed_seconds": 2.855264663696289,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_bdi_di_over": {
       "status": "success",
-      "elapsed_seconds": 28.072218656539917,
+      "elapsed_seconds": 4.003902912139893,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_bdi_trades_acoes": {
       "status": "success",
-      "elapsed_seconds": 50.80030107498169,
+      "elapsed_seconds": 25.56157612800598,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_bmf_taxas_juros": {
       "status": "success",
-      "elapsed_seconds": 40.538840770721436,
+      "elapsed_seconds": 8.099889278411865,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_series_historicas": {
       "status": "success",
-      "elapsed_seconds": 2.3002076148986816,
+      "elapsed_seconds": 2.91335129737854,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_ibov": {
       "status": "success",
-      "elapsed_seconds": 4.318641901016235,
+      "elapsed_seconds": 5.662280797958374,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_smll": {
       "status": "success",
-      "elapsed_seconds": 2.4916486740112305,
+      "elapsed_seconds": 3.4890222549438477,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_bdrx": {
       "status": "success",
-      "elapsed_seconds": 3.0685880184173584,
+      "elapsed_seconds": 5.894945859909058,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_isee": {
       "status": "success",
-      "elapsed_seconds": 2.025439977645874,
+      "elapsed_seconds": 3.8126182556152344,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_ibxl": {
       "status": "success",
-      "elapsed_seconds": 2.0234196186065674,
+      "elapsed_seconds": 3.767742872238159,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_ifnc": {
       "status": "success",
-      "elapsed_seconds": 2.4005484580993652,
+      "elapsed_seconds": 3.6832425594329834,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_agfs_iagro": {
       "status": "success",
-      "elapsed_seconds": 2.475968599319458,
+      "elapsed_seconds": 2.979687452316284,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteira_teorica_ibsd": {
       "status": "success",
-      "elapsed_seconds": 2.0354456901550293,
+      "elapsed_seconds": 3.8037259578704834,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_titulos_negociaveis": {
       "status": "success",
-      "elapsed_seconds": 11.855257272720337,
+      "elapsed_seconds": 17.344093799591064,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bcb_ptax": {
       "status": "success",
-      "elapsed_seconds": 2.6462502479553223,
+      "elapsed_seconds": 3.1034905910491943,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bcb_sgs": {
       "status": "success",
-      "elapsed_seconds": 12.091904640197754,
+      "elapsed_seconds": 11.045510292053223,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_balancetes_bancos": {
       "status": "success",
-      "elapsed_seconds": 12.518780708312988,
+      "elapsed_seconds": 14.628464698791504,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_conglomerados": {
       "status": "success",
-      "elapsed_seconds": 6.435240030288696,
+      "elapsed_seconds": 8.753661632537842,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_parcelas_capital_basileia": {
       "status": "success",
-      "elapsed_seconds": 37.5372052192688,
+      "elapsed_seconds": 44.795743227005005,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_negociacao_tpf": {
       "status": "success",
-      "elapsed_seconds": 49.78791522979736,
+      "elapsed_seconds": 194.31342768669128,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ibge_sidra": {
       "status": "success",
-      "elapsed_seconds": 4.730567455291748,
+      "elapsed_seconds": 8.370277166366577,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "cvm_fundos_informe_diario": {
       "status": "success",
-      "elapsed_seconds": 65.83621907234192,
+      "elapsed_seconds": 173.80994415283203,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "cvm_fundos_classe": {
       "status": "success",
-      "elapsed_seconds": 40.2983341217041,
+      "elapsed_seconds": 189.50125527381897,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_carteiras_teoricas": {
       "status": "success",
-      "elapsed_seconds": 26.513259410858154,
+      "elapsed_seconds": 30.616753816604614,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_isin_emissores": {
       "status": "success",
-      "elapsed_seconds": 10.499722957611084,
+      "elapsed_seconds": 7.607436656951904,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_isin_ativos": {
       "status": "success",
-      "elapsed_seconds": 26.119394302368164,
+      "elapsed_seconds": 54.27491521835327,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_classificacao_setorial": {
       "status": "success",
-      "elapsed_seconds": 1.747161865234375,
+      "elapsed_seconds": 3.2504734992980957,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "cvm_cadastro_companhias_abertas": {
       "status": "success",
-      "elapsed_seconds": 3.8027191162109375,
+      "elapsed_seconds": 8.167055606842041,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_limites_garantias": {
       "status": "success",
-      "elapsed_seconds": 2.853276491165161,
+      "elapsed_seconds": 3.186824321746826,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_indicadores_economicos_fwf": {
       "status": "success",
-      "elapsed_seconds": 61.950926780700684,
+      "elapsed_seconds": 23.888535737991333,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_fundos_listados": {
       "status": "success",
-      "elapsed_seconds": 15.260395526885986,
+      "elapsed_seconds": 23.216087579727173,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_calendario": {
       "status": "success",
-      "elapsed_seconds": 4.231722116470337,
+      "elapsed_seconds": 17.126733779907227,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_comercio_exterior": {
       "status": "success",
-      "elapsed_seconds": 4.292371511459351,
+      "elapsed_seconds": 9.16358494758606,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_fbcf": {
       "status": "success",
-      "elapsed_seconds": 6.809446811676025,
+      "elapsed_seconds": 13.565899133682251,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_macroeconomia": {
       "status": "success",
-      "elapsed_seconds": 9.483089685440063,
+      "elapsed_seconds": 38.072328090667725,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_mercados_diarios": {
       "status": "success",
-      "elapsed_seconds": 52.32304668426514,
+      "elapsed_seconds": 69.99905395507812,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_precos_inflacao": {
       "status": "success",
-      "elapsed_seconds": 7.947360038757324,
+      "elapsed_seconds": 13.180237054824829,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_producao_mineral": {
       "status": "success",
-      "elapsed_seconds": 6.383657217025757,
+      "elapsed_seconds": 9.40541386604309,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "ipea_taxas_juros": {
       "status": "success",
-      "elapsed_seconds": 15.447524785995483,
+      "elapsed_seconds": 26.746822834014893,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_acoes_brasileiras": {
       "status": "success",
-      "elapsed_seconds": 94.52659440040588,
+      "elapsed_seconds": 67.00549626350403,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_acoes_internacionais": {
       "status": "success",
-      "elapsed_seconds": 130.74166560173035,
+      "elapsed_seconds": 103.02624344825745,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_cambio_moedas": {
       "status": "success",
-      "elapsed_seconds": 9.074460506439209,
+      "elapsed_seconds": 6.599687099456787,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_commodities": {
       "status": "success",
-      "elapsed_seconds": 8.590512990951538,
+      "elapsed_seconds": 5.654620409011841,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_criptoativos": {
       "status": "success",
-      "elapsed_seconds": 15.899728775024414,
+      "elapsed_seconds": 10.576370239257812,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_etfs": {
       "status": "success",
-      "elapsed_seconds": 59.26114273071289,
+      "elapsed_seconds": 31.944520950317383,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_fiis_fiagros": {
       "status": "success",
-      "elapsed_seconds": 91.89256930351257,
+      "elapsed_seconds": 70.3870005607605,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_indices_globais": {
       "status": "success",
-      "elapsed_seconds": 6.77982234954834,
+      "elapsed_seconds": 4.422659635543823,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "yahoo_renda_fixa": {
       "status": "success",
-      "elapsed_seconds": 2.6016063690185547,
+      "elapsed_seconds": 2.3018088340759277,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "wikipedia_global_indices": {
       "status": "success",
-      "elapsed_seconds": 8.543509244918823,
+      "elapsed_seconds": 18.99688982963562,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_bdi_etfrf": {
       "status": "success",
-      "elapsed_seconds": 44.613558292388916,
+      "elapsed_seconds": 3.9213829040527344,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_cotahist_diario": {
       "status": "success",
-      "elapsed_seconds": 23.801625967025757,
+      "elapsed_seconds": 46.57727313041687,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_cotahist_anual": {
       "status": "success",
-      "elapsed_seconds": 249.81595301628113,
+      "elapsed_seconds": 394.13635873794556,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "debentures_mercado_secundario_precos_negociacao_api": {
       "status": "success",
-      "elapsed_seconds": 136.47930574417114,
+      "elapsed_seconds": 217.12690353393555,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "debentures_emissoes_caracteristicas_api": {
       "status": "success",
-      "elapsed_seconds": 22.430710554122925,
+      "elapsed_seconds": 49.34319090843201,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_cri_cra_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 10.880762100219727,
+      "elapsed_seconds": 34.23133635520935,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_letras_financeiras": {
       "status": "success",
-      "elapsed_seconds": 10.764370679855347,
+      "elapsed_seconds": 21.732308864593506,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_fidc_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 6.9348955154418945,
+      "elapsed_seconds": 8.612024784088135,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_curvas_credito": {
       "status": "success",
-      "elapsed_seconds": 8.181332349777222,
+      "elapsed_seconds": 7.997410774230957,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_curvas_juros_ettj": {
       "status": "success",
-      "elapsed_seconds": 8.321529150009155,
+      "elapsed_seconds": 8.556615829467773,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indice_ida": {
       "status": "success",
-      "elapsed_seconds": 2.8146896362304688,
+      "elapsed_seconds": 3.5107438564300537,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indices_ima_resultados": {
       "status": "success",
-      "elapsed_seconds": 3.521164655685425,
+      "elapsed_seconds": 4.029164791107178,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_titulos_publicos_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 5.95172119140625,
+      "elapsed_seconds": 11.95689082145691,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_titulos_publicos_vna": {
       "status": "success",
-      "elapsed_seconds": 3.4497311115264893,
+      "elapsed_seconds": 4.486445188522339,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indices_idka_resultados": {
       "status": "success",
-      "elapsed_seconds": 3.5417981147766113,
+      "elapsed_seconds": 3.7469406127929688,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_projecoes_inflacao": {
       "status": "success",
-      "elapsed_seconds": 2.294567823410034,
+      "elapsed_seconds": 2.9447145462036133,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indices_carteira_teorica_ima": {
       "status": "success",
-      "elapsed_seconds": 3.800290584564209,
+      "elapsed_seconds": 4.143829107284546,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_indices_carteira_teorica_ida": {
       "status": "success",
-      "elapsed_seconds": 5.24743127822876,
+      "elapsed_seconds": 6.46340799331665,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_curvas_juros_parametros_svensson": {
       "status": "success",
-      "elapsed_seconds": 8.555923223495483,
+      "elapsed_seconds": 8.04489779472351,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_titulos_publicos_estimativa_selic": {
       "status": "success",
-      "elapsed_seconds": 2.934480905532837,
+      "elapsed_seconds": 3.245696544647217,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "anbima_reune_negociacoes": {
       "status": "success",
-      "elapsed_seconds": 43.059515714645386,
+      "elapsed_seconds": 349.629798412323,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "fred_us_treasuries_yield_curve": {
       "status": "success",
-      "elapsed_seconds": 3.6872267723083496,
+      "elapsed_seconds": 5.3304221630096436,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "fred_global_liquidity_credit_spreads": {
       "status": "success",
-      "elapsed_seconds": 5.380043983459473,
+      "elapsed_seconds": 4.324813604354858,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "fred_us_macro_indicators": {
       "status": "success",
-      "elapsed_seconds": 2.9096503257751465,
+      "elapsed_seconds": 4.600986957550049,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_bdi_derivativos_resumo": {
       "status": "success",
-      "elapsed_seconds": 27.84658646583557,
+      "elapsed_seconds": 4.633788824081421,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_opcoes_posicoes_resumo": {
       "status": "success",
-      "elapsed_seconds": 2.191241502761841,
+      "elapsed_seconds": 3.0936007499694824,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_opcoes_posicoes_aberto": {
       "status": "success",
-      "elapsed_seconds": 8.46737551689148,
+      "elapsed_seconds": 19.31150722503662,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_valor_mercado_empresas": {
       "status": "success",
-      "elapsed_seconds": 4.619143962860107,
+      "elapsed_seconds": 8.789040803909302,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_cadastro_instituicoes": {
       "status": "success",
-      "elapsed_seconds": 19.336674213409424,
+      "elapsed_seconds": 7.378206729888916,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "b3_termo_posicoes_aberto": {
       "status": "success",
-      "elapsed_seconds": 38.64194846153259,
+      "elapsed_seconds": 45.960694789886475,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "fred_brazil_export_commodities": {
       "status": "success",
-      "elapsed_seconds": 2.7217020988464355,
+      "elapsed_seconds": 3.884280204772949,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "fred_brazil_macro_fx_and_cycles": {
       "status": "success",
-      "elapsed_seconds": 4.103785991668701,
+      "elapsed_seconds": 6.40925931930542,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_emissoes": {
       "status": "success",
-      "elapsed_seconds": 2.5584006309509277,
+      "elapsed_seconds": 2.909844398498535,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_estoque": {
       "status": "success",
-      "elapsed_seconds": 2.1297669410705566,
+      "elapsed_seconds": 3.3479089736938477,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_estoque_emissor": {
       "status": "success",
-      "elapsed_seconds": 2.7240662574768066,
+      "elapsed_seconds": 3.5186409950256348,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_estoque_indexador": {
       "status": "success",
-      "elapsed_seconds": 2.6090993881225586,
+      "elapsed_seconds": 3.2532548904418945,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_estoque_natureza_detentor": {
       "status": "success",
-      "elapsed_seconds": 2.3130905628204346,
+      "elapsed_seconds": 3.2027394771575928,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_estoque_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.957707166671753,
+      "elapsed_seconds": 3.2249650955200195,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 2.869654417037964,
+      "elapsed_seconds": 2.955291748046875,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_prazo_emissoes": {
       "status": "success",
-      "elapsed_seconds": 2.253161907196045,
+      "elapsed_seconds": 3.3664731979370117,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_prazo_vencimento": {
       "status": "success",
-      "elapsed_seconds": 2.6293420791625977,
+      "elapsed_seconds": 3.838472604751587,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lf_prazo_vencimento_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.7116966247558594,
+      "elapsed_seconds": 3.831214666366577,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lfs_estoque_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.682880163192749,
+      "elapsed_seconds": 3.820997476577759,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     },
     "bacen_lfs_prazo_vencimento_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.5362589359283447,
+      "elapsed_seconds": 3.8735463619232178,
       "error": null,
-      "timestamp": "2026-12-15T17:18:17.755056"
+      "timestamp": "2026-12-16T01:23:09.790051"
     }
   },
   "drifts": {}
