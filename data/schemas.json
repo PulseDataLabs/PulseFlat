@@ -1,414 +1,5 @@
 [
   {
-    "title": "Anbima 550",
-    "files": "anbima_550.csv",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-01"
-      },
-      {
-        "name": "titulo",
-        "type": "int",
-        "example": "210100"
-      },
-      {
-        "name": "vencimento",
-        "type": "date",
-        "example": "2026-09-01"
-      },
-      {
-        "name": "preco_unitario",
-        "type": "float",
-        "example": "19105.49719407"
-      },
-      {
-        "name": "preco_retorno",
-        "type": "float",
-        "example": "0.00000000"
-      },
-      {
-        "name": "posicao_custodia",
-        "type": "int",
-        "example": "9627474"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Curvas Credito.Gz",
-    "files": "anbima_curvas_credito.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "vertice_anos",
-        "type": "float",
-        "example": "0.5"
-      },
-      {
-        "name": "aaa",
-        "type": "float",
-        "example": "0.5092"
-      },
-      {
-        "name": "aa",
-        "type": "float",
-        "example": "0.6092"
-      },
-      {
-        "name": "a",
-        "type": "float",
-        "example": "0.7092"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Indicadores",
-    "files": "anbima_indicadores.csv",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-01"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-06-01"
-      },
-      {
-        "name": "data_referencia_pagina",
-        "type": "date",
-        "example": "2026-06-01 16:09:00"
-      },
-      {
-        "name": "indicador",
-        "type": "str",
-        "example": "Estimativa SELIC"
-      },
-      {
-        "name": "categoria",
-        "type": "str",
-        "example": "Taxa de Juros"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "14.40"
-      },
-      {
-        "name": "unidade",
-        "type": "str",
-        "example": "% a.a."
-      }
-    ]
-  },
-  {
-    "title": "Anbima Indice Ida.Gz",
-    "files": "anbima_indice_ida.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "indice",
-        "type": "str",
-        "example": "IDA-DI"
-      },
-      {
-        "name": "numero_indice",
-        "type": "float",
-        "example": "2410.148638"
-      },
-      {
-        "name": "variacao_diaria",
-        "type": "float",
-        "example": "0.016"
-      },
-      {
-        "name": "variacao_mensal",
-        "type": "float",
-        "example": "0.016"
-      },
-      {
-        "name": "variacao_anual",
-        "type": "float",
-        "example": "0.016"
-      },
-      {
-        "name": "variacao_ult12m",
-        "type": "float",
-        "example": "5.5839"
-      },
-      {
-        "name": "variacao_ult24m",
-        "type": "float",
-        "example": "13.3955"
-      },
-      {
-        "name": "duration",
-        "type": "int",
-        "example": "670"
-      },
-      {
-        "name": "peso",
-        "type": "float",
-        "example": "61.02"
-      },
-      {
-        "name": "valor_mercado",
-        "type": "float",
-        "example": "95525.55"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Indices Carteira Teorica Ima.Gz",
-    "files": "anbima_indices_carteira_teorica_ima.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-10-01"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-09-30"
-      },
-      {
-        "name": "indice",
-        "type": "str",
-        "example": "IMA-B"
-      },
-      {
-        "name": "data_inicio",
-        "type": "date",
-        "example": "2026-09-16"
-      },
-      {
-        "name": "data_fim",
-        "type": "date",
-        "example": "2026-10-15"
-      },
-      {
-        "name": "tipo_titulo",
-        "type": "str",
-        "example": "NTN-B"
-      },
-      {
-        "name": "codigo_selic_titulo",
-        "type": "int",
-        "example": "760199"
-      },
-      {
-        "name": "codigo_isin",
-        "type": "str",
-        "example": "BRSTNCNTB682"
-      },
-      {
-        "name": "data_vencimento",
-        "type": "date",
-        "example": "2027-05-15"
-      },
-      {
-        "name": "pu",
-        "type": "float",
-        "example": "4820.831357"
-      },
-      {
-        "name": "quantidade_indice",
-        "type": "float",
-        "example": "26813.573"
-      },
-      {
-        "name": "peso",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "duration",
-        "type": "float",
-        "example": ""
-      }
-    ]
-  },
-  {
-    "title": "Anbima Indices Idka Resultados.Gz",
-    "files": "anbima_indices_idka_resultados.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "nome",
-        "type": "str",
-        "example": "IDkA IPCA 10A"
-      },
-      {
-        "name": "numero_indice",
-        "type": "float",
-        "example": "7862.895886"
-      },
-      {
-        "name": "tx_compra",
-        "type": "float",
-        "example": "3.148"
-      },
-      {
-        "name": "tx_venda",
-        "type": "float",
-        "example": "3.1519"
-      },
-      {
-        "name": "variacao_diaria",
-        "type": "float",
-        "example": "0.0267"
-      },
-      {
-        "name": "variacao_mensal",
-        "type": "float",
-        "example": "0.0267"
-      },
-      {
-        "name": "variacao_anual",
-        "type": "float",
-        "example": "0.0267"
-      },
-      {
-        "name": "variacao_ult12m",
-        "type": "float",
-        "example": "26.3369"
-      },
-      {
-        "name": "volatilidade",
-        "type": "float",
-        "example": "7.1882"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Debentures.Gz",
-    "files": "anbima_debentures.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-05"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-06-03"
-      },
-      {
-        "name": "codigo",
-        "type": "str",
-        "example": "AALM12"
-      },
-      {
-        "name": "nome_emissor",
-        "type": "str",
-        "example": "AURA ALMAS MINERACAO S.A. (*)"
-      },
-      {
-        "name": "dt_repactuacao_vencimento",
-        "type": "date",
-        "example": "2030-10-02"
-      },
-      {
-        "name": "indice_correcao",
-        "type": "str",
-        "example": "DI + 1.6%"
-      },
-      {
-        "name": "tx_compra",
-        "type": "float",
-        "example": "0.8503"
-      },
-      {
-        "name": "tx_venda",
-        "type": "float",
-        "example": "0.5404"
-      },
-      {
-        "name": "tx_indicativa",
-        "type": "float",
-        "example": "0.6834"
-      },
-      {
-        "name": "desvio_padrao",
-        "type": "float",
-        "example": "0.0541"
-      },
-      {
-        "name": "intervalo_indicativo_min",
-        "type": "float",
-        "example": "0.6293"
-      },
-      {
-        "name": "intervalo_indicativo_max",
-        "type": "float",
-        "example": "0.7376"
-      },
-      {
-        "name": "pu",
-        "type": "float",
-        "example": "1046.357089"
-      },
-      {
-        "name": "ratio_pu_par_vne",
-        "type": "float",
-        "example": "102.0904"
-      },
-      {
-        "name": "duration",
-        "type": "float",
-        "example": "576.72"
-      },
-      {
-        "name": "pct_reune",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "ref_ntnb",
-        "type": "date",
-        "example": ""
-      }
-    ]
-  },
-  {
     "title": "Anbima Indices Ima Resultados.Gz",
     "files": "anbima_indices_ima_resultados.csv.gz",
     "source": "anbima",
@@ -496,105 +87,6 @@
     ]
   },
   {
-    "title": "Anbima Projecoes",
-    "files": "anbima_projecoes.csv",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-01"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-06-01"
-      },
-      {
-        "name": "estrategia_coleta",
-        "type": "str",
-        "example": "scraping_indicadores"
-      },
-      {
-        "name": "indice",
-        "type": "str",
-        "example": "IGP-M"
-      },
-      {
-        "name": "mes_referencia",
-        "type": "str",
-        "example": "jun/26"
-      },
-      {
-        "name": "tipo_projecao",
-        "type": "str",
-        "example": "fechado"
-      },
-      {
-        "name": "valor_pct",
-        "type": "float",
-        "example": "0.40"
-      },
-      {
-        "name": "observacao",
-        "type": "str",
-        "example": "Var % mês fechado"
-      },
-      {
-        "name": "data_divulgacao",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "num_instituicoes",
-        "type": "str",
-        "example": ""
-      }
-    ]
-  },
-  {
-    "title": "Anbima Projecoes Inflacao.Gz",
-    "files": "anbima_projecoes_inflacao.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-10-09"
-      },
-      {
-        "name": "data_coleta",
-        "type": "date",
-        "example": "2026-09-10"
-      },
-      {
-        "name": "data_validade",
-        "type": "date",
-        "example": "2026-09-11"
-      },
-      {
-        "name": "indice",
-        "type": "str",
-        "example": "IGP-M"
-      },
-      {
-        "name": "tipo_projecao",
-        "type": "str",
-        "example": "PROJEÇÕES PARA O MÊS CORRENTE"
-      },
-      {
-        "name": "mes_referencia",
-        "type": "str",
-        "example": "09/2026"
-      },
-      {
-        "name": "variacao_projetada",
-        "type": "float",
-        "example": "0.95"
-      }
-    ]
-  },
-  {
     "title": "Anbima Matriz Probabilidade Resgate",
     "files": "anbima_matriz_probabilidade_resgate.csv",
     "source": "anbima",
@@ -648,6 +140,105 @@
         "name": "data",
         "type": "date",
         "example": "2026/04/30"
+      }
+    ]
+  },
+  {
+    "title": "Anbima Projecoes Inflacao.Gz",
+    "files": "anbima_projecoes_inflacao.csv.gz",
+    "source": "anbima",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-10-09"
+      },
+      {
+        "name": "data_coleta",
+        "type": "date",
+        "example": "2026-09-10"
+      },
+      {
+        "name": "data_validade",
+        "type": "date",
+        "example": "2026-09-11"
+      },
+      {
+        "name": "indice",
+        "type": "str",
+        "example": "IGP-M"
+      },
+      {
+        "name": "tipo_projecao",
+        "type": "str",
+        "example": "PROJEÇÕES PARA O MÊS CORRENTE"
+      },
+      {
+        "name": "mes_referencia",
+        "type": "str",
+        "example": "09/2026"
+      },
+      {
+        "name": "variacao_projetada",
+        "type": "float",
+        "example": "0.95"
+      }
+    ]
+  },
+  {
+    "title": "Anbima Projecoes",
+    "files": "anbima_projecoes.csv",
+    "source": "anbima",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-01"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-06-01"
+      },
+      {
+        "name": "estrategia_coleta",
+        "type": "str",
+        "example": "scraping_indicadores"
+      },
+      {
+        "name": "indice",
+        "type": "str",
+        "example": "IGP-M"
+      },
+      {
+        "name": "mes_referencia",
+        "type": "str",
+        "example": "jun/26"
+      },
+      {
+        "name": "tipo_projecao",
+        "type": "str",
+        "example": "fechado"
+      },
+      {
+        "name": "valor_pct",
+        "type": "float",
+        "example": "0.40"
+      },
+      {
+        "name": "observacao",
+        "type": "str",
+        "example": "Var % mês fechado"
+      },
+      {
+        "name": "data_divulgacao",
+        "type": "date",
+        "example": ""
+      },
+      {
+        "name": "num_instituicoes",
+        "type": "str",
+        "example": ""
       }
     ]
   },
@@ -739,8 +330,8 @@
     ]
   },
   {
-    "title": "Anbima Titulos Publicos Estimativa Selic.Gz",
-    "files": "anbima_titulos_publicos_estimativa_selic.csv.gz",
+    "title": "Anbima Cri Cra Mercado Secundario.Gz",
+    "files": "anbima_cri_cra_mercado_secundario.csv.gz",
     "source": "anbima",
     "fields": [
       {
@@ -754,9 +345,89 @@
         "example": "2020-01-02"
       },
       {
-        "name": "estimativa_taxa_selic",
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "16G0000001"
+      },
+      {
+        "name": "emissor",
+        "type": "str",
+        "example": "RB CAPITAL COMPANHIA DE SECURITIZACAO"
+      },
+      {
+        "name": "originador",
+        "type": "str",
+        "example": "ORK EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA"
+      },
+      {
+        "name": "originador_credito",
+        "type": "str",
+        "example": "ORK EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA"
+      },
+      {
+        "name": "tipo_contrato",
+        "type": "str",
+        "example": "CRI"
+      },
+      {
+        "name": "serie",
+        "type": "int",
+        "example": "135"
+      },
+      {
+        "name": "emissao",
+        "type": "int",
+        "example": "1"
+      },
+      {
+        "name": "data_vencimento",
+        "type": "date",
+        "example": "2023-07-12"
+      },
+      {
+        "name": "tipo_remuneracao",
+        "type": "str",
+        "example": "DI ADITIVO"
+      },
+      {
+        "name": "taxa_correcao",
         "type": "float",
-        "example": "4.4"
+        "example": "-0.1"
+      },
+      {
+        "name": "taxa_indicativa",
+        "type": "float",
+        "example": "0.8222"
+      },
+      {
+        "name": "taxa_compra",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "taxa_venda",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "pu",
+        "type": "float",
+        "example": "1003.359276"
+      },
+      {
+        "name": "duration",
+        "type": "float",
+        "example": "592.7"
+      },
+      {
+        "name": "z_spread",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "percent_reune",
+        "type": "float",
+        "example": ""
       }
     ]
   },
@@ -866,6 +537,140 @@
         "name": "volume_financeiro_usd",
         "type": "int",
         "example": "361085380"
+      }
+    ]
+  },
+  {
+    "title": "Anbima Titulos Publicos Mercado Secundario.Gz",
+    "files": "anbima_titulos_publicos_mercado_secundario.csv.gz",
+    "source": "anbima",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-09-12"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2020-01-02"
+      },
+      {
+        "name": "tipo_titulo",
+        "type": "str",
+        "example": "LFT"
+      },
+      {
+        "name": "codigo_selic",
+        "type": "int",
+        "example": "210100"
+      },
+      {
+        "name": "codigo_isin",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "data_vencimento",
+        "type": "date",
+        "example": "2020-03-01"
+      },
+      {
+        "name": "data_base",
+        "type": "date",
+        "example": "2000-07-01"
+      },
+      {
+        "name": "expressao",
+        "type": "str",
+        "example": "Rentabilidade (% a.a.)/252"
+      },
+      {
+        "name": "taxa_indicativa",
+        "type": "float",
+        "example": "0.0023"
+      },
+      {
+        "name": "taxa_compra",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "taxa_venda",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "pu",
+        "type": "float",
+        "example": "10471.849015"
+      },
+      {
+        "name": "desvio_padrao",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "intervalo_min_d0",
+        "type": "float",
+        "example": "0.0001"
+      },
+      {
+        "name": "intervalo_max_d0",
+        "type": "float",
+        "example": "0.0051"
+      },
+      {
+        "name": "intervalo_min_d1",
+        "type": "float",
+        "example": "0.0001"
+      },
+      {
+        "name": "intervalo_max_d1",
+        "type": "float",
+        "example": "0.0051"
+      }
+    ]
+  },
+  {
+    "title": "B3 Bdi Di Over",
+    "files": "b3_bdi_di_over.csv",
+    "source": "b3",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-01"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-29T00:00:00"
+      },
+      {
+        "name": "number_of_operations",
+        "type": "int",
+        "example": "3"
+      },
+      {
+        "name": "financial_volume",
+        "type": "int",
+        "example": "2646973"
+      },
+      {
+        "name": "average",
+        "type": "float",
+        "example": "14.4"
+      },
+      {
+        "name": "daily_factor",
+        "type": "float",
+        "example": "1.000534"
+      },
+      {
+        "name": "taxa_selic",
+        "type": "float",
+        "example": "14.4"
       }
     ]
   },
@@ -1272,136 +1077,79 @@
     ]
   },
   {
-    "title": "B3 Bdi Di Over",
-    "files": "b3_bdi_di_over.csv",
+    "title": "B3 Bdi Etfrf.Gz",
+    "files": "b3_bdi_etfrf.csv.gz",
     "source": "b3",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-06-01"
+        "example": "2026-08-02"
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "2026-05-29T00:00:00"
+        "example": "2026-01-02"
       },
       {
-        "name": "number_of_operations",
-        "type": "int",
-        "example": "3"
-      },
-      {
-        "name": "financial_volume",
-        "type": "int",
-        "example": "2646973"
-      },
-      {
-        "name": "average",
-        "type": "float",
-        "example": "14.4"
-      },
-      {
-        "name": "daily_factor",
-        "type": "float",
-        "example": "1.000534"
-      },
-      {
-        "name": "taxa_selic",
-        "type": "float",
-        "example": "14.4"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Titulos Publicos Mercado Secundario.Gz",
-    "files": "anbima_titulos_publicos_mercado_secundario.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "tipo_titulo",
+        "name": "codigo_ativo",
         "type": "str",
-        "example": "LFT"
+        "example": "AREA"
       },
       {
-        "name": "codigo_selic",
+        "name": "preco_abertura",
+        "type": "float",
+        "example": "102.96"
+      },
+      {
+        "name": "preco_minimo",
+        "type": "float",
+        "example": "102.96"
+      },
+      {
+        "name": "preco_maximo",
+        "type": "float",
+        "example": "103.52"
+      },
+      {
+        "name": "preco_medio",
+        "type": "float",
+        "example": "103.31"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "103.23"
+      },
+      {
+        "name": "preco_referencia_d1",
+        "type": "float",
+        "example": "102.75"
+      },
+      {
+        "name": "oferta_compra",
+        "type": "float",
+        "example": "103.23"
+      },
+      {
+        "name": "oferta_venda",
+        "type": "float",
+        "example": "103.52"
+      },
+      {
+        "name": "quantidade",
         "type": "int",
-        "example": "210100"
+        "example": "1858"
       },
       {
-        "name": "codigo_isin",
-        "type": "str",
-        "example": ""
+        "name": "negocios",
+        "type": "int",
+        "example": "136"
       },
       {
-        "name": "data_vencimento",
-        "type": "date",
-        "example": "2020-03-01"
-      },
-      {
-        "name": "data_base",
-        "type": "date",
-        "example": "2000-07-01"
-      },
-      {
-        "name": "expressao",
-        "type": "str",
-        "example": "Rentabilidade (% a.a.)/252"
-      },
-      {
-        "name": "taxa_indicativa",
+        "name": "volume",
         "type": "float",
-        "example": "0.0023"
-      },
-      {
-        "name": "taxa_compra",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "taxa_venda",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu",
-        "type": "float",
-        "example": "10471.849015"
-      },
-      {
-        "name": "desvio_padrao",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "intervalo_min_d0",
-        "type": "float",
-        "example": "0.0001"
-      },
-      {
-        "name": "intervalo_max_d0",
-        "type": "float",
-        "example": "0.0051"
-      },
-      {
-        "name": "intervalo_min_d1",
-        "type": "float",
-        "example": "0.0001"
-      },
-      {
-        "name": "intervalo_max_d1",
-        "type": "float",
-        "example": "0.0051"
+        "example": "191958.12"
       }
     ]
   },
@@ -1463,172 +1211,8 @@
     ]
   },
   {
-    "title": "Anbima Letras Financeiras.Gz",
-    "files": "anbima_letras_financeiras.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2023-10-09"
-      },
-      {
-        "name": "emissor",
-        "type": "str",
-        "example": "ABC"
-      },
-      {
-        "name": "cnpj_emissor",
-        "type": "str",
-        "example": "28.195.667/0001-06"
-      },
-      {
-        "name": "letra_financeira",
-        "type": "str",
-        "example": "LF"
-      },
-      {
-        "name": "indexador",
-        "type": "str",
-        "example": "DI+"
-      },
-      {
-        "name": "fluxo",
-        "type": "str",
-        "example": "BULLET"
-      },
-      {
-        "name": "vertice_meses",
-        "type": "int",
-        "example": "1"
-      },
-      {
-        "name": "taxa_indicativa",
-        "type": "float",
-        "example": "0.676"
-      },
-      {
-        "name": "taxa_compra",
-        "type": "float",
-        "example": "0.7542"
-      },
-      {
-        "name": "taxa_venda",
-        "type": "float",
-        "example": "0.5958"
-      }
-    ]
-  },
-  {
-    "title": "Anbima Cri Cra Mercado Secundario.Gz",
-    "files": "anbima_cri_cra_mercado_secundario.csv.gz",
-    "source": "anbima",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "16G0000001"
-      },
-      {
-        "name": "emissor",
-        "type": "str",
-        "example": "RB CAPITAL COMPANHIA DE SECURITIZACAO"
-      },
-      {
-        "name": "originador",
-        "type": "str",
-        "example": "ORK EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA"
-      },
-      {
-        "name": "originador_credito",
-        "type": "str",
-        "example": "ORK EMPREENDIMENTOS IMOBILIÁRIOS SPE LTDA"
-      },
-      {
-        "name": "tipo_contrato",
-        "type": "str",
-        "example": "CRI"
-      },
-      {
-        "name": "serie",
-        "type": "int",
-        "example": "135"
-      },
-      {
-        "name": "emissao",
-        "type": "int",
-        "example": "1"
-      },
-      {
-        "name": "data_vencimento",
-        "type": "date",
-        "example": "2023-07-12"
-      },
-      {
-        "name": "tipo_remuneracao",
-        "type": "str",
-        "example": "DI ADITIVO"
-      },
-      {
-        "name": "taxa_correcao",
-        "type": "float",
-        "example": "-0.1"
-      },
-      {
-        "name": "taxa_indicativa",
-        "type": "float",
-        "example": "0.8222"
-      },
-      {
-        "name": "taxa_compra",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "taxa_venda",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu",
-        "type": "float",
-        "example": "1003.359276"
-      },
-      {
-        "name": "duration",
-        "type": "float",
-        "example": "592.7"
-      },
-      {
-        "name": "z_spread",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "percent_reune",
-        "type": "float",
-        "example": ""
-      }
-    ]
-  },
-  {
-    "title": "B3 Carteira Teorica Ibsd",
-    "files": "b3_carteira_teorica_ibsd.csv",
+    "title": "B3 Carteira Teorica Bdrx",
+    "files": "b3_carteira_teorica_bdrx.csv",
     "source": "b3",
     "fields": [
       {
@@ -1639,37 +1223,37 @@
       {
         "name": "indice",
         "type": "str",
-        "example": "IBSD"
+        "example": "BDRX"
       },
       {
         "name": "indice_nome",
         "type": "str",
-        "example": "IBSD"
+        "example": "BDRX"
       },
       {
         "name": "codigo_ativo",
         "type": "str",
-        "example": "BBSE3"
+        "example": "MMMC34"
       },
       {
         "name": "nome_ativo",
         "type": "str",
-        "example": "BBSEGURIDADE"
+        "example": "3M"
       },
       {
         "name": "tipo_ativo",
         "type": "str",
-        "example": "ON NM"
+        "example": "DRN"
       },
       {
         "name": "quantidade_teorica",
         "type": "int",
-        "example": "1791598595"
+        "example": "20895848"
       },
       {
         "name": "participacao_pct",
         "type": "float",
-        "example": "6.731"
+        "example": "0.159"
       },
       {
         "name": "reducao_capital",
@@ -1741,8 +1325,8 @@
     ]
   },
   {
-    "title": "B3 Carteira Teorica Ifnc",
-    "files": "b3_carteira_teorica_ifnc.csv",
+    "title": "B3 Carteira Teorica Ibsd",
+    "files": "b3_carteira_teorica_ibsd.csv",
     "source": "b3",
     "fields": [
       {
@@ -1753,37 +1337,37 @@
       {
         "name": "indice",
         "type": "str",
-        "example": "IFNC"
+        "example": "IBSD"
       },
       {
         "name": "indice_nome",
         "type": "str",
-        "example": "Índice Financeiro"
+        "example": "IBSD"
       },
       {
         "name": "codigo_ativo",
         "type": "str",
-        "example": "ABCB4"
+        "example": "BBSE3"
       },
       {
         "name": "nome_ativo",
         "type": "str",
-        "example": "ABC BRASIL"
+        "example": "BBSEGURIDADE"
       },
       {
         "name": "tipo_ativo",
         "type": "str",
-        "example": "PN N2"
+        "example": "ON NM"
       },
       {
         "name": "quantidade_teorica",
         "type": "int",
-        "example": "76369069"
+        "example": "1791598595"
       },
       {
         "name": "participacao_pct",
         "type": "float",
-        "example": "0.426"
+        "example": "6.731"
       },
       {
         "name": "reducao_capital",
@@ -1794,6 +1378,48 @@
         "name": "segmento",
         "type": "str",
         "example": ""
+      }
+    ]
+  },
+  {
+    "title": "B3 Bmf Taxas Juros",
+    "files": "b3_bmf_taxas_juros.csv",
+    "source": "b3",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-04"
+      },
+      {
+        "name": "tabela_origem",
+        "type": "str",
+        "example": "DerivativesMarketSwapRates"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-06-03"
+      },
+      {
+        "name": "curva",
+        "type": "str",
+        "example": "DI1"
+      },
+      {
+        "name": "prazo_dias",
+        "type": "int",
+        "example": "30"
+      },
+      {
+        "name": "taxa",
+        "type": "float",
+        "example": "13.65"
+      },
+      {
+        "name": "base",
+        "type": "int",
+        "example": "252"
       }
     ]
   },
@@ -1976,7 +1602,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "setor_economico",
@@ -2011,83 +1637,6 @@
     ]
   },
   {
-    "title": "B3 Bdi Etfrf.Gz",
-    "files": "b3_bdi_etfrf.csv.gz",
-    "source": "b3",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-08-02"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-01-02"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "AREA"
-      },
-      {
-        "name": "preco_abertura",
-        "type": "float",
-        "example": "102.96"
-      },
-      {
-        "name": "preco_minimo",
-        "type": "float",
-        "example": "102.96"
-      },
-      {
-        "name": "preco_maximo",
-        "type": "float",
-        "example": "103.52"
-      },
-      {
-        "name": "preco_medio",
-        "type": "float",
-        "example": "103.31"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "103.23"
-      },
-      {
-        "name": "preco_referencia_d1",
-        "type": "float",
-        "example": "102.75"
-      },
-      {
-        "name": "oferta_compra",
-        "type": "float",
-        "example": "103.23"
-      },
-      {
-        "name": "oferta_venda",
-        "type": "float",
-        "example": "103.52"
-      },
-      {
-        "name": "quantidade",
-        "type": "int",
-        "example": "1858"
-      },
-      {
-        "name": "negocios",
-        "type": "int",
-        "example": "136"
-      },
-      {
-        "name": "volume",
-        "type": "float",
-        "example": "191958.12"
-      }
-    ]
-  },
-  {
     "title": "B3 Etfs",
     "files": "b3_etfs.csv",
     "source": "b3",
@@ -2095,7 +1644,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "categoria_etf",
@@ -2172,7 +1721,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "codigo_fundo",
@@ -2237,83 +1786,63 @@
     ]
   },
   {
-    "title": "B3 Bdi Trades Acoes 2026 12.Gz",
-    "files": "b3_bdi_trades_acoes_2026_12.csv.gz",
-    "source": "b3",
+    "title": "Anbima Indice Imab.Gz",
+    "files": "anbima_indice_imab.csv.gz",
+    "source": "anbima",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-02"
+        "example": "2026-06-01"
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "2026-12-01"
+        "example": "2001-12-04"
       },
       {
-        "name": "codigo_ativo",
+        "name": "duration_du",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "numero_indice",
+        "type": "float",
+        "example": "532.621995"
+      },
+      {
+        "name": "indice",
         "type": "str",
-        "example": "ITUBM379W1"
+        "example": "IMA-GERAL"
       },
       {
-        "name": "isin",
-        "type": "str",
-        "example": "BRITUB4M1KZ7"
-      },
-      {
-        "name": "sgmt_nm",
-        "type": "str",
-        "example": "EQUITY PUT"
-      },
-      {
-        "name": "mkt",
-        "type": "str",
-        "example": "EQUITY-DERIVATE"
-      },
-      {
-        "name": "preco_abertura",
+        "name": "pmr",
         "type": "float",
         "example": ""
       },
       {
-        "name": "preco_minimo",
+        "name": "variacao_12_meses",
         "type": "float",
         "example": ""
       },
       {
-        "name": "preco_maximo",
+        "name": "variacao_24_meses",
         "type": "float",
         "example": ""
       },
       {
-        "name": "preco_medio",
+        "name": "variacao_diaria",
+        "type": "float",
+        "example": "0.0708"
+      },
+      {
+        "name": "variacao_no_ano",
         "type": "float",
         "example": ""
       },
       {
-        "name": "preco_ultimo",
+        "name": "variacao_no_mes",
         "type": "float",
-        "example": ""
-      },
-      {
-        "name": "osc",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "trad_qty",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "fin_instrm_qty",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "ntl_fin_vol",
-        "type": "int",
         "example": ""
       }
     ]
@@ -2423,63 +1952,6 @@
     ]
   },
   {
-    "title": "B3 Indicadores Economicos Fwf",
-    "files": "b3_indicadores_economicos_fwf.csv",
-    "source": "b3",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-16"
-      },
-      {
-        "name": "cod_indicador",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "compl_transacao",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "data_geracao_arquivo",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "grupo_indicador",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "id_transacao",
-        "type": "str",
-        "example": "MZ¡"
-      },
-      {
-        "name": "num_casas_decimais",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "reserva",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "tipo_registro",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "valor_indicador",
-        "type": "float",
-        "example": ""
-      }
-    ]
-  },
-  {
     "title": "B3 Fundos Listados",
     "files": "b3_fundos_listados.csv",
     "source": "b3",
@@ -2487,7 +1959,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "tipo_fundo",
@@ -2748,7 +2220,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "codigo_emissor",
@@ -2769,148 +2241,6 @@
         "name": "data_criacao_emissor",
         "type": "date",
         "example": "2018-06-30"
-      }
-    ]
-  },
-  {
-    "title": "B3 Cotahist Diario.Gz",
-    "files": "b3_cotahist_diario.csv.gz",
-    "source": "b3",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-08-02"
-      },
-      {
-        "name": "allocation_lot_size",
-        "type": "str",
-        "example": "0000001"
-      },
-      {
-        "name": "average",
-        "type": "str",
-        "example": "0000000004908"
-      },
-      {
-        "name": "bdi_code",
-        "type": "str",
-        "example": "02"
-      },
-      {
-        "name": "best_ask",
-        "type": "str",
-        "example": "0000000004905"
-      },
-      {
-        "name": "best_bid",
-        "type": "str",
-        "example": "0000000004903"
-      },
-      {
-        "name": "close",
-        "type": "str",
-        "example": "0000000004904"
-      },
-      {
-        "name": "corporation_name",
-        "type": "float",
-        "example": "PETROBRAS"
-      },
-      {
-        "name": "days_to_settlement",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "distribution_id",
-        "type": "int",
-        "example": "214"
-      },
-      {
-        "name": "high",
-        "type": "str",
-        "example": "0000000004943"
-      },
-      {
-        "name": "instrument_market",
-        "type": "str",
-        "example": "010"
-      },
-      {
-        "name": "isin",
-        "type": "str",
-        "example": "BRPETRACNOR9"
-      },
-      {
-        "name": "low",
-        "type": "str",
-        "example": "0000000004856"
-      },
-      {
-        "name": "maturity_date",
-        "type": "date",
-        "example": "9999-12-31"
-      },
-      {
-        "name": "open",
-        "type": "str",
-        "example": "0000000004896"
-      },
-      {
-        "name": "refdate",
-        "type": "date",
-        "example": "2026-07-31"
-      },
-      {
-        "name": "regtype",
-        "type": "str",
-        "example": "01"
-      },
-      {
-        "name": "specification_code",
-        "type": "str",
-        "example": "ON      N2"
-      },
-      {
-        "name": "strike_price",
-        "type": "str",
-        "example": "0000000000000"
-      },
-      {
-        "name": "strike_price_adjustment_indicator",
-        "type": "int",
-        "example": "0"
-      },
-      {
-        "name": "strike_price_in_points",
-        "type": "str",
-        "example": "0000000000000"
-      },
-      {
-        "name": "symbol",
-        "type": "str",
-        "example": "PETR3"
-      },
-      {
-        "name": "trade_quantity",
-        "type": "str",
-        "example": "10105"
-      },
-      {
-        "name": "traded_contracts",
-        "type": "str",
-        "example": "000000000007065500"
-      },
-      {
-        "name": "trading_currency",
-        "type": "str",
-        "example": "R$"
-      },
-      {
-        "name": "volume",
-        "type": "str",
-        "example": "000000034680084900"
       }
     ]
   },
@@ -2968,6 +2298,63 @@
         "name": "variacao_usd_pct",
         "type": "float",
         "example": "-3.41"
+      }
+    ]
+  },
+  {
+    "title": "B3 Indicadores Economicos Fwf",
+    "files": "b3_indicadores_economicos_fwf.csv",
+    "source": "b3",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-16"
+      },
+      {
+        "name": "cod_indicador",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "compl_transacao",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "data_geracao_arquivo",
+        "type": "date",
+        "example": ""
+      },
+      {
+        "name": "grupo_indicador",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "id_transacao",
+        "type": "str",
+        "example": "MZ¡"
+      },
+      {
+        "name": "num_casas_decimais",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "reserva",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "tipo_registro",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "valor_indicador",
+        "type": "float",
+        "example": ""
       }
     ]
   },
@@ -3034,64 +2421,89 @@
     ]
   },
   {
-    "title": "Anbima Indice Imab.Gz",
-    "files": "anbima_indice_imab.csv.gz",
-    "source": "anbima",
+    "title": "B3 Opcoes Posicoes Aberto.Gz",
+    "files": "b3_opcoes_posicoes_aberto.csv.gz",
+    "source": "b3",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-06-01"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "2001-12-04"
+        "example": "2026-12-15"
       },
       {
-        "name": "duration_du",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "numero_indice",
-        "type": "float",
-        "example": "532.621995"
-      },
-      {
-        "name": "indice",
+        "name": "categoria_ativo",
         "type": "str",
-        "example": "IMA-GERAL"
+        "example": "EMPRESA"
       },
       {
-        "name": "pmr",
-        "type": "float",
-        "example": ""
+        "name": "empresa",
+        "type": "str",
+        "example": "ADVANCED MICRO DEVICES INC"
       },
       {
-        "name": "variacao_12_meses",
-        "type": "float",
-        "example": ""
+        "name": "codigo_ativo_objeto",
+        "type": "str",
+        "example": "A1MD"
       },
       {
-        "name": "variacao_24_meses",
-        "type": "float",
-        "example": ""
+        "name": "especificacao",
+        "type": "str",
+        "example": "DRN"
       },
       {
-        "name": "variacao_diaria",
-        "type": "float",
-        "example": "0.0708"
+        "name": "serie",
+        "type": "str",
+        "example": "A1MDL345"
       },
       {
-        "name": "variacao_no_ano",
-        "type": "float",
-        "example": ""
+        "name": "tipo_mercado",
+        "type": "str",
+        "example": "CALL"
       },
       {
-        "name": "variacao_no_mes",
+        "name": "preco_exercicio",
         "type": "float",
-        "example": ""
+        "example": "345.0"
+      },
+      {
+        "name": "data_vencimento",
+        "type": "date",
+        "example": "2026-12-18"
+      },
+      {
+        "name": "posicao_coberta",
+        "type": "int",
+        "example": "30"
+      },
+      {
+        "name": "posicao_trava",
+        "type": "int",
+        "example": "0"
+      },
+      {
+        "name": "posicao_descoberta",
+        "type": "int",
+        "example": "970"
+      },
+      {
+        "name": "posicao_total",
+        "type": "int",
+        "example": "1000"
+      },
+      {
+        "name": "clientes_titulares",
+        "type": "int",
+        "example": "1"
+      },
+      {
+        "name": "clientes_lancadores",
+        "type": "int",
+        "example": "1"
       }
     ]
   },
@@ -3103,7 +2515,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "codigo_ativo",
@@ -3139,139 +2551,6 @@
         "name": "tipo_titulo",
         "type": "str",
         "example": "PNC"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Emissoes.Gz",
-    "files": "bacen_lf_emissoes.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-03-01"
-      },
-      {
-        "name": "emissoes_lf",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "emissoes_lfs",
-        "type": "float",
-        "example": "1000000000.0"
-      }
-    ]
-  },
-  {
-    "title": "B3 Termo Posicoes Resumo",
-    "files": "b3_termo_posicoes_resumo.csv",
-    "source": "b3",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-14"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-09-04"
-      },
-      {
-        "name": "total_empresas_termo",
-        "type": "int",
-        "example": "327"
-      },
-      {
-        "name": "quantidade_contratos",
-        "type": "int",
-        "example": "37704"
-      },
-      {
-        "name": "quantidade_ativos",
-        "type": "int",
-        "example": "338217112"
-      },
-      {
-        "name": "valor_contratos",
-        "type": "float",
-        "example": "4769007284.69"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Estoque.Gz",
-    "files": "bacen_lf_estoque.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-03-01"
-      },
-      {
-        "name": "estoque_lf",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "estoque_lfs",
-        "type": "float",
-        "example": "1000354870.0"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Estoque Emissor.Gz",
-    "files": "bacen_lf_estoque_emissor.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-12-31"
-      },
-      {
-        "name": "cnpj",
-        "type": "str",
-        "example": "28195667000106"
-      },
-      {
-        "name": "instituicao_conglomerado",
-        "type": "str",
-        "example": "ABC-BRASIL"
-      },
-      {
-        "name": "estoque_lf",
-        "type": "float",
-        "example": "7039177.39"
-      },
-      {
-        "name": "estoque_lfs",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "estoque_total",
-        "type": "float",
-        "example": "7039177.39"
       }
     ]
   },
@@ -3328,54 +2607,56 @@
     ]
   },
   {
-    "title": "B3 Termo Posicoes Aberto",
-    "files": "b3_termo_posicoes_aberto.csv",
-    "source": "b3",
+    "title": "Bacen Lf Emissoes.Gz",
+    "files": "bacen_lf_emissoes.csv.gz",
+    "source": "bcb",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-09-14"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "2026-09-04"
+        "example": "2010-03-01"
       },
       {
-        "name": "codigo",
-        "type": "str",
-        "example": "BABA34T"
-      },
-      {
-        "name": "empresa",
-        "type": "str",
-        "example": "ALIBABA GROUP HOLDING LTD"
-      },
-      {
-        "name": "tipo",
-        "type": "str",
-        "example": "DRN"
-      },
-      {
-        "name": "quantidade_contratos",
-        "type": "int",
-        "example": "6"
-      },
-      {
-        "name": "quantidade_ativos",
-        "type": "int",
-        "example": "3500"
-      },
-      {
-        "name": "valor_contratos",
+        "name": "emissoes_lf",
         "type": "float",
-        "example": "73508.6"
+        "example": ""
       },
       {
-        "name": "preco_medio_termo",
+        "name": "emissoes_lfs",
         "type": "float",
-        "example": "21.0"
+        "example": "1000000000.0"
+      }
+    ]
+  },
+  {
+    "title": "Bacen Lf Estoque.Gz",
+    "files": "bacen_lf_estoque.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-03-01"
+      },
+      {
+        "name": "estoque_lf",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "estoque_lfs",
+        "type": "float",
+        "example": "1000354870.0"
       }
     ]
   },
@@ -3387,7 +2668,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
@@ -3412,6 +2693,48 @@
     ]
   },
   {
+    "title": "Bacen Lf Estoque Emissor.Gz",
+    "files": "bacen_lf_estoque_emissor.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-12-31"
+      },
+      {
+        "name": "cnpj",
+        "type": "str",
+        "example": "28195667000106"
+      },
+      {
+        "name": "instituicao_conglomerado",
+        "type": "str",
+        "example": "ABC-BRASIL"
+      },
+      {
+        "name": "estoque_lf",
+        "type": "float",
+        "example": "7039177.39"
+      },
+      {
+        "name": "estoque_lfs",
+        "type": "float",
+        "example": "0.0"
+      },
+      {
+        "name": "estoque_total",
+        "type": "float",
+        "example": "7039177.39"
+      }
+    ]
+  },
+  {
     "title": "Bacen Lf Estoque Natureza Detentor.Gz",
     "files": "bacen_lf_estoque_natureza_detentor.csv.gz",
     "source": "bcb",
@@ -3419,7 +2742,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
@@ -3454,243 +2777,6 @@
     ]
   },
   {
-    "title": "Bacen Lf Mercado Secundario.Gz",
-    "files": "bacen_lf_mercado_secundario.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-05-01"
-      },
-      {
-        "name": "numero_negocios",
-        "type": "int",
-        "example": "8"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "7847733.66"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Estoque Segmento.Gz",
-    "files": "bacen_lf_estoque_segmento.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-04-01"
-      },
-      {
-        "name": "bancos_comerciais",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "bancos_investimento",
-        "type": "float",
-        "example": "38142364.0939"
-      },
-      {
-        "name": "bancos_multiplos",
-        "type": "float",
-        "example": "1214377265.2883"
-      },
-      {
-        "name": "scfi",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "bancos_desenvolvimento",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "companhias_hipotecarias",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "cooperativas_credito",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "total",
-        "type": "float",
-        "example": "1252519629.3822"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Prazo Emissoes.Gz",
-    "files": "bacen_lf_prazo_emissoes.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-03-01"
-      },
-      {
-        "name": "prazo_medio_emissao_lf_meses",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "prazo_medio_emissao_lfs_meses",
-        "type": "float",
-        "example": "72.0"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Prazo Vencimento.Gz",
-    "files": "bacen_lf_prazo_vencimento.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-03-01"
-      },
-      {
-        "name": "prazo_medio_vencimento_lf_meses",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "prazo_medio_vencimento_lfs_meses",
-        "type": "float",
-        "example": "71.9836"
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lf Prazo Vencimento Segmento.Gz",
-    "files": "bacen_lf_prazo_vencimento_segmento.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-04-01"
-      },
-      {
-        "name": "bancos_comerciais",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "bancos_investimento",
-        "type": "float",
-        "example": "23.885"
-      },
-      {
-        "name": "bancos_multiplos",
-        "type": "float",
-        "example": "24.5261"
-      },
-      {
-        "name": "scfi",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "bancos_desenvolvimento",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "companhias_hipotecarias",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "cooperativas_credito",
-        "type": "float",
-        "example": ""
-      }
-    ]
-  },
-  {
-    "title": "Bacen Lfs Prazo Vencimento Segmento.Gz",
-    "files": "bacen_lfs_prazo_vencimento_segmento.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2010-03-01"
-      },
-      {
-        "name": "bancos_comerciais",
-        "type": "float",
-        "example": "0.0"
-      },
-      {
-        "name": "bancos_investimento",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "bancos_multiplos",
-        "type": "float",
-        "example": "71.9836"
-      },
-      {
-        "name": "scfi",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "companhias_hipotecarias",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "cooperativas_credito",
-        "type": "float",
-        "example": ""
-      }
-    ]
-  },
-  {
     "title": "B3 Isin Ativos.Gz",
     "files": "b3_isin_ativos.csv.gz",
     "source": "b3",
@@ -3698,12 +2784,12 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_geracao",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "acao",
@@ -3928,8 +3014,213 @@
     ]
   },
   {
-    "title": "Bcb Sgs",
-    "files": "bcb_sgs.csv",
+    "title": "Bacen Lf Prazo Emissoes.Gz",
+    "files": "bacen_lf_prazo_emissoes.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-03-01"
+      },
+      {
+        "name": "prazo_medio_emissao_lf_meses",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "prazo_medio_emissao_lfs_meses",
+        "type": "float",
+        "example": "72.0"
+      }
+    ]
+  },
+  {
+    "title": "Bacen Lfs Estoque Segmento.Gz",
+    "files": "bacen_lfs_estoque_segmento.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-03-01"
+      },
+      {
+        "name": "bancos_comerciais",
+        "type": "float",
+        "example": "0.0"
+      },
+      {
+        "name": "bancos_investimento",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "bancos_multiplos",
+        "type": "float",
+        "example": "1000354870.0"
+      },
+      {
+        "name": "scfi",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "companhias_hipotecarias",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "cooperativas_credito",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "total",
+        "type": "float",
+        "example": "1000354870.0"
+      }
+    ]
+  },
+  {
+    "title": "Bacen Lf Prazo Vencimento Segmento.Gz",
+    "files": "bacen_lf_prazo_vencimento_segmento.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-04-01"
+      },
+      {
+        "name": "bancos_comerciais",
+        "type": "float",
+        "example": "0.0"
+      },
+      {
+        "name": "bancos_investimento",
+        "type": "float",
+        "example": "23.885"
+      },
+      {
+        "name": "bancos_multiplos",
+        "type": "float",
+        "example": "24.5261"
+      },
+      {
+        "name": "scfi",
+        "type": "float",
+        "example": "0.0"
+      },
+      {
+        "name": "bancos_desenvolvimento",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "companhias_hipotecarias",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "cooperativas_credito",
+        "type": "float",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "title": "Bacen Lf Prazo Vencimento.Gz",
+    "files": "bacen_lf_prazo_vencimento.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-03-01"
+      },
+      {
+        "name": "prazo_medio_vencimento_lf_meses",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "prazo_medio_vencimento_lfs_meses",
+        "type": "float",
+        "example": "71.9836"
+      }
+    ]
+  },
+  {
+    "title": "Bacen Lfs Prazo Vencimento Segmento.Gz",
+    "files": "bacen_lfs_prazo_vencimento_segmento.csv.gz",
+    "source": "bcb",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2010-03-01"
+      },
+      {
+        "name": "bancos_comerciais",
+        "type": "float",
+        "example": "0.0"
+      },
+      {
+        "name": "bancos_investimento",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "bancos_multiplos",
+        "type": "float",
+        "example": "71.9836"
+      },
+      {
+        "name": "scfi",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "companhias_hipotecarias",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "cooperativas_credito",
+        "type": "float",
+        "example": ""
+      }
+    ]
+  },
+  {
+    "title": "Bcb Ptax",
+    "files": "bcb_ptax.csv",
     "source": "bcb",
     "fields": [
       {
@@ -3938,24 +3229,19 @@
         "example": "2026-08-27"
       },
       {
-        "name": "codigo_serie",
-        "type": "int",
-        "example": "11"
-      },
-      {
-        "name": "nome_serie",
-        "type": "str",
-        "example": "Taxa SELIC diária (% a.d.)"
-      },
-      {
         "name": "data_referencia",
         "type": "date",
         "example": "2020-01-02"
       },
       {
-        "name": "valor",
+        "name": "cotacao_compra",
         "type": "float",
-        "example": "0.017089"
+        "example": "4.0207"
+      },
+      {
+        "name": "cotacao_venda",
+        "type": "float",
+        "example": "4.0213"
       }
     ]
   },
@@ -3967,7 +3253,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "auditor",
@@ -4207,434 +3493,225 @@
     ]
   },
   {
-    "title": "Debentures Emissoes Caracteristicas.Gz",
-    "files": "debentures_emissoes_caracteristicas.csv.gz",
-    "source": "debentures",
+    "title": "B3 Termo Posicoes Resumo",
+    "files": "b3_termo_posicoes_resumo.csv",
+    "source": "b3",
     "fields": [
       {
-        "name": "codigo_ativo",
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-09-14"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-09-04"
+      },
+      {
+        "name": "total_empresas_termo",
+        "type": "int",
+        "example": "327"
+      },
+      {
+        "name": "quantidade_contratos",
+        "type": "int",
+        "example": "37704"
+      },
+      {
+        "name": "quantidade_ativos",
+        "type": "int",
+        "example": "338217112"
+      },
+      {
+        "name": "valor_contratos",
+        "type": "float",
+        "example": "4769007284.69"
+      }
+    ]
+  },
+  {
+    "title": "B3 Termo Posicoes Aberto",
+    "files": "b3_termo_posicoes_aberto.csv",
+    "source": "b3",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-09-14"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-09-04"
+      },
+      {
+        "name": "codigo",
         "type": "str",
-        "example": "AAJR11"
+        "example": "BABA34T"
       },
       {
         "name": "empresa",
         "type": "str",
-        "example": "FILADELFIA SECURITIZADORA S/A"
-      },
-      {
-        "name": "serie",
-        "type": "str",
-        "example": "UNI"
-      },
-      {
-        "name": "emissao",
-        "type": "str",
-        "example": "001"
-      },
-      {
-        "name": "ipo",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "situacao",
-        "type": "str",
-        "example": "Registrado"
-      },
-      {
-        "name": "isin",
-        "type": "str",
-        "example": "BRAAJRDBS002"
-      },
-      {
-        "name": "registro_cvm_da_emissao",
-        "type": "str",
-        "example": "AUT/OTS/PRI/2025/112"
-      },
-      {
-        "name": "data_de_registro_cvm_da_emissao",
-        "type": "date",
-        "example": "2025-06-24"
-      },
-      {
-        "name": "registro_cvm_do_programa",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "data_de_registro_cvm_do_programa",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "data_de_emissao",
-        "type": "date",
-        "example": "2025-06-23"
-      },
-      {
-        "name": "data_de_vencimento",
-        "type": "date",
-        "example": "2029-06-27"
-      },
-      {
-        "name": "motivo_de_saida",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "data_de_saida_novo_vencimento",
-        "type": "date",
-        "example": "2029-06-27"
-      },
-      {
-        "name": "data_do_inicio_da_rentabilidade",
-        "type": "date",
-        "example": "2025-06-30"
-      },
-      {
-        "name": "data_do_inicio_da_distribuicao",
-        "type": "date",
-        "example": "2025-06-24"
-      },
-      {
-        "name": "data_da_proxima_repactuacao",
-        "type": "date",
-        "example": "-"
-      },
-      {
-        "name": "ato_societario_1",
-        "type": "str",
-        "example": "AGE"
-      },
-      {
-        "name": "data_do_ato_1",
-        "type": "date",
-        "example": "2025-04-01"
-      },
-      {
-        "name": "ato_societario_2",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "data_do_ato_2",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "forma",
-        "type": "str",
-        "example": "Escritural"
-      },
-      {
-        "name": "garantia_especie",
-        "type": "str",
-        "example": "Quirografária"
-      },
-      {
-        "name": "classe",
-        "type": "str",
-        "example": "Simples"
-      },
-      {
-        "name": "quantidade_emitida",
-        "type": "int",
-        "example": "100000"
-      },
-      {
-        "name": "artigo_14",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "artigo_24",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "quantidade_em_mercado",
-        "type": "str",
-        "example": "000000100000"
-      },
-      {
-        "name": "quantidade_em_tesouraria",
-        "type": "str",
-        "example": "000000000000"
-      },
-      {
-        "name": "quantidade_resgatada",
-        "type": "str",
-        "example": "000000000000"
-      },
-      {
-        "name": "quantidade_cancelada",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "quantidade_convertida_no_snd",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "quantidade_convertida_fora_do_snd",
-        "type": "str",
-        "example": "000000000000"
-      },
-      {
-        "name": "quantidade_permutada_no_snd",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "quantidade_permutada_fora_do_snd",
-        "type": "str",
-        "example": "000000000000"
-      },
-      {
-        "name": "unidade_monetaria",
-        "type": "str",
-        "example": "R$"
-      },
-      {
-        "name": "valor_nominal_na_emissao",
-        "type": "float",
-        "example": "1000"
-      },
-      {
-        "name": "valor_nominal_atual",
-        "type": "float",
-        "example": "800"
-      },
-      {
-        "name": "data_ult_vna",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "indice",
-        "type": "str",
-        "example": "DI"
+        "example": "ALIBABA GROUP HOLDING LTD"
       },
       {
         "name": "tipo",
         "type": "str",
-        "example": ""
+        "example": "DRN"
       },
       {
-        "name": "criterio_de_calculo",
-        "type": "str",
-        "example": "Padrão - SND"
-      },
-      {
-        "name": "dia_de_referencia_para_indice_de_precos",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "criterio_para_indice",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "corrige_a_cada",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "percentual_multiplicador_rentabilidade",
+        "name": "quantidade_contratos",
         "type": "int",
-        "example": "100"
+        "example": "6"
       },
       {
-        "name": "limite_da_tjlp",
+        "name": "quantidade_ativos",
         "type": "int",
-        "example": "0"
+        "example": "3500"
       },
       {
-        "name": "tipo_de_tratamento_do_limite_da_tjlp",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "juros_criterio_antigo_do_snd",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "premios_criterio_antigo_do_snd",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "amortizacao_taxa",
+        "name": "valor_contratos",
         "type": "float",
-        "example": "-"
+        "example": "73508.6"
       },
       {
-        "name": "amortizacao_cada",
-        "type": "str",
-        "example": "0012"
-      },
-      {
-        "name": "amortizacao_unidade",
-        "type": "str",
-        "example": "MES"
-      },
-      {
-        "name": "amortizacao_carencia",
-        "type": "date",
-        "example": "2026-06-25"
-      },
-      {
-        "name": "amortizacao_criterio",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "tipo_de_amortizacao",
-        "type": "str",
-        "example": "Percentual variável sobre o valor nominal atualizado em períodos uniformes"
-      },
-      {
-        "name": "juros_criterio_novo_taxa",
+        "name": "preco_medio_termo",
         "type": "float",
-        "example": "3.5"
-      },
-      {
-        "name": "juros_criterio_novo_prazo",
-        "type": "int",
-        "example": "252"
-      },
-      {
-        "name": "juros_criterio_novo_cada",
-        "type": "str",
-        "example": "0012"
-      },
-      {
-        "name": "juros_criterio_novo_unidade",
-        "type": "str",
-        "example": "MES"
-      },
-      {
-        "name": "juros_criterio_novo_carencia",
-        "type": "date",
-        "example": "2026-06-25"
-      },
-      {
-        "name": "juros_criterio_novo_criterio",
-        "type": "str",
-        "example": "Útil"
-      },
-      {
-        "name": "juros_criterio_novo_tipo",
-        "type": "str",
-        "example": "Exponencial"
-      },
-      {
-        "name": "premio_criterio_novo_taxa",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "premio_criterio_novo_prazo",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "premio_criterio_novo_cada",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "premio_criterio_novo_unidade",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "premio_criterio_novo_carencia",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "premio_criterio_novo_criterio",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "premio_criterio_novo_tipo",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "participacao_taxa",
-        "type": "int",
-        "example": "0"
-      },
-      {
-        "name": "participacao_cada",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "participacao_unidade",
-        "type": "str",
-        "example": "-"
-      },
-      {
-        "name": "participacao_carencia",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "participacao_descricao",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "banco_mandatario",
-        "type": "date",
-        "example": "SEM BANCO LIQUIDANTE/MANDATARIO"
-      },
-      {
-        "name": "agente_fiduciario",
-        "type": "str",
-        "example": "PLANNER CV S/A"
-      },
-      {
-        "name": "instituicao_depositaria",
-        "type": "str",
-        "example": "FILADELFIA SECURITIZADORA S/A"
-      },
-      {
-        "name": "coordenador_lider",
-        "type": "str",
-        "example": "FILADELFIA SECURITIZADORA S/A"
-      },
-      {
-        "name": "cnpj",
-        "type": "str",
-        "example": "31907982000123"
-      },
-      {
-        "name": "deb_incent_lei_12_431",
-        "type": "str",
-        "example": "N"
-      },
-      {
-        "name": "escritura_padronizada",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "resgate_antecipado",
-        "type": "str",
-        "example": "N"
-      },
+        "example": "21.0"
+      }
+    ]
+  },
+  {
+    "title": "Bcb Sgs",
+    "files": "bcb_sgs.csv",
+    "source": "bcb",
+    "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-08-27"
+      },
+      {
+        "name": "codigo_serie",
+        "type": "int",
+        "example": "11"
+      },
+      {
+        "name": "nome_serie",
+        "type": "str",
+        "example": "Taxa SELIC diária (% a.d.)"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2020-01-02"
+      },
+      {
+        "name": "valor",
+        "type": "float",
+        "example": "0.017089"
+      }
+    ]
+  },
+  {
+    "title": "Anbima Reune Negociacoes.Gz",
+    "files": "anbima_reune_negociacoes.csv.gz",
+    "source": "anbima",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-09-13"
+      },
+      {
+        "name": "data_operacao",
+        "type": "date",
+        "example": "2026-09-11"
+      },
+      {
+        "name": "hora_operacao",
+        "type": "str",
+        "example": "17:58"
+      },
+      {
+        "name": "tipo_ativo",
+        "type": "str",
+        "example": "CRI"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "23J1428588"
+      },
+      {
+        "name": "isin",
+        "type": "str",
+        "example": ""
+      },
+      {
+        "name": "emissor",
+        "type": "str",
+        "example": "OPEA SECURITIZADORA S/A"
+      },
+      {
+        "name": "cnpj_emissor",
+        "type": "str",
+        "example": "02773542000122"
+      },
+      {
+        "name": "emissao",
+        "type": "int",
+        "example": ""
+      },
+      {
+        "name": "data_emissao",
+        "type": "date",
+        "example": ""
+      },
+      {
+        "name": "data_vencimento",
+        "type": "date",
+        "example": ""
+      },
+      {
+        "name": "data_liquidacao",
+        "type": "date",
+        "example": "2026-09-14"
+      },
+      {
+        "name": "tipo_liquidacao",
+        "type": "str",
+        "example": "a Termo"
+      },
+      {
+        "name": "situacao_negociacao",
+        "type": "str",
+        "example": "Confirmado"
+      },
+      {
+        "name": "qtd_negociada",
+        "type": "int",
+        "example": "29"
+      },
+      {
+        "name": "vl_pu_negociado",
+        "type": "float",
+        "example": "855.506556"
+      },
+      {
+        "name": "vl_volume_negociado",
+        "type": "float",
+        "example": "24809.69"
+      },
+      {
+        "name": "taxa_negociada",
+        "type": "float",
+        "example": "21.137"
+      },
+      {
+        "name": "data_atualizacao",
+        "type": "date",
+        "example": "2026-09-11T22:14:29.461676"
       }
     ]
   },
@@ -4646,12 +3723,12 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "2026-12-15"
+        "example": "2026-12-16"
       },
       {
         "name": "codigo_ativo",
@@ -4691,27 +3768,27 @@
       {
         "name": "pu_par",
         "type": "float",
-        "example": "1028.361018"
+        "example": "1028.948108"
       },
       {
         "name": "pu_indicativo",
         "type": "float",
-        "example": "1042.52029"
+        "example": "1043.037862"
       },
       {
         "name": "percent_pu_par",
         "type": "float",
-        "example": "101.37"
+        "example": "101.36"
       },
       {
         "name": "duration",
         "type": "int",
-        "example": "483"
+        "example": "482"
       },
       {
         "name": "z_spread",
         "type": "float",
-        "example": "0.8772"
+        "example": "0.8795"
       },
       {
         "name": "spread_incentivado_sem_gross_up",
@@ -4731,17 +3808,17 @@
       {
         "name": "taxa_indicativa",
         "type": "float",
-        "example": "0.8772"
+        "example": "0.8795"
       },
       {
         "name": "taxa_compra",
         "type": "float",
-        "example": "1.0073"
+        "example": "1.0127"
       },
       {
         "name": "taxa_venda",
         "type": "float",
-        "example": "0.7422"
+        "example": "0.7303"
       },
       {
         "name": "desvio_padrao",
@@ -4761,74 +3838,114 @@
       {
         "name": "percent_reune",
         "type": "str",
-        "example": "45%"
+        "example": "50%"
       }
     ]
   },
   {
-    "title": "Bacen Parcelas Capital Basileia.Gz",
-    "files": "bacen_parcelas_capital_basileia.csv.gz",
+    "title": "Bacen Negociacao Tpf Extragrupo.Gz",
+    "files": "bacen_negociacao_tpf_extragrupo.csv.gz",
     "source": "bcb",
     "fields": [
       {
-        "name": "data_captura",
+        "name": "data_mov",
         "type": "date",
-        "example": "2026-06-05"
+        "example": "2020-01-02"
       },
       {
-        "name": "TipoInstituicao",
-        "type": "int",
-        "example": "1"
-      },
-      {
-        "name": "CodInst",
-        "type": "int",
-        "example": "31804966"
-      },
-      {
-        "name": "AnoMes",
-        "type": "int",
-        "example": "202512"
-      },
-      {
-        "name": "NomeRelatorio",
+        "name": "sigla",
         "type": "str",
-        "example": "Informações de Capital"
+        "example": "LFT"
       },
       {
-        "name": "NumeroRelatorio",
+        "name": "codigo",
         "type": "int",
-        "example": "5"
+        "example": "210100"
       },
       {
-        "name": "Grupo",
+        "name": "codigo_isin",
         "type": "str",
+        "example": "BRSTNCLF1R25"
+      },
+      {
+        "name": "emissao",
+        "type": "date",
+        "example": "2014-01-17"
+      },
+      {
+        "name": "vencimento",
+        "type": "date",
+        "example": "2020-03-01"
+      },
+      {
+        "name": "num_de_oper",
+        "type": "int",
+        "example": "7"
+      },
+      {
+        "name": "quant_negociada",
+        "type": "int",
+        "example": "534"
+      },
+      {
+        "name": "valor_negociado",
+        "type": "float",
         "example": ""
       },
       {
-        "name": "Conta",
-        "type": "int",
-        "example": "79662"
-      },
-      {
-        "name": "NomeColuna",
-        "type": "str",
-        "example": "Índice de Imobilização \n(p)"
-      },
-      {
-        "name": "DescricaoColuna",
-        "type": "str",
-        "example": "Relação entre Ativo Permanente e Patrimônio de Referência"
-      },
-      {
-        "name": "Saldo",
+        "name": "pu_min",
         "type": "float",
-        "example": "0.0488819981004252"
+        "example": ""
       },
       {
-        "name": "tipo_instituicao_label",
-        "type": "str",
-        "example": "conglomerados_prudenciais"
+        "name": "pu_med",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "pu_max",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "pu_lastro",
+        "type": "float",
+        "example": "10470.80412868"
+      },
+      {
+        "name": "valor_par",
+        "type": "float",
+        "example": "10471.89090300"
+      },
+      {
+        "name": "taxa_min",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "taxa_med",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "taxa_max",
+        "type": "float",
+        "example": ""
+      },
+      {
+        "name": "num_oper_com_corretagem",
+        "type": "int",
+        "example": "7"
+      },
+      {
+        "name": "quant_neg_com_corretagem",
+        "type": "int",
+        "example": "534"
+      },
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2020-01-31"
       }
     ]
   },
@@ -4979,397 +4096,6 @@
     ]
   },
   {
-    "title": "Bacen Negociacao Tpf Extragrupo.Gz",
-    "files": "bacen_negociacao_tpf_extragrupo.csv.gz",
-    "source": "bcb",
-    "fields": [
-      {
-        "name": "data_mov",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "sigla",
-        "type": "str",
-        "example": "LFT"
-      },
-      {
-        "name": "codigo",
-        "type": "int",
-        "example": "210100"
-      },
-      {
-        "name": "codigo_isin",
-        "type": "str",
-        "example": "BRSTNCLF1R25"
-      },
-      {
-        "name": "emissao",
-        "type": "date",
-        "example": "2014-01-17"
-      },
-      {
-        "name": "vencimento",
-        "type": "date",
-        "example": "2020-03-01"
-      },
-      {
-        "name": "num_de_oper",
-        "type": "int",
-        "example": "7"
-      },
-      {
-        "name": "quant_negociada",
-        "type": "int",
-        "example": "534"
-      },
-      {
-        "name": "valor_negociado",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu_min",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu_med",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu_max",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "pu_lastro",
-        "type": "float",
-        "example": "10470.80412868"
-      },
-      {
-        "name": "valor_par",
-        "type": "float",
-        "example": "10471.89090300"
-      },
-      {
-        "name": "taxa_min",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "taxa_med",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "taxa_max",
-        "type": "float",
-        "example": ""
-      },
-      {
-        "name": "num_oper_com_corretagem",
-        "type": "int",
-        "example": "7"
-      },
-      {
-        "name": "quant_neg_com_corretagem",
-        "type": "int",
-        "example": "534"
-      },
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2020-01-31"
-      }
-    ]
-  },
-  {
-    "title": "Fred Us Treasuries Yield Curve.Gz",
-    "files": "fred_us_treasuries_yield_curve.csv.gz",
-    "source": "other",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-09-12"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2020-01-02"
-      },
-      {
-        "name": "dgs3mo",
-        "type": "float",
-        "example": "1.54"
-      },
-      {
-        "name": "dgs2",
-        "type": "float",
-        "example": "1.58"
-      },
-      {
-        "name": "dgs5",
-        "type": "float",
-        "example": "1.67"
-      },
-      {
-        "name": "dgs10",
-        "type": "float",
-        "example": "1.88"
-      },
-      {
-        "name": "dgs30",
-        "type": "float",
-        "example": "2.33"
-      },
-      {
-        "name": "t10y2y_spread",
-        "type": "float",
-        "example": "0.3"
-      },
-      {
-        "name": "t5y_breakeven",
-        "type": "float",
-        "example": "1.72"
-      },
-      {
-        "name": "t10y_breakeven",
-        "type": "float",
-        "example": "1.8"
-      }
-    ]
-  },
-  {
-    "title": "Ibge Sidra",
-    "files": "ibge_sidra.csv",
-    "source": "ibge",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "serie_id",
-        "type": "int",
-        "example": "1737"
-      },
-      {
-        "name": "nome_serie",
-        "type": "str",
-        "example": "IPCA — Variação por item"
-      },
-      {
-        "name": "fonte",
-        "type": "str",
-        "example": "IBGE"
-      },
-      {
-        "name": "periodo_referencia",
-        "type": "str",
-        "example": "dezembro de 1979"
-      },
-      {
-        "name": "data_modificacao",
-        "type": "date",
-        "example": "2008-07-10"
-      }
-    ]
-  },
-  {
-    "title": "Ipea Calendario",
-    "files": "ipea_calendario.csv",
-    "source": "other",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "1970-01-01"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "SGS12_NDIASUTEISPAS12"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "Dias Úteis Passados"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "21.0"
-      }
-    ]
-  },
-  {
-    "title": "Ipea Comercio Exterior",
-    "files": "ipea_comercio_exterior.csv",
-    "source": "other",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "1977-01-01"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "FUNCEX12_XPT12"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "Exportações Preços Índice"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "51.48"
-      }
-    ]
-  },
-  {
-    "title": "Ipea Fbcf",
-    "files": "ipea_fbcf.csv",
-    "source": "other",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "1996-01-01"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "GAC12_INDFBCF12"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "FBCF Índice Geral"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "89.664300266389"
-      }
-    ]
-  },
-  {
-    "title": "Ipea Macroeconomia",
-    "files": "ipea_macroeconomia.csv",
-    "source": "other",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "1940-07-01"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "GAC12_SALMINRE12"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "Salário Mínimo Real"
-      },
-      {
-        "name": "valor",
-        "type": "float",
-        "example": "1037.87691529413"
-      }
-    ]
-  },
-  {
-    "title": "Cvm Fundos Informe Diario.Gz",
-    "files": "cvm_fundos_informe_diario.csv.gz",
-    "source": "cvm",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-12-16"
-      },
-      {
-        "name": "tp_fundo_classe",
-        "type": "str",
-        "example": "CLASSES - FIF"
-      },
-      {
-        "name": "cnpj_fundo_classe",
-        "type": "str",
-        "example": "00.017.024/0001-53"
-      },
-      {
-        "name": "id_subclasse",
-        "type": "str",
-        "example": ""
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-12-01"
-      },
-      {
-        "name": "valor_total",
-        "type": "float",
-        "example": "1142139.60"
-      },
-      {
-        "name": "valor_cota",
-        "type": "float",
-        "example": "45.685915400000"
-      },
-      {
-        "name": "patrimonio_liquido",
-        "type": "float",
-        "example": "1234423.04"
-      },
-      {
-        "name": "captc_dia",
-        "type": "float",
-        "example": "0.00"
-      },
-      {
-        "name": "resg_dia",
-        "type": "float",
-        "example": "0.00"
-      },
-      {
-        "name": "nr_cotst",
-        "type": "int",
-        "example": "1"
-      }
-    ]
-  },
-  {
     "title": "Registro Fundo Classe.Gz",
     "files": "registro_fundo_classe.csv.gz",
     "source": "cvm",
@@ -5382,7 +4108,7 @@
       {
         "name": "id_registro_classe",
         "type": "int",
-        "example": "34880"
+        "example": "34906"
       },
       {
         "name": "cnpj_classe",
@@ -5527,7 +4253,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "cnpj_fundo",
@@ -5612,6 +4338,228 @@
     ]
   },
   {
+    "title": "Fred Us Treasuries Yield Curve.Gz",
+    "files": "fred_us_treasuries_yield_curve.csv.gz",
+    "source": "other",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-09-12"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2020-01-02"
+      },
+      {
+        "name": "dgs3mo",
+        "type": "float",
+        "example": "1.54"
+      },
+      {
+        "name": "dgs2",
+        "type": "float",
+        "example": "1.58"
+      },
+      {
+        "name": "dgs5",
+        "type": "float",
+        "example": "1.67"
+      },
+      {
+        "name": "dgs10",
+        "type": "float",
+        "example": "1.88"
+      },
+      {
+        "name": "dgs30",
+        "type": "float",
+        "example": "2.33"
+      },
+      {
+        "name": "t10y2y_spread",
+        "type": "float",
+        "example": "0.3"
+      },
+      {
+        "name": "t5y_breakeven",
+        "type": "float",
+        "example": "1.72"
+      },
+      {
+        "name": "t10y_breakeven",
+        "type": "float",
+        "example": "1.8"
+      }
+    ]
+  },
+  {
+    "title": "Ibge Sidra",
+    "files": "ibge_sidra.csv",
+    "source": "ibge",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "serie_id",
+        "type": "int",
+        "example": "1737"
+      },
+      {
+        "name": "nome_serie",
+        "type": "str",
+        "example": "IPCA — Variação por item"
+      },
+      {
+        "name": "fonte",
+        "type": "str",
+        "example": "IBGE"
+      },
+      {
+        "name": "periodo_referencia",
+        "type": "str",
+        "example": "dezembro de 1979"
+      },
+      {
+        "name": "data_modificacao",
+        "type": "date",
+        "example": "2008-07-10"
+      }
+    ]
+  },
+  {
+    "title": "Ipea Calendario",
+    "files": "ipea_calendario.csv",
+    "source": "other",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "1970-01-01"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "SGS12_NDIASUTEISPAS12"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "Dias Úteis Passados"
+      },
+      {
+        "name": "valor",
+        "type": "float",
+        "example": "21.0"
+      }
+    ]
+  },
+  {
+    "title": "Ipea Fbcf",
+    "files": "ipea_fbcf.csv",
+    "source": "other",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "1996-01-01"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "GAC12_INDFBCF12"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "FBCF Índice Geral"
+      },
+      {
+        "name": "valor",
+        "type": "float",
+        "example": "89.664300266389"
+      }
+    ]
+  },
+  {
+    "title": "Ipea Macroeconomia",
+    "files": "ipea_macroeconomia.csv",
+    "source": "other",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "1940-07-01"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "GAC12_SALMINRE12"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "Salário Mínimo Real"
+      },
+      {
+        "name": "valor",
+        "type": "float",
+        "example": "1037.87691529413"
+      }
+    ]
+  },
+  {
+    "title": "Ipea Precos Inflacao",
+    "files": "ipea_precos_inflacao.csv",
+    "source": "other",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-12-17"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "1944-01-01"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "IGP12_IGPDI12"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "IGP-DI Índice Geral"
+      },
+      {
+        "name": "valor",
+        "type": "float",
+        "example": "8.371376e-14"
+      }
+    ]
+  },
+  {
     "title": "Ipea Producao Mineral",
     "files": "ipea_producao_mineral.csv",
     "source": "other",
@@ -5619,7 +4567,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
@@ -5651,7 +4599,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "codigo_ativo",
@@ -5678,7 +4626,7 @@
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
       },
       {
         "name": "data_referencia",
@@ -5703,34 +4651,64 @@
     ]
   },
   {
-    "title": "Ipea Mercados Diarios",
-    "files": "ipea_mercados_diarios.csv",
-    "source": "other",
+    "title": "Cvm Fundos Informe Diario.Gz",
+    "files": "cvm_fundos_informe_diario.csv.gz",
+    "source": "cvm",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-12-16"
+        "example": "2026-12-17"
+      },
+      {
+        "name": "tp_fundo_classe",
+        "type": "str",
+        "example": "CLASSES - FIF"
+      },
+      {
+        "name": "cnpj_fundo_classe",
+        "type": "str",
+        "example": "00.017.024/0001-53"
+      },
+      {
+        "name": "id_subclasse",
+        "type": "str",
+        "example": ""
       },
       {
         "name": "data_referencia",
         "type": "date",
-        "example": "1900-01-02"
+        "example": "2026-12-01"
       },
       {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "GM366_DOW366"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "Índice Dow Jones"
-      },
-      {
-        "name": "valor",
+        "name": "valor_total",
         "type": "float",
-        "example": "68.13"
+        "example": "1142139.60"
+      },
+      {
+        "name": "valor_cota",
+        "type": "float",
+        "example": "45.685915400000"
+      },
+      {
+        "name": "patrimonio_liquido",
+        "type": "float",
+        "example": "1234423.04"
+      },
+      {
+        "name": "captc_dia",
+        "type": "float",
+        "example": "0.00"
+      },
+      {
+        "name": "resg_dia",
+        "type": "float",
+        "example": "0.00"
+      },
+      {
+        "name": "nr_cotst",
+        "type": "int",
+        "example": "1"
       }
     ]
   },
@@ -5767,38 +4745,6 @@
     ]
   },
   {
-    "title": "Yahoo Commodities",
-    "files": "yahoo_commodities.csv",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-27"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-28"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "TIO=F"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "MINERIO_FERRO"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "109.04000091552734"
-      }
-    ]
-  },
-  {
     "title": "Yahoo Criptoativos",
     "files": "yahoo_criptoativos.csv",
     "source": "misc",
@@ -5831,104 +4777,236 @@
     ]
   },
   {
-    "title": "Anbima Reune Negociacoes.Gz",
-    "files": "anbima_reune_negociacoes.csv.gz",
-    "source": "anbima",
+    "title": "Onu Pacto Global",
+    "files": "onu_pacto_global.csv",
+    "source": "misc",
     "fields": [
       {
         "name": "data_captura",
         "type": "date",
-        "example": "2026-09-13"
+        "example": "2026-12-17"
       },
       {
-        "name": "data_operacao",
+        "name": "name",
+        "type": "str",
+        "example": "Qaracter Brasil"
+      },
+      {
+        "name": "type",
+        "type": "str",
+        "example": "Small or Medium-sized Enterprise"
+      },
+      {
+        "name": "sector",
+        "type": "str",
+        "example": "Computer Services"
+      },
+      {
+        "name": "country",
+        "type": "str",
+        "example": "Brazil"
+      },
+      {
+        "name": "joined_on",
         "type": "date",
-        "example": "2026-09-11"
+        "example": "2026-12-15"
       },
       {
-        "name": "hora_operacao",
+        "name": "link",
         "type": "str",
-        "example": "17:58"
+        "example": "https://unglobalcompact.org/what-is-gc/participants/226040-Qaracter-Brasil"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Indices Globais",
+    "files": "yahoo_indices_globais.csv",
+    "source": "misc",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-28"
       },
       {
-        "name": "tipo_ativo",
-        "type": "str",
-        "example": "CRI"
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-29"
       },
       {
         "name": "codigo_ativo",
         "type": "str",
-        "example": "23J1428588"
+        "example": "^STOXX50E"
       },
       {
-        "name": "isin",
+        "name": "label",
         "type": "str",
-        "example": ""
+        "example": "EURO_STOXX_50"
       },
       {
-        "name": "emissor",
-        "type": "str",
-        "example": "OPEA SECURITIZADORA S/A"
-      },
-      {
-        "name": "cnpj_emissor",
-        "type": "str",
-        "example": "02773542000122"
-      },
-      {
-        "name": "emissao",
-        "type": "int",
-        "example": ""
-      },
-      {
-        "name": "data_emissao",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "data_vencimento",
-        "type": "date",
-        "example": ""
-      },
-      {
-        "name": "data_liquidacao",
-        "type": "date",
-        "example": "2026-09-14"
-      },
-      {
-        "name": "tipo_liquidacao",
-        "type": "str",
-        "example": "a Termo"
-      },
-      {
-        "name": "situacao_negociacao",
-        "type": "str",
-        "example": "Confirmado"
-      },
-      {
-        "name": "qtd_negociada",
-        "type": "int",
-        "example": "29"
-      },
-      {
-        "name": "vl_pu_negociado",
+        "name": "preco_fechamento",
         "type": "float",
-        "example": "855.506556"
-      },
+        "example": "6050.5400390625"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Renda Fixa",
+    "files": "yahoo_renda_fixa.csv",
+    "source": "misc",
+    "fields": [
       {
-        "name": "vl_volume_negociado",
-        "type": "float",
-        "example": "24809.69"
-      },
-      {
-        "name": "taxa_negociada",
-        "type": "float",
-        "example": "21.137"
-      },
-      {
-        "name": "data_atualizacao",
+        "name": "data_captura",
         "type": "date",
-        "example": "2026-09-11T22:14:29.461676"
+        "example": "2026-06-28"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-29"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "^IRX"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "TREASURY_3M"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "3.5880000591278076"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Etfs.Gz",
+    "files": "yahoo_etfs.csv.gz",
+    "source": "misc",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-27"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-28"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "GPCA11.SA"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "GPCA11"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "25.15999984741211"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Acoes Brasileiras.Gz",
+    "files": "yahoo_acoes_brasileiras.csv.gz",
+    "source": "misc",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-28"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-29"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "ODPV3.SA"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "ODPV3"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "13.5600004196167"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Acoes Internacionais",
+    "files": "yahoo_acoes_internacionais.csv",
+    "source": "misc",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-28"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-05-29"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "AAPL"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "APPLE"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "312.05999755859375"
+      }
+    ]
+  },
+  {
+    "title": "Yahoo Fiis Fiagros.Gz",
+    "files": "yahoo_fiis_fiagros.csv.gz",
+    "source": "misc",
+    "fields": [
+      {
+        "name": "data_captura",
+        "type": "date",
+        "example": "2026-06-28"
+      },
+      {
+        "name": "data_referencia",
+        "type": "date",
+        "example": "2026-06-26"
+      },
+      {
+        "name": "codigo_ativo",
+        "type": "str",
+        "example": "IFIX.SA"
+      },
+      {
+        "name": "label",
+        "type": "str",
+        "example": "IFIX"
+      },
+      {
+        "name": "preco_fechamento",
+        "type": "float",
+        "example": "3806.5"
       }
     ]
   },
@@ -6035,134 +5113,6 @@
     ]
   },
   {
-    "title": "Yahoo Renda Fixa",
-    "files": "yahoo_renda_fixa.csv",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-28"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-29"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "^IRX"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "TREASURY_3M"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "3.5880000591278076"
-      }
-    ]
-  },
-  {
-    "title": "Yahoo Indices Globais",
-    "files": "yahoo_indices_globais.csv",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-28"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-29"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "^STOXX50E"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "EURO_STOXX_50"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "6050.5400390625"
-      }
-    ]
-  },
-  {
-    "title": "Yahoo Etfs.Gz",
-    "files": "yahoo_etfs.csv.gz",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-27"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-28"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "GPCA11.SA"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "GPCA11"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "25.15999984741211"
-      }
-    ]
-  },
-  {
-    "title": "Yahoo Acoes Brasileiras.Gz",
-    "files": "yahoo_acoes_brasileiras.csv.gz",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-28"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-29"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "ODPV3.SA"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "ODPV3"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "13.5600004196167"
-      }
-    ]
-  },
-  {
     "title": "Debentures Mercado Secundario Precos Negociacao.Gz",
     "files": "debentures_mercado_secundario_precos_negociacao.csv.gz",
     "source": "debentures",
@@ -6221,70 +5171,6 @@
         "name": "data_captura",
         "type": "date",
         "example": "2026-08-01"
-      }
-    ]
-  },
-  {
-    "title": "Yahoo Fiis Fiagros.Gz",
-    "files": "yahoo_fiis_fiagros.csv.gz",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-28"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-06-26"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "IFIX.SA"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "IFIX"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "3806.5"
-      }
-    ]
-  },
-  {
-    "title": "Yahoo Acoes Internacionais",
-    "files": "yahoo_acoes_internacionais.csv",
-    "source": "misc",
-    "fields": [
-      {
-        "name": "data_captura",
-        "type": "date",
-        "example": "2026-06-28"
-      },
-      {
-        "name": "data_referencia",
-        "type": "date",
-        "example": "2026-05-29"
-      },
-      {
-        "name": "codigo_ativo",
-        "type": "str",
-        "example": "AAPL"
-      },
-      {
-        "name": "label",
-        "type": "str",
-        "example": "APPLE"
-      },
-      {
-        "name": "preco_fechamento",
-        "type": "float",
-        "example": "312.05999755859375"
       }
     ]
   }

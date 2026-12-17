@@ -1,1520 +1,4 @@
 window.PULSEFLAT_PREVIEWS = {
-  "registro_fundo_classe.csv.gz": {
-    "headers": [
-      "id_registro_fundo",
-      "id_registro_classe",
-      "cnpj_classe",
-      "codigo_cvm",
-      "data_registro",
-      "data_constituicao",
-      "data_inicio",
-      "tipo_classe",
-      "denominacao_social",
-      "situacao",
-      "data_inicio_situacao",
-      "classificacao",
-      "indicador_desempenho",
-      "classe_cotas",
-      "classificacao_anbima",
-      "tributacao_longo_prazo",
-      "entidade_investimento",
-      "permitido_aplicacao_cemporcento_exterior",
-      "classe_esg",
-      "forma_condominio",
-      "exclusivo",
-      "publico_alvo",
-      "patrimonio_liquido",
-      "data_patrimonio_liquido",
-      "cnpj_auditor",
-      "auditor",
-      "cnpj_custodiante",
-      "custodiante",
-      "cnpj_controlador",
-      "controlador",
-      "arquivo_origem",
-      "data_captura",
-      "conjunto",
-      "registro_hash",
-      "cnpj_fundo",
-      "tipo_fundo",
-      "data_cancelamento",
-      "data_adaptacao_rcvm175",
-      "data_inicio_exercicio_social",
-      "data_fim_exercicio_social",
-      "diretor",
-      "cnpj_administrador",
-      "administrador",
-      "tipo_pessoa_gestor",
-      "cpf_cnpj_gestor",
-      "gestor",
-      "id_subclasse",
-      "previdenciario",
-      "exclusivo_inr",
-      "exclusivo_previdencia_complementar"
-    ],
-    "rows": [
-      [
-        "",
-        "37143",
-        "",
-        "543217",
-        "",
-        "2026-10-23",
-        "2026-10-16",
-        "",
-        "Subclasse Sênior do AGL FIAGRO",
-        "Em Funcionamento Normal",
-        "2026-10-29",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "55a6960b93fbaed22533c348",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "MS5YD1792780693",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37145",
-        "",
-        "534633",
-        "",
-        "2026-10-19",
-        "2026-10-19",
-        "",
-        "SUBCLASSE SUBORDINADA JUNIOR DO COPAGRIL FIAGRO RL",
-        "Fase Pré-Operacional",
-        "2026-10-19",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Qualificado",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "01a91afc8ab858fc6f8203c7",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "I5F2G1792444327",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37185",
-        "",
-        "558184",
-        "",
-        "2026-12-14",
-        "2026-12-14",
-        "",
-        "SUBCLASSE A  DE COTAS",
-        "Fase Pré-Operacional",
-        "2026-12-14",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "743c392a500206d6cad5231e",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "2BCV31797284695",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37181",
-        "",
-        "557234",
-        "",
-        "2026-12-10",
-        "2026-12-10",
-        "",
-        "SUBCLASSE SÊNIOR DO AC ORIZ ENTRE RIOS I FIAGRO RESP LIM",
-        "Fase Pré-Operacional",
-        "2026-12-10",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "752d8593d02dcc2004be9bf1",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "ZVM7V1796927776",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37181",
-        "",
-        "557226",
-        "",
-        "2026-12-10",
-        "2026-12-10",
-        "",
-        "SUBCLASSE SUBORDINADA JÚNIOR DO AC ORIZ ENTRE RIOS I FIAGRO RESP LIM",
-        "Fase Pré-Operacional",
-        "2026-12-10",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "c11443267f0a7130021c3b2f",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "ZDEUB1796927483",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37179",
-        "",
-        "556548",
-        "",
-        "2026-12-08",
-        "2026-12-08",
-        "",
-        "SUBSCLASSE SÊNIOR DO FIAGRO CENTRO OESTE III RESPONSABILIDADE LIMITADA",
-        "Fase Pré-Operacional",
-        "2026-12-08",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "38bc5bc5b2c4a42dacf06d5a",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "WR5WF1796753084",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37179",
-        "",
-        "556556",
-        "",
-        "2026-12-08",
-        "2026-12-08",
-        "",
-        "SUBSCLASSE SUBORDINADA DO FIAGRO CENTRO OESTE III - RESP LIM",
-        "Fase Pré-Operacional",
-        "2026-12-08",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "9191941400a3298db278ce31",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "PALXL1796753235",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37167",
-        "",
-        "551171",
-        "",
-        "2026-11-19",
-        "2026-11-19",
-        "",
-        "SUBCLASSE SENIOR DO EB CAPITAL FIAGRO - FI NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO",
-        "Fase Pré-Operacional",
-        "2026-11-19",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "1b81a285123e24be2395a6a6",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "HNR1R1795103728",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37167",
-        "",
-        "551155",
-        "",
-        "2026-11-19",
-        "2026-11-19",
-        "",
-        "SUBCLASSE JUNIOR DO EB CAPITAL FIAGRO - FI NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO",
-        "Fase Pré-Operacional",
-        "2026-11-19",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "f796545c03eb622999423c19",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "FNQQ01795103145",
-        "",
-        "",
-        ""
-      ],
-      [
-        "",
-        "37167",
-        "",
-        "551163",
-        "",
-        "2026-11-19",
-        "2026-11-19",
-        "",
-        "SUBCLASSE MEZANINO DO EB CAPITAL FIAGRO - FI NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO",
-        "Fase Pré-Operacional",
-        "2026-11-19",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "e468bc92ade0ce632bbd1728",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "ACC1D1795103640",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37165",
-        "",
-        "550060",
-        "",
-        "2026-11-16",
-        "2026-11-16",
-        "",
-        "SUBCLASSE SÊNIOR DO FIAGRO SH - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-        "Fase Pré-Operacional",
-        "2026-11-16",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "e618c312b471262b893a6d3e",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "EWKIC1794851610",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37165",
-        "",
-        "550078",
-        "",
-        "2026-11-16",
-        "2026-11-16",
-        "",
-        "SUBCLASSE SUBORDINADA JÚNIOR DO FIAGRO SH - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-        "Fase Pré-Operacional",
-        "2026-11-16",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "65dee08a8c7e58d8584cfd6e",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "EFYNC1794851273",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37165",
-        "",
-        "550086",
-        "",
-        "2026-11-16",
-        "2026-11-16",
-        "",
-        "SUBCLASSE MEZANINO DO FIAGRO SH - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-        "Fase Pré-Operacional",
-        "2026-11-16",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "d83acc0588b518288f8e2c24",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "DF5XE1794851408",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37162",
-        "",
-        "554391",
-        "",
-        "2026-11-30",
-        "2026-11-25",
-        "",
-        "Subordinada Júnior BRA AGROQUÍMICA FIAGRO - RESPONSABILIDADE LIMITADA",
-        "Em Funcionamento Normal",
-        "2026-12-02",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "ff829f24e3862e5d7e21fc4d",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "QN6511796080130",
-        "N",
-        "N",
-        "N"
-      ],
-      [
-        "",
-        "37162",
-        "",
-        "554383",
-        "",
-        "2026-11-30",
-        "2026-11-25",
-        "",
-        "Subordinada Mezanino  BRA AGROQUÍMICA FIAGRO - RESPONSABILIDADE LIMITADA",
-        "Em Funcionamento Normal",
-        "2026-12-02",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "Fechado",
-        "N",
-        "Profissional",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "registro_subclasse.csv",
-        "2026-12-16",
-        "cvm___fundos_de_investimento,_classes_e_subclasses_de_cotas_cvm175",
-        "324fcd1e90ddad73922b3c9d",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "IG45M1796079960",
-        "N",
-        "N",
-        "N"
-      ]
-    ]
-  },
-  "ipea_producao_mineral.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-10-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2004.772"
-      ],
-      [
-        "2026-12-16",
-        "2026-10-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2233.036"
-      ],
-      [
-        "2026-12-16",
-        "2026-10-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2838.642"
-      ],
-      [
-        "2026-12-16",
-        "2026-09-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2023.346"
-      ],
-      [
-        "2026-12-16",
-        "2026-09-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2206.525"
-      ],
-      [
-        "2026-12-16",
-        "2026-09-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2772.735"
-      ],
-      [
-        "2026-12-16",
-        "2026-08-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2017.788"
-      ],
-      [
-        "2026-12-16",
-        "2026-08-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2080.601"
-      ],
-      [
-        "2026-12-16",
-        "2026-08-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2674.576"
-      ],
-      [
-        "2026-12-16",
-        "2026-07-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "2064.651"
-      ],
-      [
-        "2026-12-16",
-        "2026-07-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2189.854"
-      ],
-      [
-        "2026-12-16",
-        "2026-07-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2787.574"
-      ],
-      [
-        "2026-12-16",
-        "2026-06-01",
-        "IBSIE12_QSCFG12",
-        "Produção de Ferro-Gusa",
-        "2220.306"
-      ],
-      [
-        "2026-12-16",
-        "2026-06-01",
-        "IBSIE12_QSCL12",
-        "Produção de Laminados",
-        "1843.093"
-      ],
-      [
-        "2026-12-16",
-        "2026-06-01",
-        "IBSIE12_QSCAB12",
-        "Produção de Aço Bruto",
-        "2840.114"
-      ]
-    ]
-  },
-  "wikipedia_global_indices.csv": {
-    "headers": [
-      "data_captura",
-      "codigo_ativo",
-      "nome_ativo",
-      "indice_origem"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "DTE.DE",
-        "Deutsche Telekom",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "ENEL.MI",
-        "Enel",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "DG.PA",
-        "Vinci SA",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "TTE.PA",
-        "TotalEnergies",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "ENR.DE",
-        "Siemens Energy",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SIE.DE",
-        "Siemens",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SU.PA",
-        "Schneider Electric",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SAP.DE",
-        "SAP",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SAN.PA",
-        "Sanofi",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SGO.PA",
-        "Saint-Gobain",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "SAF.PA",
-        "Safran",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "RHM.DE",
-        "Rheinmetall",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "PRX.AS",
-        "Prosus",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "NDA-FI.HE",
-        "Nordea",
-        "Euro Stoxx 50"
-      ],
-      [
-        "2026-12-16",
-        "NOKIA.HE",
-        "Nokia",
-        "Euro Stoxx 50"
-      ]
-    ]
-  },
-  "ipea_taxas_juros.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_TJTR12",
-        "Taxa TR",
-        "0.1705"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_TJTBF12",
-        "Taxa TBF",
-        "1.0366"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_TJOVER12",
-        "Taxa Selic Mensal",
-        "0.56"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_TJLP12",
-        "Taxa TJLP",
-        "0.74"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_TJCDI12",
-        "Taxa CDI Mensal",
-        "0.56"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "BM12_RNDPO12",
-        "Poupança Rentabilidade Nova",
-        "0.6714"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-01",
-        "ANBIMA12_TJPOUP12",
-        "Poupança Rentabilidade Antiga",
-        "0.6714"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "ANBIMA12_TJTLN612",
-        "Taxa LTN 6m",
-        "13.8513894736842"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_TJTR12",
-        "Taxa TR",
-        "0.1196"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_TJTBF12",
-        "Taxa TBF",
-        "0.9125"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_TJOVER12",
-        "Taxa Selic Mensal",
-        "0.97"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_TJLP12",
-        "Taxa TJLP",
-        "0.74"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_TJCDI12",
-        "Taxa CDI Mensal",
-        "0.97"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "BM12_RNDPO12",
-        "Poupança Rentabilidade Nova",
-        "0.6202"
-      ],
-      [
-        "2026-12-16",
-        "2026-11-01",
-        "ANBIMA12_TJTLN312",
-        "Taxa LTN 3m",
-        "13.6953263157895"
-      ]
-    ]
-  },
-  "ipea_mercados_diarios.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "valor"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23106.4296875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "47713.51171875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "77.73"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "EIA366_PBRENT366",
-        "Petróleo Brent",
-        "83.33"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23308.75"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "48499.55078125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "79.19"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "EIA366_PBRENT366",
-        "Petróleo Brent",
-        "84.28"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23587.9609375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "48993.87890625"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "79.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "EIA366_PBRENT366",
-        "Petróleo Brent",
-        "84.37"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "GM366_DOW366",
-        "Índice Dow Jones",
-        "49148.58984375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "SGS366_NASDAQ366",
-        "Índice NASDAQ",
-        "23334.33984375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "EIA366_PWTI366",
-        "Petróleo WTI",
-        "83.75"
-      ]
-    ]
-  },
-  "yahoo_cambio_moedas.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-16",
-        "USDINR=X",
-        "USD_INR",
-        "92.01000213623047"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-16",
-        "USDKRW=X",
-        "USD_KRW",
-        "1340.8900146484375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "USDKRW=X",
-        "USD_KRW",
-        "1323.239990234375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "USDINR=X",
-        "USD_INR",
-        "92.18289947509766"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "USDKRW=X",
-        "USD_KRW",
-        "1323.3199462890625"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "USDINR=X",
-        "USD_INR",
-        "92.38099670410156"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "USDKRW=X",
-        "USD_KRW",
-        "1325.9100341796875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "USDINR=X",
-        "USD_INR",
-        "92.74600219726562"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "USDKRW=X",
-        "USD_KRW",
-        "1317.0999755859375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "USDINR=X",
-        "USD_INR",
-        "92.49759674072266"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "USDKRW=X",
-        "USD_KRW",
-        "1317.260009765625"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "USDINR=X",
-        "USD_INR",
-        "92.54229736328125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "USDINR=X",
-        "USD_INR",
-        "92.72730255126953"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "USDKRW=X",
-        "USD_KRW",
-        "1311.7099609375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "USDINR=X",
-        "USD_INR",
-        "92.9729995727539"
-      ]
-    ]
-  },
-  "yahoo_commodities.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "HE=F",
-        "LEAN_HOGS",
-        "59.70000076293945"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "319.9750061035156"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "321.70001220703125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "HE=F",
-        "LEAN_HOGS",
-        "55.599998474121094"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "320.9750061035156"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.75"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "325.32501220703125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.474998474121094"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "322.79998779296875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.45000076293945"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "324.82501220703125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "HE=F",
-        "LEAN_HOGS",
-        "53.92499923706055"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "326.6499938964844"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "HE=F",
-        "LEAN_HOGS",
-        "54.29999923706055"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "GF=F",
-        "FEEDER_CATTLE",
-        "323.8999938964844"
-      ]
-    ]
-  },
   "yahoo_criptoativos.csv": {
     "headers": [
       "data_captura",
@@ -1525,465 +9,953 @@ window.PULSEFLAT_PREVIEWS = {
     ],
     "rows": [
       [
-        "2026-12-16",
+        "2026-12-17",
+        "2026-12-17",
+        "ARB-USD",
+        "ARB",
+        "0.0006290287710726261"
+      ],
+      [
+        "2026-12-17",
         "2026-12-16",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-15",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-14",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-13",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-12",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-11",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-10",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-09",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-08",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-07",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-06",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-05",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-04",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ],
       [
-        "2026-12-16",
+        "2026-12-17",
         "2026-12-03",
-        "ARB-USD",
-        "ARB",
-        "0.0006290000164881349"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-02",
         "ARB-USD",
         "ARB",
         "0.0006290000164881349"
       ]
     ]
   },
-  "anbima_reune_negociacoes.csv.gz": {
+  "onu_pacto_global.csv": {
     "headers": [
       "data_captura",
-      "data_operacao",
-      "hora_operacao",
-      "tipo_ativo",
-      "codigo_ativo",
-      "isin",
-      "emissor",
-      "cnpj_emissor",
-      "emissao",
-      "data_emissao",
-      "data_vencimento",
-      "data_liquidacao",
-      "tipo_liquidacao",
-      "situacao_negociacao",
-      "qtd_negociada",
-      "vl_pu_negociado",
-      "vl_volume_negociado",
-      "taxa_negociada",
-      "data_atualizacao",
-      "registro_hash"
+      "name",
+      "type",
+      "sector",
+      "country",
+      "joined_on",
+      "link"
     ],
     "rows": [
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "4",
-        "1083.054509",
-        "4332.22",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "ff0d315f89ffd9223248e024"
+        "2026-12-17",
+        "Enel Cien",
+        "Small or Medium-sized Enterprise",
+        "Conventional Electricity",
+        "Brazil",
+        "2005-08-23",
+        "https://unglobalcompact.org/what-is-gc/participants/2359-Enel-Cien"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "8",
-        "1083.054509",
-        "8664.44",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "5c169e2e9d4ca4357f49bace"
+        "2026-12-17",
+        "Eletropaulo Metropolitana Eletricidade de Sao Paulo S/A",
+        "Company",
+        "Conventional Electricity",
+        "Brazil",
+        "2005-06-28",
+        "https://unglobalcompact.org/what-is-gc/participants/3230-Eletropaulo-Metropolitana-Eletricidade-de-Sao-Paulo-S-A"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "2026-12-17",
+        "COPEL- Companhia Paranaense de Energia",
+        "Company",
+        "Conventional Electricity",
+        "Brazil",
+        "2001-07-26",
+        "https://unglobalcompact.org/what-is-gc/participants/2549-COPEL-Companhia-Paranaense-de-Energia"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "2026-12-17",
+        "Samarco Mineracao S.A.",
+        "Company",
+        "Iron and Steel",
+        "Brazil",
+        "2002-08-31",
+        "https://unglobalcompact.org/what-is-gc/participants/8168-Samarco-Mineracao-S-A-"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "2",
-        "1083.054509",
-        "2166.11",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "005603978a188f04dd95ce5e"
+        "2026-12-17",
+        "Suzano S/A",
+        "Company",
+        "Paper",
+        "Brazil",
+        "2003-01-07",
+        "https://unglobalcompact.org/what-is-gc/participants/8921-Suzano-S-A"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "FIEP - Federação das Indústrias do Estado do Paraná",
+        "Business Association",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/8364-FIEP-Federa-o-das-Ind-strias-do-Estado-do-Paran-"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "Instituto Ethos de Empresas e Responsibilidade Social",
+        "Business Association",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/5314-Instituto-Ethos-de-Empresas-e-Responsibilidade-Social"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "Fundacao Dom Cabral",
+        "Civil Society Organization & Other",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "Brazil",
+        "2003-05-21",
+        "https://unglobalcompact.org/what-is-gc/participants/3921-Fundacao-Dom-Cabral"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "FIESP- Federacao das Industrias do Estado de Sao Paulo",
+        "Business Association",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "485",
-        "1083.038263",
-        "525273.56",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "edf7dce1625a092366acd7a8"
+        "Brazil",
+        "2003-06-25",
+        "https://unglobalcompact.org/what-is-gc/participants/3733-FIESP-Federacao-das-Industrias-do-Estado-de-Sao-Paulo"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "GS1 Brasil - Associacao Brasileira de Automocao",
+        "Business Association",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "Brazil",
+        "2003-06-25",
+        "https://unglobalcompact.org/what-is-gc/participants/3059-GS1-Brasil-Associacao-Brasileira-de-Automocao"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "2",
-        "1083.054509",
-        "2166.11",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "005603978a188f04dd95ce5e"
+        "2026-12-17",
+        "Klabin S.A.",
+        "Company",
+        "Paper",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/5833-Klabin-S-A-"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "2026-12-17",
+        "Grupo Pao de Acucar - Companhia Brasileira de Distribuicao",
+        "Company",
+        "Diversified Retailers",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/4651-Grupo-Pao-de-Acucar-Companhia-Brasileira-de-Distribuicao"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
+        "2026-12-17",
+        "Colegio Lacordaire Sant-Anna SC Ltda",
+        "Civil Society Organization & Other",
         "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "3",
-        "1083.054509",
-        "3249.16",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "168117a6a5a76abe8e196f63"
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/2291-Colegio-Lacordaire-Sant-Anna-SC-Ltda"
       ],
       [
-        "2026-12-16",
-        "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
-        "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "2",
-        "1083.054509",
-        "2166.11",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "005603978a188f04dd95ce5e"
+        "2026-12-17",
+        "Copa Energia",
+        "Company",
+        "Gas Distribution",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/2543-Copa-Energia"
       ],
       [
+        "2026-12-17",
+        "Itau Unibanco SA",
+        "Company",
+        "Banks",
+        "Brazil",
+        "2003-06-27",
+        "https://unglobalcompact.org/what-is-gc/participants/1132-Itau-Unibanco-SA"
+      ]
+    ]
+  },
+  "yahoo_indices_globais.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-17",
+        "^NZ50",
+        "NZX_50",
+        "14208.330078125"
+      ],
+      [
+        "2026-12-17",
         "2026-12-16",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "48261.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "^NZ50",
+        "NZX_50",
+        "14208.6298828125"
+      ],
+      [
+        "2026-12-17",
         "2026-12-15",
-        "19:14",
-        "CFF",
-        "6643526SN3",
-        "",
-        "ITAUBA FUNDO DE INVESTIMENTO EM PARTICIPACOES EM INFRAESTRUTURA RESPONSABILIDADE LIMITADA",
-        "65796061000152",
-        "",
-        "",
-        "",
+        "^NZ50",
+        "NZX_50",
+        "14208.6298828125"
+      ],
+      [
+        "2026-12-17",
         "2026-12-15",
-        "Não Informada",
-        "Confirmado",
-        "1",
-        "1083.054509",
-        "1083.05",
-        "",
-        "2026-12-16T12:16:58.454707",
-        "e6b8bbcf2236f1f1c98a6778"
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "48686.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "^NZ50",
+        "NZX_50",
+        "14197.6298828125"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "49258.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-13",
+        "^NZ50",
+        "NZX_50",
+        "14030.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "49236.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "^NZ50",
+        "NZX_50",
+        "14046.76953125"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "49788.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "^NZ50",
+        "NZX_50",
+        "14003.9599609375"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "50453.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "FTSEMIB.MI",
+        "FTSE_MIB_INDEX",
+        "49765.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "^NZ50",
+        "NZX_50",
+        "14184.169921875"
+      ]
+    ]
+  },
+  "yahoo_renda_fixa.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.297999858856201"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.894999980926514"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.839000225067139"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.243000030517578"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.859000205993652"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.242000102996826"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.882999897003174"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.267000198364258"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.928999900817871"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.302999973297119"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "^TNX",
+        "TREASURY_10Y",
+        "4.936999797821045"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.311999797821045"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "^TNX",
+        "TREASURY_10Y",
+        "5.004000186920166"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "^TYX",
+        "TREASURY_30Y",
+        "5.367000102996826"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-07",
+        "^TNX",
+        "TREASURY_10Y",
+        "5.004000186920166"
+      ]
+    ]
+  },
+  "yahoo_etfs.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.450000762939453"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "PREX11.SA",
+        "PREX11",
+        "54.02000045776367"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "PREX11.SA",
+        "PREX11",
+        "54.02000045776367"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.450000762939453"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "PREX11.SA",
+        "PREX11",
+        "54.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.450000762939453"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "PREX11.SA",
+        "PREX11",
+        "53.7599983215332"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.3700008392334"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "PREX11.SA",
+        "PREX11",
+        "53.75"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.3700008392334"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "PREX11.SA",
+        "PREX11",
+        "53.7599983215332"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.350000381469727"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "PREX11.SA",
+        "PREX11",
+        "53.5099983215332"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "LTBX11.SA",
+        "LTBX11",
+        "27.329999923706055"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-07",
+        "PREX11.SA",
+        "PREX11",
+        "53.63999938964844"
+      ]
+    ]
+  },
+  "yahoo_acoes_brasileiras.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6700000166893005"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "PASS3.SA",
+        "PASS3",
+        "22.5"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "PASS3.SA",
+        "PASS3",
+        "22.5"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6700000166893005"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "PASS3.SA",
+        "PASS3",
+        "21.709999084472656"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6899999976158142"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "PASS3.SA",
+        "PASS3",
+        "21.920000076293945"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6700000166893005"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "PASS3.SA",
+        "PASS3",
+        "21.809999465942383"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6800000071525574"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "PASS3.SA",
+        "PASS3",
+        "22.469999313354492"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.6800000071525574"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "PASS3.SA",
+        "PASS3",
+        "23.229999542236328"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "IFCM3.SA",
+        "IFCM3",
+        "0.75"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-07",
+        "PASS3.SA",
+        "PASS3",
+        "23.40999984741211"
+      ]
+    ]
+  },
+  "yahoo_acoes_internacionais.csv": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "UCG.MI",
+        "UCG.MI",
+        "77.13999938964844"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "PRX.AS",
+        "PRX.AS",
+        "32.3650016784668"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "PRX.AS",
+        "PRX.AS",
+        "32.3650016784668"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "UCG.MI",
+        "UCG.MI",
+        "77.13999938964844"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "PRX.AS",
+        "PRX.AS",
+        "32.540000915527344"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "UCG.MI",
+        "UCG.MI",
+        "78.43000030517578"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "PRX.AS",
+        "PRX.AS",
+        "32.22999954223633"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "UCG.MI",
+        "UCG.MI",
+        "77.69000244140625"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "PRX.AS",
+        "PRX.AS",
+        "31.450000762939453"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "UCG.MI",
+        "UCG.MI",
+        "79.20999908447266"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "PRX.AS",
+        "PRX.AS",
+        "32.01499938964844"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "UCG.MI",
+        "UCG.MI",
+        "80.80000305175781"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "PRX.AS",
+        "PRX.AS",
+        "31.350000381469727"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "UCG.MI",
+        "UCG.MI",
+        "79.0"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-07",
+        "UCG.MI",
+        "UCG.MI",
+        "77.51000213623047"
+      ]
+    ]
+  },
+  "yahoo_fiis_fiagros.csv.gz": {
+    "headers": [
+      "data_captura",
+      "data_referencia",
+      "codigo_ativo",
+      "label",
+      "preco_fechamento"
+    ],
+    "rows": [
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.260000228881836"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "VCRA11.SA",
+        "VCRA11",
+        "44.52000045776367"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.84000015258789"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-15",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.320000171661377"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.900001525878906"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-14",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.309999942779541"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.279998779296875"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-11",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.289999961853027"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "VCRA11.SA",
+        "VCRA11",
+        "45.97999954223633"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-10",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.289999961853027"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.4900016784668"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-09",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.340000152587891"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "VCRA11.SA",
+        "VCRA11",
+        "47.33000183105469"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-08",
+        "XPCA11.SA",
+        "XPCA11",
+        "6.5"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-07",
+        "VCRA11.SA",
+        "VCRA11",
+        "46.20000076293945"
       ]
     ]
   },
@@ -2012,118 +984,74 @@ window.PULSEFLAT_PREVIEWS = {
     ],
     "rows": [
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "VLI MULTIMODAL S/A (*)",
-        "VLIM25",
+        "VLIM28",
+        "BRVLIMDBS0C3",
+        "1570",
+        "6",
+        "965.281703",
+        "965.329893",
+        "965.378251",
+        "91.17",
+        "968.411793",
+        "8.0353",
+        "8.2223",
+        "7.8297",
         "",
-        "0",
-        "0",
+        "1515567.93",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "0.0",
-        "",
-        "2031-04-15",
-        "886b7b6c5397ef0565c5b7bc"
+        "2037-10-15",
+        "602482d7649e6f0f0da2f277"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "VLI MULTIMODAL S/A (*)",
-        "VLIM26",
+        "VLIM29",
+        "BRVLIMDBS0E9",
+        "7938",
+        "17",
+        "920.56755",
+        "930.867103",
+        "987.35905",
+        "88.18",
+        "925.423345",
+        "8.012",
+        "8.139",
+        "7.86",
         "",
-        "0",
-        "0",
+        "7389223.06",
         "",
-        "",
-        "",
-        "91.49",
-        "1007.006106",
-        "8.1316",
-        "8.2528",
-        "",
-        "",
-        "0.0",
-        "",
-        "2036-11-15",
-        "352ce0b5f3825e5cd5063b98"
+        "2041-03-15",
+        "7975774a118789d2e47e3a96"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "",
-        "ZXEI21",
-        "BRZXEIDBS019",
+        "YDUQC3",
+        "BRYDUQDBS0E6",
+        "39044",
         "4",
-        "2",
-        "1031.560293",
-        "1032.076073",
-        "1032.591853",
+        "1040.478822",
+        "1040.900714",
+        "1041.323577",
         "",
         "",
         "",
         "",
         "",
         "",
-        "4128.3",
+        "40640927.49",
         "",
         "",
-        "a65dc50f06dcb70efc8fd4e5"
+        "17cc8da4f7b903ea90c7639e"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
-        "",
-        "ZXEI11",
-        "BRZXEIDBS001",
-        "4",
-        "2",
-        "1031.560293",
-        "1032.076073",
-        "1032.591853",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "4128.3",
-        "",
-        "",
-        "5137b03006ad60d6bac8ec35"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "BK BRASIL OPERAÇÃO E ASSESSORIA A RESTAURANTES S/A (*)",
-        "ZAMPA3",
-        "",
-        "0",
-        "0",
-        "",
-        "",
-        "",
-        "100.69",
-        "1038.036676",
-        "2.3233",
-        "2.55",
-        "2.05",
-        "",
-        "0.0",
-        "",
-        "2031-09-25",
-        "ffc74efa5e322087f96201a4"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*)",
         "YDUQA3",
         "",
@@ -2133,19 +1061,19 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "99.98",
-        "1041.298031",
-        "0.8034",
-        "0.8563",
-        "0.7571",
+        "1041.842323",
+        "0.8039",
+        "0.8719",
+        "0.7532",
         "",
         "0.0",
         "",
         "2031-08-25",
-        "52693fc7205400f42c80dc73"
+        "d6dab3341f8a39f794b5d957"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*)",
         "YDUQA2",
         "",
@@ -2154,20 +1082,20 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "",
-        "99.49",
-        "1062.383677",
-        "0.9147",
-        "1.1058",
-        "0.6089",
+        "99.59",
+        "1064.074606",
+        "0.8704",
+        "1.112",
+        "0.6119",
         "",
         "0.0",
         "",
         "2029-12-23",
-        "c97656063942b78493a945a7"
+        "682017e06ad2b3319fca237c"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*)",
         "YDUQA1",
         "",
@@ -2176,20 +1104,20 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "",
-        "100.8",
-        "1014.133742",
-        "0.8124",
-        "0.95",
-        "0.6967",
+        "100.79",
+        "1014.570718",
+        "0.8156",
+        "0.9507",
+        "0.676",
         "",
         "0.0",
         "",
         "2031-11-29",
-        "5e4bf2978560f742dc32ec0b"
+        "7f0d64a167bb4486df61304e"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*)",
         "YDUQA0",
         "",
@@ -2198,42 +1126,42 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "",
-        "100.81",
-        "1032.60515",
-        "0.7374",
-        "0.913",
+        "100.83",
+        "1033.32571",
+        "0.7272",
+        "0.9164",
         "0.55",
         "",
         "0.0",
         "",
         "2029-04-10",
-        "511f7616e833adf13db73c61"
+        "4f5017040302634c51a1be02"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*) (**)",
         "YDUQ18",
+        "BRYDUQDBS062",
+        "33264",
+        "10",
+        "1035.911308",
+        "1035.919077",
+        "1035.926846",
+        "100.45",
+        "1035.99476",
+        "0.6846",
+        "0.7663",
+        "0.5894",
         "",
-        "0",
-        "0",
-        "",
-        "",
-        "",
-        "100.44",
-        "1035.365385",
-        "0.6873",
-        "0.7544",
-        "0.5964",
-        "",
-        "0.0",
+        "34458812.18",
         "",
         "2030-06-02",
-        "e6018ac22a8f31f32804d655"
+        "f2ac1062972fa78779885dcd"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "YDUQS PARTICIPACOES S.A (*)",
         "YDUQ17",
         "",
@@ -2243,63 +1171,63 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "100.14",
-        "1007.359305",
-        "0.6246",
-        "0.77",
-        "0.4764",
+        "1007.901254",
+        "0.624",
+        "0.7688",
+        "0.4797",
         "",
         "0.0",
         "",
         "2027-11-29",
-        "a9cf2305ba23cc6fac2765b9"
+        "168e6fba83d3389f11ffd962"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
-        "",
-        "XVII14",
-        "BRXVIIDBS019",
-        "3296",
-        "4",
-        "912.928665",
-        "912.946924",
-        "912.965183",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "3009073.06",
-        "",
-        "",
-        "25828c76e1f245a4ee6509ee"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
         "XINGU RIO TRANSMISSORA DE ENERGIA S.A. (*)",
         "XNGU17",
+        "BRXNGUDBS049",
+        "794",
+        "4",
+        "1024.700423",
+        "1024.751661",
+        "1024.802899",
+        "91.86",
+        "1024.85341",
+        "7.0095",
         "",
-        "0",
-        "0",
         "",
         "",
-        "",
-        "91.84",
-        "1024.105341",
-        "7.0119",
-        "",
-        "",
-        "",
-        "0.0",
+        "813652.82",
         "",
         "2034-12-15",
-        "073bf5bcf3c586490ef13d2e"
+        "d04480f0b592f936f8349485"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
+        "",
+        "WNTY12",
+        "BRWNTYDBS020",
+        "578",
+        "2",
+        "1039.395192",
+        "1039.41598",
+        "1039.436768",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "600782.44",
+        "",
+        "",
+        "869a590aa245a3f209d18409"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
         "WIZ SOLUCOES E CORRETAGEM DE SEGUROS S.A. (*)",
         "WIZC12",
         "",
@@ -2308,20 +1236,20 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "",
-        "100.44",
-        "1062.20061",
-        "1.6143",
-        "1.8382",
-        "1.4716",
+        "100.45",
+        "1062.911526",
+        "1.6069",
+        "1.8014",
+        "1.4053",
         "",
         "0.0",
         "",
         "2030-01-29",
-        "bc192b9787bd7458d6ca9319"
+        "2388fd40afefd03e58e082ef"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "2026-12-15",
         "WINDEPAR HOLDING S. A.",
         "WDPR11",
         "",
@@ -2330,628 +1258,60 @@ window.PULSEFLAT_PREVIEWS = {
         "",
         "",
         "",
-        "101.42",
-        "597.229347",
-        "6.3932",
+        "101.37",
+        "597.341487",
+        "6.4304",
+        "6.6316",
+        "6.284",
+        "",
+        "0.0",
+        "",
+        "2028-12-15",
+        "451dd60f65c29231c4ac1cc4"
+      ],
+      [
+        "2026-12-17",
+        "2026-12-16",
+        "CM HOSPITALAR S.A. (*) (**)",
+        "VVEO16",
+        "",
+        "0",
+        "0",
+        "",
+        "",
+        "",
+        "66.08",
+        "672.710879",
+        "",
         "",
         "",
         "",
         "0.0",
         "",
-        "2028-12-15",
-        "3228b2d2e4b38fba984d3521"
-      ]
-    ]
-  },
-  "onu_pacto_global.csv": {
-    "headers": [
-      "data_captura",
-      "name",
-      "type",
-      "sector",
-      "country",
-      "joined_on",
-      "link"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "Enel Cien",
-        "Small or Medium-sized Enterprise",
-        "Conventional Electricity",
-        "Brazil",
-        "2005-08-23",
-        "https://unglobalcompact.org/what-is-gc/participants/2359-Enel-Cien"
+        "2034-01-30",
+        "adc45c0525561751b3be9031"
       ],
       [
+        "2026-12-17",
         "2026-12-16",
-        "Eletropaulo Metropolitana Eletricidade de Sao Paulo S/A",
-        "Company",
-        "Conventional Electricity",
-        "Brazil",
-        "2005-06-28",
-        "https://unglobalcompact.org/what-is-gc/participants/3230-Eletropaulo-Metropolitana-Eletricidade-de-Sao-Paulo-S-A"
-      ],
-      [
-        "2026-12-16",
-        "COPEL- Companhia Paranaense de Energia",
-        "Company",
-        "Conventional Electricity",
-        "Brazil",
-        "2001-07-26",
-        "https://unglobalcompact.org/what-is-gc/participants/2549-COPEL-Companhia-Paranaense-de-Energia"
-      ],
-      [
-        "2026-12-16",
-        "Samarco Mineracao S.A.",
-        "Company",
-        "Iron and Steel",
-        "Brazil",
-        "2002-08-31",
-        "https://unglobalcompact.org/what-is-gc/participants/8168-Samarco-Mineracao-S-A-"
-      ],
-      [
-        "2026-12-16",
-        "Suzano S/A",
-        "Company",
-        "Paper",
-        "Brazil",
-        "2003-01-07",
-        "https://unglobalcompact.org/what-is-gc/participants/8921-Suzano-S-A"
-      ],
-      [
-        "2026-12-16",
-        "FIEP - Federação das Indústrias do Estado do Paraná",
-        "Business Association",
+        "CM HOSPITALAR S.A. (*) (**)",
+        "VVEO15",
         "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/8364-FIEP-Federa-o-das-Ind-strias-do-Estado-do-Paran-"
-      ],
-      [
-        "2026-12-16",
-        "Instituto Ethos de Empresas e Responsibilidade Social",
-        "Business Association",
+        "0",
+        "0",
         "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/5314-Instituto-Ethos-de-Empresas-e-Responsibilidade-Social"
-      ],
-      [
-        "2026-12-16",
-        "Fundacao Dom Cabral",
-        "Civil Society Organization & Other",
         "",
-        "Brazil",
-        "2003-05-21",
-        "https://unglobalcompact.org/what-is-gc/participants/3921-Fundacao-Dom-Cabral"
-      ],
-      [
-        "2026-12-16",
-        "FIESP- Federacao das Industrias do Estado de Sao Paulo",
-        "Business Association",
         "",
-        "Brazil",
-        "2003-06-25",
-        "https://unglobalcompact.org/what-is-gc/participants/3733-FIESP-Federacao-das-Industrias-do-Estado-de-Sao-Paulo"
-      ],
-      [
-        "2026-12-16",
-        "GS1 Brasil - Associacao Brasileira de Automocao",
-        "Business Association",
+        "66.08",
+        "672.710879",
         "",
-        "Brazil",
-        "2003-06-25",
-        "https://unglobalcompact.org/what-is-gc/participants/3059-GS1-Brasil-Associacao-Brasileira-de-Automocao"
-      ],
-      [
-        "2026-12-16",
-        "Klabin S.A.",
-        "Company",
-        "Paper",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/5833-Klabin-S-A-"
-      ],
-      [
-        "2026-12-16",
-        "Grupo Pao de Acucar - Companhia Brasileira de Distribuicao",
-        "Company",
-        "Diversified Retailers",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/4651-Grupo-Pao-de-Acucar-Companhia-Brasileira-de-Distribuicao"
-      ],
-      [
-        "2026-12-16",
-        "Colegio Lacordaire Sant-Anna SC Ltda",
-        "Civil Society Organization & Other",
         "",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/2291-Colegio-Lacordaire-Sant-Anna-SC-Ltda"
-      ],
-      [
-        "2026-12-16",
-        "Copa Energia",
-        "Company",
-        "Gas Distribution",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/2543-Copa-Energia"
-      ],
-      [
-        "2026-12-16",
-        "Itau Unibanco SA",
-        "Company",
-        "Banks",
-        "Brazil",
-        "2003-06-27",
-        "https://unglobalcompact.org/what-is-gc/participants/1132-Itau-Unibanco-SA"
-      ]
-    ]
-  },
-  "yahoo_renda_fixa.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.243000030517578"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "^TNX",
-        "TREASURY_10Y",
-        "4.839000225067139"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "^TNX",
-        "TREASURY_10Y",
-        "4.859000205993652"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.242000102996826"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "^TNX",
-        "TREASURY_10Y",
-        "4.882999897003174"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.267000198364258"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "^TNX",
-        "TREASURY_10Y",
-        "4.928999900817871"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.302999973297119"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "^TNX",
-        "TREASURY_10Y",
-        "4.936999797821045"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.311999797821045"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "^TNX",
-        "TREASURY_10Y",
-        "5.004000186920166"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.367000102996826"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "^TNX",
-        "TREASURY_10Y",
-        "5.004000186920166"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "^TYX",
-        "TREASURY_30Y",
-        "5.366000175476074"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "^TNX",
-        "TREASURY_10Y",
-        "5.021999835968018"
-      ]
-    ]
-  },
-  "yahoo_indices_globais.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "48686.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "^NZ50",
-        "NZX_50",
-        "14197.6298828125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "^NZ50",
-        "NZX_50",
-        "14197.6298828125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "49258.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-13",
-        "^NZ50",
-        "NZX_50",
-        "14030.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "49236.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "^NZ50",
-        "NZX_50",
-        "14046.76953125"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "49788.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "^NZ50",
-        "NZX_50",
-        "14003.9599609375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "50453.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "^NZ50",
-        "NZX_50",
-        "14184.169921875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "49765.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "^NZ50",
-        "NZX_50",
-        "14091.7802734375"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "FTSEMIB.MI",
-        "FTSE_MIB_INDEX",
-        "49763.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-06",
-        "^NZ50",
-        "NZX_50",
-        "13991.8203125"
-      ]
-    ]
-  },
-  "yahoo_etfs.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.450000762939453"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "PREX11.SA",
-        "PREX11",
-        "54.02000045776367"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "PREX11.SA",
-        "PREX11",
-        "54.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.450000762939453"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "PREX11.SA",
-        "PREX11",
-        "53.7599983215332"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "PREX11.SA",
-        "PREX11",
-        "53.75"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "PREX11.SA",
-        "PREX11",
-        "53.7599983215332"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.350000381469727"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "PREX11.SA",
-        "PREX11",
-        "53.5099983215332"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.329999923706055"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "PREX11.SA",
-        "PREX11",
-        "53.63999938964844"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "LTBX11.SA",
-        "LTBX11",
-        "27.3700008392334"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "PREX11.SA",
-        "PREX11",
-        "53.54999923706055"
-      ]
-    ]
-  },
-  "yahoo_acoes_brasileiras.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6700000166893005"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "PASS3.SA",
-        "PASS3",
-        "22.5"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "PASS3.SA",
-        "PASS3",
-        "21.709999084472656"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6899999976158142"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "PASS3.SA",
-        "PASS3",
-        "21.920000076293945"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6700000166893005"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "PASS3.SA",
-        "PASS3",
-        "21.809999465942383"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6800000071525574"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "PASS3.SA",
-        "PASS3",
-        "22.469999313354492"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.6800000071525574"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "PASS3.SA",
-        "PASS3",
-        "23.229999542236328"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.75"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "PASS3.SA",
-        "PASS3",
-        "23.40999984741211"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "IFCM3.SA",
-        "IFCM3",
-        "0.7400000095367432"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "PASS3.SA",
-        "PASS3",
-        "24.079999923706055"
+        "",
+        "",
+        "0.0",
+        "",
+        "2034-01-30",
+        "ff942a6930a8c12e3efa190b"
       ]
     ]
   },
@@ -2984,7 +1344,7 @@ window.PULSEFLAT_PREVIEWS = {
         "907.052627",
         "912.677127",
         "90.19",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "3dbc7d00a1840804a78771aa"
@@ -3000,7 +1360,7 @@ window.PULSEFLAT_PREVIEWS = {
         "835.059565",
         "854.45421",
         "92.76",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "7a068838e42ee7a39fc891f9"
@@ -3016,7 +1376,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1018.473651",
         "1027.783288",
         "87.87",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "032162105a033d6ec3d8d6ed"
@@ -3032,7 +1392,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1343.905734",
         "1346.90726",
         "100.81",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "f57257ec562f92bcba63be47"
@@ -3048,7 +1408,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1061.460026",
         "1106.584568",
         "83.8",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "66897f95bb679537c1040fcd"
@@ -3064,7 +1424,7 @@ window.PULSEFLAT_PREVIEWS = {
         "452.882636",
         "454.586189",
         "128.79",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "794522d8feaa031890d82eb6"
@@ -3080,7 +1440,7 @@ window.PULSEFLAT_PREVIEWS = {
         "960.394143",
         "960.394143",
         "92.03",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "abcf6093bef51c27993a759c"
@@ -3096,7 +1456,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1091.671061",
         "1095.27",
         "93.54",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "cc3bd3c013f3b3820aac88c5"
@@ -3112,7 +1472,7 @@ window.PULSEFLAT_PREVIEWS = {
         "893.103516",
         "893.103516",
         "",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "86a812b1c2737719c55584e7"
@@ -3128,7 +1488,7 @@ window.PULSEFLAT_PREVIEWS = {
         "915.988624",
         "964.983963",
         "89",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "3bd655782adb0cff29dfbe0b"
@@ -3144,7 +1504,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1011.145296",
         "1011.145296",
         "",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "664beb6f618bb58b28fe1e21"
@@ -3160,7 +1520,7 @@ window.PULSEFLAT_PREVIEWS = {
         "884.101163",
         "884.101163",
         "85.34",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "5e757e9a61ac7af7b1755655"
@@ -3176,7 +1536,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1027.636951",
         "1027.636951",
         "97.19",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "6a1d28b159f094ca4a235a91"
@@ -3192,7 +1552,7 @@ window.PULSEFLAT_PREVIEWS = {
         "1068.368378",
         "1118.954706",
         "97.09",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "5591fae8c8a0fd2fbbf72f59"
@@ -3208,242 +1568,10 @@ window.PULSEFLAT_PREVIEWS = {
         "1105.092621",
         "1105.114723",
         "99.95",
-        "2026-12-16",
+        "2026-12-17",
         "debêntures___preços_de_negociação",
         "",
         "add6b95b27003ee83da6b98b"
-      ]
-    ]
-  },
-  "yahoo_fiis_fiagros.csv.gz": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.320000171661377"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.84000015258789"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.900001525878906"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.309999942779541"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.279998779296875"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.289999961853027"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.97999954223633"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.289999961853027"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.4900016784668"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.340000152587891"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "VCRA11.SA",
-        "VCRA11",
-        "47.33000183105469"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.5"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "VCRA11.SA",
-        "VCRA11",
-        "46.20000076293945"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "XPCA11.SA",
-        "XPCA11",
-        "6.590000152587891"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "VCRA11.SA",
-        "VCRA11",
-        "45.939998626708984"
-      ]
-    ]
-  },
-  "yahoo_acoes_internacionais.csv": {
-    "headers": [
-      "data_captura",
-      "data_referencia",
-      "codigo_ativo",
-      "label",
-      "preco_fechamento"
-    ],
-    "rows": [
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "UCG.MI",
-        "UCG.MI",
-        "77.13999938964844"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-15",
-        "PRX.AS",
-        "PRX.AS",
-        "32.3650016784668"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "PRX.AS",
-        "PRX.AS",
-        "32.540000915527344"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-14",
-        "UCG.MI",
-        "UCG.MI",
-        "78.43000030517578"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "PRX.AS",
-        "PRX.AS",
-        "32.22999954223633"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-11",
-        "UCG.MI",
-        "UCG.MI",
-        "77.69000244140625"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "PRX.AS",
-        "PRX.AS",
-        "31.450000762939453"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-10",
-        "UCG.MI",
-        "UCG.MI",
-        "79.20999908447266"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "PRX.AS",
-        "PRX.AS",
-        "32.01499938964844"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-09",
-        "UCG.MI",
-        "UCG.MI",
-        "80.80000305175781"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "PRX.AS",
-        "PRX.AS",
-        "31.350000381469727"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-08",
-        "UCG.MI",
-        "UCG.MI",
-        "79.0"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "PRX.AS",
-        "PRX.AS",
-        "31.1200008392334"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-07",
-        "UCG.MI",
-        "UCG.MI",
-        "77.51000213623047"
-      ],
-      [
-        "2026-12-16",
-        "2026-12-04",
-        "UCG.MI",
-        "UCG.MI",
-        "77.80999755859375"
       ]
     ]
   }
