@@ -5109,7 +5109,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ABEV3.SA",
-    "Valor": "15,57"
+    "Valor": "15,51"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5129,7 +5129,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ALOS3.SA",
-    "Valor": "26,80"
+    "Valor": "27,38"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5139,7 +5139,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "ALZR11.SA",
-    "Valor": "9,42"
+    "Valor": "9,56"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5169,7 +5169,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ASAI3.SA",
-    "Valor": "10,28"
+    "Valor": "10,68"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5189,7 +5189,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "B3SA3.SA",
-    "Valor": "14,66"
+    "Valor": "15,15"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5219,7 +5219,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBAS3.SA",
-    "Valor": "14,93"
+    "Valor": "15,31"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5229,7 +5229,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBDC3.SA",
-    "Valor": "12,33"
+    "Valor": "12,61"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5239,7 +5239,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BBDC4.SA",
-    "Valor": "13,49"
+    "Valor": "13,81"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5249,7 +5249,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BEEF3.SA",
-    "Valor": "3,92"
+    "Valor": "4,00"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5269,7 +5269,7 @@
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "BOVA11.SA",
-    "Valor": "160,30"
+    "Valor": "161,05"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5279,7 +5279,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BPAC11.SA",
-    "Valor": "53,17"
+    "Valor": "54,00"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5289,7 +5289,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BRAP4.SA",
-    "Valor": "15,04"
+    "Valor": "14,91"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5299,7 +5299,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "BRCO11.SA",
-    "Valor": "103,60"
+    "Valor": "103,99"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5309,7 +5309,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "BRKM5.SA",
-    "Valor": "1,68"
+    "Valor": "1,63"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5319,7 +5319,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "BTLG11.SA",
-    "Valor": "95,01"
+    "Valor": "94,89"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5359,7 +5359,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CMIG4.SA",
-    "Valor": "11,11"
+    "Valor": "11,13"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5369,7 +5369,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CMIN3.SA",
-    "Valor": "4,84"
+    "Valor": "5,04"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5399,7 +5399,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CPFE3.SA",
-    "Valor": "41,99"
+    "Valor": "42,39"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5429,7 +5429,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CSAN3.SA",
-    "Valor": "3,12"
+    "Valor": "3,23"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5439,7 +5439,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CSNA3.SA",
-    "Valor": "2,54"
+    "Valor": "2,67"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5459,7 +5459,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CVCB3.SA",
-    "Valor": "0,6100"
+    "Valor": "0,6200"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5479,7 +5479,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "CYRE3.SA",
-    "Valor": "20,03"
+    "Valor": "20,52"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5619,7 +5619,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EGIE3.SA",
-    "Valor": "25,47"
+    "Valor": "25,87"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5629,7 +5629,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ENEV3.SA",
-    "Valor": "27,15"
+    "Valor": "27,07"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5639,7 +5639,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ENGI11.SA",
-    "Valor": "50,00"
+    "Valor": "50,15"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5649,7 +5649,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EQTL3.SA",
-    "Valor": "34,79"
+    "Valor": "35,11"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5669,7 +5669,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "EZTC3.SA",
-    "Valor": "9,69"
+    "Valor": "9,85"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5739,7 +5739,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "FLRY3.SA",
-    "Valor": "21,03"
+    "Valor": "21,36"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5759,7 +5759,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "GGBR4.SA",
-    "Valor": "23,58"
+    "Valor": "23,57"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5779,7 +5779,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "HAPV3.SA",
-    "Valor": "5,33"
+    "Valor": "5,58"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5809,7 +5809,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "HGLG11.SA",
-    "Valor": "142,70"
+    "Valor": "141,00"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5819,7 +5819,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "HGRU11.SA",
-    "Valor": "112,65"
+    "Valor": "113,63"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5839,7 +5839,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "HYPE3.SA",
-    "Valor": "22,68"
+    "Valor": "22,96"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5869,7 +5869,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "IGTI11.SA",
-    "Valor": "22,58"
+    "Valor": "23,02"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5901,7 +5901,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "IRBR3.SA",
-    "Valor": "61,83"
+    "Valor": "63,00"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5911,7 +5911,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ITSA4.SA",
-    "Valor": "12,43"
+    "Valor": "12,62"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5921,7 +5921,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "ITUB4.SA",
-    "Valor": "37,61"
+    "Valor": "37,97"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5931,7 +5931,7 @@
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "IVVB11.SA",
-    "Valor": "450,64"
+    "Valor": "454,00"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5951,7 +5951,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "JHSF3.SA",
-    "Valor": "9,41"
+    "Valor": "9,56"
   },
   {
     "data_referencia": "2026-12-16",
@@ -5991,7 +5991,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "KLBN11.SA",
-    "Valor": "13,60"
+    "Valor": "13,87"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6011,7 +6011,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "KNCR11.SA",
-    "Valor": "100,19"
+    "Valor": "99,98"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6021,7 +6021,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "KNIP11.SA",
-    "Valor": "84,85"
+    "Valor": "84,83"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6051,7 +6051,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "LOGN3.SA",
-    "Valor": "26,89"
+    "Valor": "26,63"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6071,7 +6071,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "LREN3.SA",
-    "Valor": "8,80"
+    "Valor": "8,90"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6101,7 +6101,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MDIA3.SA",
-    "Valor": "15,52"
+    "Valor": "15,54"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6121,7 +6121,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MGLU3.SA",
-    "Valor": "8,81"
+    "Valor": "8,55"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6141,7 +6141,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MRVE3.SA",
-    "Valor": "5,05"
+    "Valor": "5,16"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6161,7 +6161,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "MULT3.SA",
-    "Valor": "27,51"
+    "Valor": "27,96"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6171,7 +6171,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "MXRF11.SA",
-    "Valor": "8,42"
+    "Valor": "8,39"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6251,7 +6251,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PCAR3.SA",
-    "Valor": "4,11"
+    "Valor": "4,20"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6271,7 +6271,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PETR3.SA",
-    "Valor": "43,79"
+    "Valor": "43,92"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6281,7 +6281,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PETR4.SA",
-    "Valor": "39,04"
+    "Valor": "38,91"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6321,7 +6321,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "PRIO3.SA",
-    "Valor": "54,33"
+    "Valor": "54,50"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6351,7 +6351,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "PVBI11.SA",
-    "Valor": "57,90"
+    "Valor": "58,10"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6381,7 +6381,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "QUAL3.SA",
-    "Valor": "1,70"
+    "Valor": "1,72"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6391,7 +6391,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RADL3.SA",
-    "Valor": "15,97"
+    "Valor": "16,66"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6401,7 +6401,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RECV3.SA",
-    "Valor": "9,01"
+    "Valor": "9,39"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6411,7 +6411,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "RENT3.SA",
-    "Valor": "28,29"
+    "Valor": "28,12"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6431,7 +6431,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SANB11.SA",
-    "Valor": "26,20"
+    "Valor": "25,85"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6451,7 +6451,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SBSP3.SA",
-    "Valor": "27,50"
+    "Valor": "27,80"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6491,7 +6491,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SLCE3.SA",
-    "Valor": "17,22"
+    "Valor": "17,67"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6501,7 +6501,7 @@
     "dataset_label": "Yahoo ETFs",
     "categoria": "ETFs & Setoriais",
     "metrica": "SMAL11.SA",
-    "Valor": "98,59"
+    "Valor": "99,90"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6521,7 +6521,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SMTO3.SA",
-    "Valor": "15,65"
+    "Valor": "15,70"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6541,7 +6541,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "SUZB3.SA",
-    "Valor": "48,47"
+    "Valor": "47,92"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6551,7 +6551,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TAEE11.SA",
-    "Valor": "38,34"
+    "Valor": "38,59"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6591,7 +6591,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TEND3.SA",
-    "Valor": "14,67"
+    "Valor": "16,42"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6601,7 +6601,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "TIMS3.SA",
-    "Valor": "21,37"
+    "Valor": "21,20"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6641,7 +6641,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "UGPA3.SA",
-    "Valor": "30,54"
+    "Valor": "31,21"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6691,7 +6691,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "USIM5.SA",
-    "Valor": "4,40"
+    "Valor": "4,69"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6711,7 +6711,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VALE3.SA",
-    "Valor": "55,20"
+    "Valor": "54,59"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6721,7 +6721,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VBBR3.SA",
-    "Valor": "31,40"
+    "Valor": "32,24"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6751,7 +6751,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "VISC11.SA",
-    "Valor": "97,14"
+    "Valor": "97,86"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6761,7 +6761,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "VIVT3.SA",
-    "Valor": "34,96"
+    "Valor": "34,95"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6781,7 +6781,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "WEGE3.SA",
-    "Valor": "46,54"
+    "Valor": "46,67"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6841,7 +6841,7 @@
     "dataset_label": "Yahoo FIIs e Fiagros",
     "categoria": "FIIs e Fiagros",
     "metrica": "XPML11.SA",
-    "Valor": "85,58"
+    "Valor": "85,95"
   },
   {
     "data_referencia": "2026-12-16",
@@ -6851,7 +6851,7 @@
     "dataset_label": "Yahoo Ações Brasileiras",
     "categoria": "Ações Brasileiras (B3)",
     "metrica": "YDUQ3.SA",
-    "Valor": "10,90"
+    "Valor": "10,89"
   },
   {
     "data_referencia": "2026-12-16",
@@ -7041,7 +7041,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1245"
+    "Valor": "0,1275"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7061,7 +7061,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6410"
+    "Valor": "0,6415"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7071,7 +7071,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,87"
+    "Valor": "5,91"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7081,7 +7081,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "433,92"
+    "Valor": "435,03"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7091,7 +7091,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "BRL=X",
-    "Valor": "5,7613"
+    "Valor": "5,7594"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7101,7 +7101,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "45.061"
+    "Valor": "45.647"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7111,7 +7111,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CHFBRL=X",
-    "Valor": "6,6002"
+    "Valor": "6,6255"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7121,7 +7121,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CLPBRL=X",
-    "Valor": "0,0056"
+    "Valor": "0,0057"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7131,7 +7131,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CNYBRL=X",
-    "Valor": "0,8578"
+    "Valor": "0,8582"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7151,7 +7151,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0455"
+    "Valor": "0,0457"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7161,7 +7161,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5506"
+    "Valor": "0,5590"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7171,7 +7171,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.404"
+    "Valor": "1.428"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7181,7 +7181,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURBRL=X",
-    "Valor": "6,1515"
+    "Valor": "6,1605"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7191,7 +7191,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0678"
+    "Valor": "1,0703"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7201,7 +7201,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPBRL=X",
-    "Valor": "7,3558"
+    "Valor": "7,3605"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7211,7 +7211,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,2769"
+    "Valor": "1,2784"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7221,7 +7221,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,42"
+    "Valor": "1,44"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7231,7 +7231,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "JPYBRL=X",
-    "Valor": "0,0354"
+    "Valor": "0,0355"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7241,7 +7241,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,36"
+    "Valor": "7,44"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7251,7 +7251,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "39,97"
+    "Valor": "40,55"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7261,7 +7261,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "MXNBRL=X",
-    "Valor": "0,2880"
+    "Valor": "0,2892"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7271,7 +7271,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,29"
+    "Valor": "2,32"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7281,7 +7281,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0643"
+    "Valor": "0,0644"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7301,7 +7301,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "55,98"
+    "Valor": "56,80"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7311,7 +7311,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2800"
+    "Valor": "0,2782"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7321,7 +7321,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4462"
+    "Valor": "1,4449"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7331,7 +7331,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8732"
+    "Valor": "0,8691"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7341,7 +7341,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,7135"
+    "Valor": "6,6955"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7351,7 +7351,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDINR=X",
-    "Valor": "92,2050"
+    "Valor": "92,0900"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7361,7 +7361,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "162,1680"
+    "Valor": "161,9150"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7371,7 +7371,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,9540"
+    "Valor": "19,8800"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7381,7 +7381,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1180"
+    "Valor": "0,1186"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7391,7 +7391,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,7544"
+    "Valor": "0,7628"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7411,7 +7411,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^HSI",
-    "Valor": "21.920"
+    "Valor": "21.873"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7421,7 +7421,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^JKSE",
-    "Valor": "5.080"
+    "Valor": "5.061"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7431,7 +7431,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KLSE",
-    "Valor": "1.513"
+    "Valor": "1.512"
   },
   {
     "data_referencia": "2026-12-17",
@@ -7461,7 +7461,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^STI",
-    "Valor": "4.697"
+    "Valor": "4.688"
   },
   {
     "data_referencia": "2026-12-17",
