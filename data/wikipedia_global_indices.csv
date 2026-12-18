@@ -637,6 +637,7 @@ data_captura,codigo_ativo,nome_ativo,indice_origem
 2026-12-18,ABDN.L,Aberdeen Group,FTSE 100
 2026-12-18,ADM.L,Admiral Group,FTSE 100
 2026-12-18,AAF.L,Airtel Africa,FTSE 100
+2026-12-18,AMC.L,Airtel Mobile Commerce,FTSE 100
 2026-12-18,ALW.L,Alliance Witan,FTSE 100
 2026-12-18,AAL.L,Anglo American plc,FTSE 100
 2026-12-18,ANTO.L,Antofagasta plc,FTSE 100
@@ -679,7 +680,6 @@ data_captura,codigo_ativo,nome_ativo,indice_origem
 2026-12-18,HWDN.L,Howdens Joinery,FTSE 100
 2026-12-18,HSBA.L,HSBC,FTSE 100
 2026-12-18,ICG.L,ICG,FTSE 100
-2026-12-18,IGG.L,IG Group,FTSE 100
 2026-12-18,IHG.L,IHG Hotels & Resorts,FTSE 100
 2026-12-18,IMI.L,IMI,FTSE 100
 2026-12-18,IMB.L,Imperial Brands,FTSE 100
