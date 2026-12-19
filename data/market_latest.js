@@ -8,7 +8,7 @@ window.PULSEFLAT_MARKET_LATEST = [
   {
     "label": "SELIC",
     "value": "13,65%",
-    "reference_date": "2026-12-17",
+    "reference_date": "2026-12-18",
     "type": "neutral"
   },
   {
