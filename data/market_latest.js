@@ -39,15 +39,15 @@ window.PULSEFLAT_MARKET_LATEST = [
   },
   {
     "label": "IBOVESPA",
-    "value": "165.026",
-    "reference_date": "2026-12-17",
+    "value": "165.061",
+    "reference_date": "2026-12-18",
     "type": "up",
-    "change": "+0,87%"
+    "change": "+0,02%"
   },
   {
     "label": "IMA-GERAL",
-    "value": "10.868,75",
-    "reference_date": "2026-12-17",
+    "value": "10.876,83",
+    "reference_date": "2026-12-18",
     "type": "neutral"
   }
 ];
