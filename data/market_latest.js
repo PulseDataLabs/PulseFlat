@@ -25,17 +25,17 @@ window.PULSEFLAT_MARKET_LATEST = [
   },
   {
     "label": "PTAX USD Venda",
-    "value": "5,6807",
-    "reference_date": "2026-12-18",
+    "value": "5,6759",
+    "reference_date": "2026-12-21",
     "type": "down",
-    "change": "-0,78%"
+    "change": "-0,08%"
   },
   {
     "label": "PTAX USD Compra",
-    "value": "5,6801",
-    "reference_date": "2026-12-18",
+    "value": "5,6753",
+    "reference_date": "2026-12-21",
     "type": "down",
-    "change": "-0,78%"
+    "change": "-0,08%"
   },
   {
     "label": "IBOVESPA",
