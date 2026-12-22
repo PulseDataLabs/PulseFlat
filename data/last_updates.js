@@ -5,15 +5,11 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bcb_ptax.csv": {
     "min": "2020-01-02",
-    "max": "2026-12-21"
+    "max": "2026-12-22"
   },
   "cvm_cadastro_companhias_abertas.csv": {
     "min": "2026-12-22",
     "max": "2026-12-22"
-  },
-  "bacen_cadastro_instituicoes.csv.gz": {
-    "min": "2020-03-31",
-    "max": "2026-09-30"
   },
   "bcb_sgs.csv": {
     "min": "2020-01-01",
@@ -27,13 +23,13 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2020-01-02",
     "max": "2026-12-21"
   },
-  "bacen_parcelas_capital_basileia.csv.gz": {
-    "min": "2026-06-05",
-    "max": "2026-12-22"
-  },
   "debentures_emissoes_caracteristicas_api.csv": {
     "min": "2026-12-21",
     "max": "2026-12-21"
+  },
+  "bacen_parcelas_capital_basileia.csv.gz": {
+    "min": "2026-06-05",
+    "max": "2026-12-22"
   },
   "fred_brazil_export_commodities.csv.gz": {
     "min": "2020-01-01",
@@ -41,11 +37,15 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_brazil_macro_fx_and_cycles.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-18"
+    "max": "2026-12-21"
   },
   "fred_global_liquidity_credit_spreads.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-18"
+    "max": "2026-12-21"
+  },
+  "registro_fundo_classe.csv.gz": {
+    "min": "2026-12-22",
+    "max": "2026-12-22"
   },
   "fred_us_macro_indicators.csv.gz": {
     "min": "2020-01-01",
@@ -62,10 +62,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   "ipea_calendario.csv": {
     "min": "1970-01-01",
     "max": "2030-12-01"
-  },
-  "registro_fundo_classe.csv.gz": {
-    "min": "2026-12-22",
-    "max": "2026-12-22"
   },
   "ipea_comercio_exterior.csv": {
     "min": "1977-01-01",
@@ -99,20 +95,20 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "1900-01-02",
     "max": "2026-12-21"
   },
-  "cvm_fundos_informe_diario.csv.gz": {
-    "min": "2026-12-01",
-    "max": "2026-12-21"
+  "onu_pacto_global.csv": {
+    "min": "2026-12-22",
+    "max": "2026-12-22"
   },
   "yahoo_cambio_moedas.csv": {
     "min": "2026-05-01",
     "max": "2026-12-22"
   },
-  "onu_pacto_global.csv": {
-    "min": "2026-12-22",
-    "max": "2026-12-22"
-  },
   "yahoo_commodities.csv": {
     "min": "2026-05-28",
+    "max": "2026-12-21"
+  },
+  "cvm_fundos_informe_diario.csv.gz": {
+    "min": "2026-12-01",
     "max": "2026-12-21"
   },
   "yahoo_criptoativos.csv": {
@@ -123,20 +119,20 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-09-11",
     "max": "2026-12-21"
   },
-  "yahoo_indices_globais.csv": {
-    "min": "2026-05-28",
-    "max": "2026-12-22"
-  },
-  "yahoo_renda_fixa.csv": {
-    "min": "2026-05-29",
-    "max": "2026-12-21"
-  },
   "yahoo_acoes_brasileiras.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-22"
   },
   "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
     "min": "2020-01-02",
+    "max": "2026-12-21"
+  },
+  "yahoo_indices_globais.csv": {
+    "min": "2026-05-28",
+    "max": "2026-12-22"
+  },
+  "yahoo_renda_fixa.csv": {
+    "min": "2026-05-29",
     "max": "2026-12-21"
   },
   "yahoo_etfs.csv.gz": {
