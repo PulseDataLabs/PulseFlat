@@ -721,3 +721,7 @@ data_captura,data_referencia,estrategia_coleta,indice,mes_referencia,tipo_projec
 2026-12-21,2026-12-01,scraping_indicadores,IGP-M,dez/26,corrente,0.38,Projeção ANBIMA corrente,,
 2026-12-21,2026-12-01,scraping_indicadores,IPCA,dez/26,fechado,0.78,Var % mês fechado,,
 2026-12-21,2026-12-01,scraping_indicadores,IPCA,dez/26,corrente,0.78,Projeção ANBIMA corrente,,
+2026-12-22,2026-12-01,scraping_indicadores,IGP-M,dez/26,fechado,0.38,Var % mês fechado,,
+2026-12-22,2026-12-01,scraping_indicadores,IGP-M,dez/26,corrente,0.38,Projeção ANBIMA corrente,,
+2026-12-22,2026-12-01,scraping_indicadores,IPCA,dez/26,fechado,0.78,Var % mês fechado,,
+2026-12-22,2026-12-01,scraping_indicadores,IPCA,dez/26,corrente,0.78,Projeção ANBIMA corrente,,
