@@ -2,7 +2,7 @@
   {
     "label": "CDI",
     "value": "13,65%",
-    "reference_date": "2026-12-21",
+    "reference_date": "2026-12-22",
     "type": "neutral"
   },
   {
@@ -40,14 +40,14 @@
   {
     "label": "IBOVESPA",
     "value": "167.388",
-    "reference_date": "2026-12-21",
-    "type": "up",
-    "change": "+1,41%"
+    "reference_date": "2026-12-22",
+    "type": "neutral",
+    "change": "+0,00%"
   },
   {
     "label": "IMA-GERAL",
-    "value": "10.882,58",
-    "reference_date": "2026-12-21",
+    "value": "10.895,69",
+    "reference_date": "2026-12-22",
     "type": "neutral"
   }
 ]
