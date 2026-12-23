@@ -319,6 +319,7 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,OMNI S/A CREDITO FINANCIAMENTO E INVESTIMENTO,Company,Consumer Lending,Brazil,2025-06-09,https://unglobalcompact.org/what-is-gc/participants/188607-OMNI-S-A-CREDITO-FINANCIAMENTO-E-INVESTIMENTO
 2026-12-23,Ouvidor Digtial,Small or Medium-sized Enterprise,Computer Services,Brazil,2025-06-09,https://unglobalcompact.org/what-is-gc/participants/188731-Ouvidor-Digtial
 2026-12-23,CNH,Company,Machinery: Agricultural,Brazil,2025-06-05,https://unglobalcompact.org/what-is-gc/participants/188603-CNH
+2026-12-23,Companhia Têxtil de Castanhal,Company,Textile Products,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/187903-Companhia-T-xtil-de-Castanhal
 2026-12-23,ADKL ZELLER ELETRO SISTEMAS LTDA,Small or Medium-sized Enterprise,Electrical Components,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/182786-ADKL-ZELLER-ELETRO-SISTEMAS-LTDA
 2026-12-23,Clarke Modet Propriedade Intelectual Ltda,Small or Medium-sized Enterprise,Professional Business Support Services,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/187702-Clarke-Modet-Propriedade-Intelectual-Ltda
 2026-12-23,Associação Pinacoteca Arte e Cultura - APAC,Company,Education Services,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/187788-Associa-o-Pinacoteca-Arte-e-Cultura-APAC
@@ -327,7 +328,6 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,XS5 Administradora de Consórcio SA,Small or Medium-sized Enterprise,,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/188033-XS5-Administradora-de-Cons-rcio-SA
 2026-12-23,BT Logística Integrada Ltda.,Small or Medium-sized Enterprise,Transportation Services,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/188035-BT-Log-stica-Integrada-Ltda-
 2026-12-23,Canal Companhia de Securitização,Small or Medium-sized Enterprise,Consumer Lending,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/188194-Canal-Companhia-de-Securitiza-o
-2026-12-23,Companhia Têxtil de Castanhal,Company,Textile Products,Brazil,2025-05-29,https://unglobalcompact.org/what-is-gc/participants/187903-Companhia-T-xtil-de-Castanhal
 2026-12-23,VTC Operadora Logística Ltda.,Company,Industrial Suppliers,Brazil,2025-05-27,https://unglobalcompact.org/what-is-gc/participants/149521-VTC-Operadora-Log-stica-Ltda-
 2026-12-23,"SAVIN, PAIVA ADVOGADOS",Small or Medium-sized Enterprise,,Brazil,2025-05-23,https://unglobalcompact.org/what-is-gc/participants/185713-SAVIN-PAIVA-ADVOGADOS
 2026-12-23,PRINTRIO COMUNICAÇÃO EMPRESARIAL LTDA,Small or Medium-sized Enterprise,Media Agencies,Brazil,2025-05-23,https://unglobalcompact.org/what-is-gc/participants/185975-PRINTRIO-COMUNICA-O-EMPRESARIAL-LTDA
@@ -453,11 +453,11 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,Beckhauser Industria e Comercio de Equipamentos Pecuários LTDA,Small or Medium-sized Enterprise,Diversified Industrials,Brazil,2025-01-13,https://unglobalcompact.org/what-is-gc/participants/169651-Beckhauser-Industria-e-Comercio-de-Equipamentos-Pecu-rios-LTDA
 2026-12-23,Onze Marketing Comunicação,Small or Medium-sized Enterprise,Media Agencies,Brazil,2025-01-13,https://unglobalcompact.org/what-is-gc/participants/169653-Onze-Marketing-Comunica-o
 2026-12-23,Elevadores Atlas Schindler Ltda.,Company,Machinery: Industrial,Brazil,2025-01-13,https://unglobalcompact.org/what-is-gc/participants/169619-Elevadores-Atlas-Schindler-Ltda-
+2026-12-23,Mac Laren Oil,Company,Oil Equipment and Services,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169222-Mac-Laren-Oil
 2026-12-23,Câmara de Comércio Indústria e Agropecuária Índia Brasil,Small or Medium-sized Enterprise,Professional Business Support Services,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/168980-C-mara-de-Com-rcio-Ind-stria-e-Agropecu-ria-ndia-Brasil
 2026-12-23,PORTO PIAUÍ,Small or Medium-sized Enterprise,Marine Transportation,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169034-PORTO-PIAU-
 2026-12-23,PREA LOTEAMENTO E POUSADA LTDA,Small or Medium-sized Enterprise,Hotels and Motels,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169070-PREA-LOTEAMENTO-E-POUSADA-LTDA
 2026-12-23,BRAVA ENERGIA S.A.,Company,Oil: Crude Producers,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169217-BRAVA-ENERGIA-S-A-
-2026-12-23,Mac Laren Oil,Company,Oil Equipment and Services,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169222-Mac-Laren-Oil
 2026-12-23,GIMI BONOMI LATIN AMERICA S/A,Small or Medium-sized Enterprise,Electrical Components,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169252-GIMI-BONOMI-LATIN-AMERICA-S-A
 2026-12-23,PROVIDER SOLUCOES TECNOLOGICAS LTDA,Company,Professional Business Support Services,Brazil,2025-01-09,https://unglobalcompact.org/what-is-gc/participants/169305-PROVIDER-SOLUCOES-TECNOLOGICAS-LTDA
 2026-12-23,ZURICH MINAS BRASIL SEGUROS S.A,Company,Full Line Insurance,Brazil,2024-12-18,https://unglobalcompact.org/what-is-gc/participants/169167-ZURICH-MINAS-BRASIL-SEGUROS-S-A
@@ -938,6 +938,7 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,Instituto Democracia e Sustentabilidae (IDS),Civil Society Organization & Other,,Brazil,2023-06-05,https://unglobalcompact.org/what-is-gc/participants/141397-Instituto-Democracia-e-Sustentabilidae-IDS-
 2026-12-23,"Instituto Brasileiro de Petroleo, Gas e Biocombustiveis (IBP)",Business Association,,Brazil,2023-06-05,https://unglobalcompact.org/what-is-gc/participants/158369-Instituto-Brasileiro-de-Petroleo-Gas-e-Biocombustiveis-IBP-
 2026-12-23,SESC/ARRJ - SERVIÇO SOCIAL DO COMÉRCIO - ADMINISTRAÇÃO REGIONAL DO RIO DE JANEIRO,Business Association,,Brazil,2023-06-01,https://unglobalcompact.org/what-is-gc/participants/150596-SESC-ARRJ-SERVI-O-SOCIAL-DO-COM-RCIO-ADMINISTRA-O-REGIONAL-DO-RIO-DE-JANEIRO
+2026-12-23,Liton Chemicals,Small or Medium-sized Enterprise,Specialty Chemicals,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/158062-Liton-Chemicals
 2026-12-23,Industria e Comercio Gráfica Conselheiro LTDA,Small or Medium-sized Enterprise,Containers and Packaging,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/154460-Industria-e-Comercio-Gr-fica-Conselheiro-LTDA
 2026-12-23,Vokkan Participações S/A,Small or Medium-sized Enterprise,Construction,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/155450-Vokkan-Participa-es-S-A
 2026-12-23,Quantika Ecossistema de Inovação,Small or Medium-sized Enterprise,Computer Services,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/157439-Quantika-Ecossistema-de-Inova-o
@@ -947,7 +948,6 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,UNICO,Company,Software,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/157912-UNICO
 2026-12-23,LDV RECICLAGEM LTDA,Small or Medium-sized Enterprise,Plastics,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/157938-LDV-RECICLAGEM-LTDA
 2026-12-23,Vero SA,Company,Telecommunications Services,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/157961-Vero-SA
-2026-12-23,Liton Chemicals,Small or Medium-sized Enterprise,Specialty Chemicals,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/158062-Liton-Chemicals
 2026-12-23,HBR Realty Empreendimentos Imobiliários S.A,Small or Medium-sized Enterprise,Real Estate Holding and Development,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/158147-HBR-Realty-Empreendimentos-Imobili-rios-S-A
 2026-12-23,Sicoob Central Unicoob,Company,Consumer Lending,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/158237-Sicoob-Central-Unicoob
 2026-12-23,Daycoval Seguros,Small or Medium-sized Enterprise,Full Line Insurance,Brazil,2023-05-30,https://unglobalcompact.org/what-is-gc/participants/158331-Daycoval-Seguros
@@ -1160,6 +1160,7 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,Hinode Group,Company,Cosmetics,Brazil,2022-07-14,https://unglobalcompact.org/what-is-gc/participants/153018-Hinode-Group
 2026-12-23,Adonai Química S.A.,Small or Medium-sized Enterprise,Chemicals: Diversified,Brazil,2022-07-14,https://unglobalcompact.org/what-is-gc/participants/153115-Adonai-Qu-mica-S-A-
 2026-12-23,ZUM BRAZIL EVENTOS,Small or Medium-sized Enterprise,Travel and Tourism,Brazil,2022-07-12,https://unglobalcompact.org/what-is-gc/participants/152263-ZUM-BRAZIL-EVENTOS
+2026-12-23,GUARANI PLAST IND. EMB. LTDA.,Company,Plastics,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152348-GUARANI-PLAST-IND-EMB-LTDA-
 2026-12-23,Mars Brasil,Company,Food Products,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/150618-Mars-Brasil
 2026-12-23,JOST Brasil Sistemas Automotivos Ltda,Company,Auto Parts,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/151009-JOST-Brasil-Sistemas-Automotivos-Ltda
 2026-12-23,Fontana S.A.,Small or Medium-sized Enterprise,Specialty Chemicals,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/151041-Fontana-S-A-
@@ -1178,7 +1179,6 @@ data_captura,name,type,sector,country,joined_on,link
 2026-12-23,ID Logistics Brasil,Company,Delivery Services,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152192-ID-Logistics-Brasil
 2026-12-23,State Grid Brazil Holding,Company,Conventional Electricity,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152193-State-Grid-Brazil-Holding
 2026-12-23,AMINO QUIMICA LTDA.,Small or Medium-sized Enterprise,Specialty Chemicals,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152224-AMINO-QUIMICA-LTDA-
-2026-12-23,GUARANI PLAST IND. EMB. LTDA.,Company,Plastics,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152348-GUARANI-PLAST-IND-EMB-LTDA-
 2026-12-23,gtm cenografia,Small or Medium-sized Enterprise,Construction,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152617-gtm-cenografia
 2026-12-23,TROC,Small or Medium-sized Enterprise,Diversified Retailers,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152771-TROC
 2026-12-23,Auren Energia S/A,Company,Alternative Electricity,Brazil,2022-07-11,https://unglobalcompact.org/what-is-gc/participants/152798-Auren-Energia-S-A
