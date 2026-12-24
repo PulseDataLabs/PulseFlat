@@ -6709,7 +6709,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1296"
+    "Valor": "0,1283"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6729,7 +6729,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6520"
+    "Valor": "0,6519"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6739,7 +6739,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,91"
+    "Valor": "5,90"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6749,7 +6749,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "459,23"
+    "Valor": "457,53"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6769,7 +6769,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "48.562"
+    "Valor": "48.342"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6869,7 +6869,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0497"
+    "Valor": "0,0493"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6889,7 +6889,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5560"
+    "Valor": "0,5500"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6929,7 +6929,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.545"
+    "Valor": "1.533"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6949,7 +6949,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0712"
+    "Valor": "1,0710"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7009,7 +7009,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,2801"
+    "Valor": "1,2796"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7039,7 +7039,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,45"
+    "Valor": "1,43"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7091,7 +7091,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,82"
+    "Valor": "7,77"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7101,7 +7101,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "42,03"
+    "Valor": "41,98"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7121,7 +7121,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,19"
+    "Valor": "2,18"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7141,7 +7141,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0655"
+    "Valor": "0,0645"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7231,7 +7231,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "60,19"
+    "Valor": "59,76"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7261,7 +7261,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2868"
+    "Valor": "0,2865"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7281,7 +7281,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4344"
+    "Valor": "1,4346"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7291,7 +7291,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8619"
+    "Valor": "0,8624"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7301,7 +7301,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,6684"
+    "Valor": "6,6693"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7321,7 +7321,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "161,8680"
+    "Valor": "161,9290"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7331,7 +7331,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,8230"
+    "Valor": "19,8436"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7341,7 +7341,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1183"
+    "Valor": "0,1174"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7351,7 +7351,7 @@ window.PULSEFLAT_PIVOTED = [
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,8035"
+    "Valor": "0,7972"
   },
   {
     "data_referencia": "2026-12-24",
