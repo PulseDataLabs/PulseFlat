@@ -8,7 +8,7 @@ window.PULSEFLAT_MARKET_LATEST = [
   {
     "label": "SELIC",
     "value": "13,65%",
-    "reference_date": "2026-12-22",
+    "reference_date": "2026-12-23",
     "type": "neutral"
   },
   {
@@ -39,10 +39,10 @@ window.PULSEFLAT_MARKET_LATEST = [
   },
   {
     "label": "IBOVESPA",
-    "value": "167.388",
+    "value": "165.945",
     "reference_date": "2026-12-22",
-    "type": "neutral",
-    "change": "+0,00%"
+    "type": "down",
+    "change": "-0,86%"
   },
   {
     "label": "IMA-GERAL",
