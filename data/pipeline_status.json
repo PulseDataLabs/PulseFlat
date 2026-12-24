@@ -1,670 +1,662 @@
 {
-  "timestamp": "2026-12-24T08:33:39.160486",
-  "elapsed_seconds": 394.46710085868835,
-  "status": "warning",
+  "timestamp": "2026-12-24T13:28:50.672759",
+  "elapsed_seconds": 484.9380600452423,
+  "status": "error",
   "summary": {
     "total": 108,
-    "success": 108,
-    "failed": 0,
-    "drifts": 1
+    "success": 94,
+    "failed": 14,
+    "drifts": 0
   },
   "scrapers": {
     "onu_pacto_global": {
       "status": "success",
-      "elapsed_seconds": 52.00782656669617,
+      "elapsed_seconds": 56.069941997528076,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indicadores": {
       "status": "success",
-      "elapsed_seconds": 1.8274879455566406,
+      "elapsed_seconds": 2.7169430255889893,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_projecoes": {
       "status": "success",
-      "elapsed_seconds": 2.4116129875183105,
+      "elapsed_seconds": 3.3838508129119873,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_titulos_publicos": {
       "status": "success",
-      "elapsed_seconds": 2.3142147064208984,
+      "elapsed_seconds": 4.103424549102783,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_debentures": {
       "status": "success",
-      "elapsed_seconds": 12.885774612426758,
+      "elapsed_seconds": 18.360175848007202,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_ima_completo": {
       "status": "success",
-      "elapsed_seconds": 1.5482423305511475,
+      "elapsed_seconds": 26.876768350601196,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_550": {
       "status": "success",
-      "elapsed_seconds": 7.099653244018555,
+      "elapsed_seconds": 9.2538321018219,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_idka": {
       "status": "success",
-      "elapsed_seconds": 6.251780271530151,
+      "elapsed_seconds": 7.647006511688232,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_ranking_global": {
       "status": "success",
-      "elapsed_seconds": 8.505084991455078,
+      "elapsed_seconds": 14.180451393127441,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_matriz_probabilidade_resgate": {
       "status": "success",
-      "elapsed_seconds": 3.5667226314544678,
+      "elapsed_seconds": 5.792589902877808,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indice_imab": {
       "status": "success",
-      "elapsed_seconds": 75.00487017631531,
+      "elapsed_seconds": 71.47276473045349,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "debentures_emissoes_caracteristicas": {
       "status": "success",
-      "elapsed_seconds": 45.62034630775452,
+      "elapsed_seconds": 64.55465006828308,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "debentures_mercado_secundario_precos_negociacao": {
       "status": "success",
-      "elapsed_seconds": 224.11098289489746,
+      "elapsed_seconds": 312.01241660118103,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_fiis": {
-      "status": "success",
-      "elapsed_seconds": 4.182548761367798,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 2.5771188735961914,
+      "error": "SystemExit(1)",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_etfs": {
       "status": "success",
-      "elapsed_seconds": 3.491959810256958,
+      "elapsed_seconds": 5.150070428848267,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_indicadores_financeiros": {
-      "status": "success",
-      "elapsed_seconds": 2.059488534927368,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 16.04159641265869,
+      "error": "SystemExit(1)",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_bdi_di_over": {
       "status": "success",
-      "elapsed_seconds": 3.4332196712493896,
+      "elapsed_seconds": 4.211909770965576,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_bdi_trades_acoes": {
       "status": "success",
-      "elapsed_seconds": 25.274771451950073,
+      "elapsed_seconds": 3.930964708328247,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_bmf_taxas_juros": {
       "status": "success",
-      "elapsed_seconds": 6.219844341278076,
+      "elapsed_seconds": 24.429722785949707,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_series_historicas": {
       "status": "success",
-      "elapsed_seconds": 2.3872201442718506,
+      "elapsed_seconds": 3.6318609714508057,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_ibov": {
-      "status": "success",
-      "elapsed_seconds": 3.2774672508239746,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 17.807007551193237,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_smll": {
-      "status": "success",
-      "elapsed_seconds": 2.3444714546203613,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 16.339614391326904,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_bdrx": {
-      "status": "success",
-      "elapsed_seconds": 2.979875326156616,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 16.226640224456787,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_isee": {
-      "status": "success",
-      "elapsed_seconds": 2.3508460521698,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 18.16998267173767,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_ibxl": {
-      "status": "success",
-      "elapsed_seconds": 2.3079416751861572,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 17.90899920463562,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_ifnc": {
-      "status": "success",
-      "elapsed_seconds": 2.166508913040161,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 15.897288799285889,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_agfs_iagro": {
-      "status": "success",
-      "elapsed_seconds": 1.8908720016479492,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 16.98302936553955,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteira_teorica_ibsd": {
-      "status": "success",
-      "elapsed_seconds": 2.3972561359405518,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 17.382697820663452,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 146, in fetch\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/generic_scraper.py\", line 139, in fetch\n    resp = session.get(url, timeout=120)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_titulos_negociaveis": {
       "status": "success",
-      "elapsed_seconds": 16.956579208374023,
+      "elapsed_seconds": 8.845630884170532,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bcb_ptax": {
       "status": "success",
-      "elapsed_seconds": 1.9898664951324463,
+      "elapsed_seconds": 2.3801522254943848,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bcb_sgs": {
       "status": "success",
-      "elapsed_seconds": 10.527810335159302,
+      "elapsed_seconds": 10.194311618804932,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_balancetes_bancos": {
       "status": "success",
-      "elapsed_seconds": 12.117410659790039,
+      "elapsed_seconds": 12.119184255599976,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_conglomerados": {
       "status": "success",
-      "elapsed_seconds": 4.51973557472229,
+      "elapsed_seconds": 4.601973533630371,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_parcelas_capital_basileia": {
       "status": "success",
-      "elapsed_seconds": 105.4558265209198,
+      "elapsed_seconds": 145.38795709609985,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_negociacao_tpf": {
       "status": "success",
-      "elapsed_seconds": 188.55337643623352,
+      "elapsed_seconds": 214.88730549812317,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ibge_sidra": {
       "status": "success",
-      "elapsed_seconds": 6.179657697677612,
+      "elapsed_seconds": 4.064119577407837,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "cvm_fundos_informe_diario": {
       "status": "success",
-      "elapsed_seconds": 231.1038293838501,
+      "elapsed_seconds": 327.1232578754425,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "cvm_fundos_classe": {
       "status": "success",
-      "elapsed_seconds": 144.35221219062805,
+      "elapsed_seconds": 263.59935998916626,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_carteiras_teoricas": {
       "status": "success",
-      "elapsed_seconds": 26.360915660858154,
+      "elapsed_seconds": 51.79806041717529,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_isin_emissores": {
-      "status": "success",
-      "elapsed_seconds": 6.950030088424683,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 1.6087532043457031,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_emissores.py\", line 133, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_emissores.py\", line 78, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_emissores.py\", line 39, in fetch\n    zip_content = get_isin_zip(session)\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/b3_helpers.py\", line 34, in get_isin_zip\n    resp_meta = session.get(url_meta, timeout=30)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_isin_ativos": {
-      "status": "success",
-      "elapsed_seconds": 45.823049545288086,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 1.7138946056365967,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_ativos.py\", line 201, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_ativos.py\", line 123, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_isin_ativos.py\", line 39, in fetch\n    zip_content = get_isin_zip(session)\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/b3_helpers.py\", line 34, in get_isin_zip\n    resp_meta = session.get(url_meta, timeout=30)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_classificacao_setorial": {
       "status": "success",
-      "elapsed_seconds": 1.7434844970703125,
+      "elapsed_seconds": 1.58658766746521,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "cvm_cadastro_companhias_abertas": {
       "status": "success",
-      "elapsed_seconds": 4.8222105503082275,
+      "elapsed_seconds": 7.540584325790405,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_limites_garantias": {
-      "status": "success",
-      "elapsed_seconds": 2.4255387783050537,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 1.8491754531860352,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_limites_garantias.py\", line 194, in fetch\n    return capturar()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_limites_garantias.py\", line 125, in capturar\n    resp = session.get(URL_PAGINA, timeout=60)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_indicadores_economicos_fwf": {
-      "status": "success",
-      "elapsed_seconds": 22.499529361724854,
-      "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "status": "error",
+      "elapsed_seconds": 1.9226529598236084,
+      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/PulseFlat/PulseFlat/run_all.py\", line 237, in run_scraper\n    getattr(mod, class_name)().run()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 238, in run\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/utils/base.py\", line 110, in run\n    df = self.fetch()\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_indicadores_economicos_fwf.py\", line 98, in fetch\n    rows, header = capturar(self.target_date)\n                   ~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/scrapers/b3_indicadores_economicos_fwf.py\", line 55, in capturar\n    resp = session.get(url, timeout=180)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 671, in get\n    return self.request(\"GET\", url, params=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 92, in _patched_request\n    raise e\n  File \"/home/runner/work/PulseFlat/PulseFlat/utils/base.py\", line 83, in _patched_request\n    resp = _orig_request(self, method, url, *args, **kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 805, in send\n    history = [resp for resp in gen]\n                                ^^^\n  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/requests/sessions.py\", line 217, in resolve_redirects\n    raise TooManyRedirects(\n        f\"Exceeded {self.max_redirects} redirects.\", response=resp\n    )\nrequests.exceptions.TooManyRedirects: Exceeded 30 redirects.\n",
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_fundos_listados": {
       "status": "success",
-      "elapsed_seconds": 20.252806901931763,
+      "elapsed_seconds": 20.33072805404663,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_calendario": {
       "status": "success",
-      "elapsed_seconds": 5.309596061706543,
+      "elapsed_seconds": 6.208817720413208,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_comercio_exterior": {
       "status": "success",
-      "elapsed_seconds": 6.516759395599365,
+      "elapsed_seconds": 8.116106033325195,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_fbcf": {
       "status": "success",
-      "elapsed_seconds": 7.014259576797485,
+      "elapsed_seconds": 7.991010427474976,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_macroeconomia": {
       "status": "success",
-      "elapsed_seconds": 13.462827682495117,
+      "elapsed_seconds": 8.997707843780518,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_mercados_diarios": {
       "status": "success",
-      "elapsed_seconds": 46.98924016952515,
+      "elapsed_seconds": 133.50711965560913,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_precos_inflacao": {
       "status": "success",
-      "elapsed_seconds": 6.772175312042236,
+      "elapsed_seconds": 8.909649848937988,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_producao_mineral": {
       "status": "success",
-      "elapsed_seconds": 5.7904534339904785,
+      "elapsed_seconds": 12.65438175201416,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "ipea_taxas_juros": {
       "status": "success",
-      "elapsed_seconds": 13.672126054763794,
+      "elapsed_seconds": 45.63429927825928,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_acoes_brasileiras": {
       "status": "success",
-      "elapsed_seconds": 60.78363871574402,
+      "elapsed_seconds": 86.37552857398987,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_acoes_internacionais": {
       "status": "success",
-      "elapsed_seconds": 85.21311140060425,
+      "elapsed_seconds": 90.08469009399414,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_cambio_moedas": {
       "status": "success",
-      "elapsed_seconds": 3.0606489181518555,
+      "elapsed_seconds": 5.672561168670654,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_commodities": {
       "status": "success",
-      "elapsed_seconds": 5.00461220741272,
+      "elapsed_seconds": 4.978469371795654,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_criptoativos": {
       "status": "success",
-      "elapsed_seconds": 7.020496368408203,
+      "elapsed_seconds": 9.641383647918701,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_etfs": {
       "status": "success",
-      "elapsed_seconds": 25.334397315979004,
+      "elapsed_seconds": 42.867915391922,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_fiis_fiagros": {
       "status": "success",
-      "elapsed_seconds": 51.08455181121826,
+      "elapsed_seconds": 69.04890561103821,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_indices_globais": {
       "status": "success",
-      "elapsed_seconds": 2.857412815093994,
+      "elapsed_seconds": 6.521950721740723,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "yahoo_renda_fixa": {
       "status": "success",
-      "elapsed_seconds": 1.6956813335418701,
+      "elapsed_seconds": 3.6774139404296875,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "wikipedia_global_indices": {
       "status": "success",
-      "elapsed_seconds": 4.868731737136841,
+      "elapsed_seconds": 4.56877589225769,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_bdi_etfrf": {
       "status": "success",
-      "elapsed_seconds": 12.516029119491577,
+      "elapsed_seconds": 9.05052661895752,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_cotahist_diario": {
       "status": "success",
-      "elapsed_seconds": 39.36928582191467,
+      "elapsed_seconds": 22.3360333442688,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_cotahist_anual": {
       "status": "success",
-      "elapsed_seconds": 347.29446482658386,
+      "elapsed_seconds": 419.316068649292,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "debentures_mercado_secundario_precos_negociacao_api": {
       "status": "success",
-      "elapsed_seconds": 194.03329038619995,
+      "elapsed_seconds": 218.46408009529114,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "debentures_emissoes_caracteristicas_api": {
       "status": "success",
-      "elapsed_seconds": 50.124374866485596,
+      "elapsed_seconds": 58.11650061607361,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_cri_cra_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 34.22248983383179,
+      "elapsed_seconds": 47.49678659439087,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_letras_financeiras": {
       "status": "success",
-      "elapsed_seconds": 23.51039719581604,
+      "elapsed_seconds": 32.1424503326416,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_fidc_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 6.657104730606079,
+      "elapsed_seconds": 9.430954217910767,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_curvas_credito": {
       "status": "success",
-      "elapsed_seconds": 6.550962448120117,
+      "elapsed_seconds": 10.863095045089722,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_curvas_juros_ettj": {
       "status": "success",
-      "elapsed_seconds": 6.584570646286011,
+      "elapsed_seconds": 10.926844120025635,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indice_ida": {
       "status": "success",
-      "elapsed_seconds": 2.606917142868042,
+      "elapsed_seconds": 4.524052858352661,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indices_ima_resultados": {
       "status": "success",
-      "elapsed_seconds": 3.929609775543213,
+      "elapsed_seconds": 5.053364038467407,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_titulos_publicos_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 15.92034912109375,
+      "elapsed_seconds": 17.330338954925537,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_titulos_publicos_vna": {
       "status": "success",
-      "elapsed_seconds": 3.1401994228363037,
+      "elapsed_seconds": 3.0853660106658936,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indices_idka_resultados": {
       "status": "success",
-      "elapsed_seconds": 3.0352413654327393,
+      "elapsed_seconds": 5.416742324829102,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_projecoes_inflacao": {
       "status": "success",
-      "elapsed_seconds": 2.238830327987671,
+      "elapsed_seconds": 2.7420809268951416,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indices_carteira_teorica_ima": {
       "status": "success",
-      "elapsed_seconds": 3.0969622135162354,
+      "elapsed_seconds": 3.8809361457824707,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_indices_carteira_teorica_ida": {
       "status": "success",
-      "elapsed_seconds": 3.487091064453125,
+      "elapsed_seconds": 5.649433374404907,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_curvas_juros_parametros_svensson": {
       "status": "success",
-      "elapsed_seconds": 7.852283716201782,
+      "elapsed_seconds": 8.31088399887085,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_titulos_publicos_estimativa_selic": {
       "status": "success",
-      "elapsed_seconds": 2.405745506286621,
+      "elapsed_seconds": 2.8468995094299316,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "anbima_reune_negociacoes": {
       "status": "success",
-      "elapsed_seconds": 334.71740341186523,
+      "elapsed_seconds": 112.53408312797546,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "fred_us_treasuries_yield_curve": {
       "status": "success",
-      "elapsed_seconds": 5.412792921066284,
+      "elapsed_seconds": 4.351890802383423,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "fred_global_liquidity_credit_spreads": {
       "status": "success",
-      "elapsed_seconds": 6.904371738433838,
+      "elapsed_seconds": 4.838299989700317,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "fred_us_macro_indicators": {
       "status": "success",
-      "elapsed_seconds": 6.0609283447265625,
+      "elapsed_seconds": 4.29523229598999,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_bdi_derivativos_resumo": {
       "status": "success",
-      "elapsed_seconds": 2.9276440143585205,
+      "elapsed_seconds": 18.1994845867157,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_opcoes_posicoes_resumo": {
       "status": "success",
-      "elapsed_seconds": 1.6236896514892578,
+      "elapsed_seconds": 1.4285473823547363,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_opcoes_posicoes_aberto": {
       "status": "success",
-      "elapsed_seconds": 12.597594022750854,
+      "elapsed_seconds": 9.901889562606812,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_valor_mercado_empresas": {
       "status": "success",
-      "elapsed_seconds": 4.3149590492248535,
+      "elapsed_seconds": 1.5444231033325195,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_cadastro_instituicoes": {
       "status": "success",
-      "elapsed_seconds": 20.337063312530518,
+      "elapsed_seconds": 15.688201427459717,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "b3_termo_posicoes_aberto": {
       "status": "success",
-      "elapsed_seconds": 43.21403360366821,
+      "elapsed_seconds": 79.87710618972778,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "fred_brazil_export_commodities": {
       "status": "success",
-      "elapsed_seconds": 5.122252702713013,
+      "elapsed_seconds": 3.8090596199035645,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "fred_brazil_macro_fx_and_cycles": {
       "status": "success",
-      "elapsed_seconds": 5.814836502075195,
+      "elapsed_seconds": 4.516448497772217,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_emissoes": {
       "status": "success",
-      "elapsed_seconds": 1.8062193393707275,
+      "elapsed_seconds": 2.2979886531829834,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_estoque": {
       "status": "success",
-      "elapsed_seconds": 1.9472286701202393,
+      "elapsed_seconds": 2.098417282104492,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_estoque_emissor": {
       "status": "success",
-      "elapsed_seconds": 2.2381653785705566,
+      "elapsed_seconds": 2.361337184906006,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_estoque_indexador": {
       "status": "success",
-      "elapsed_seconds": 2.3910512924194336,
+      "elapsed_seconds": 1.9759373664855957,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_estoque_natureza_detentor": {
       "status": "success",
-      "elapsed_seconds": 2.2140867710113525,
+      "elapsed_seconds": 2.6812121868133545,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_estoque_segmento": {
       "status": "success",
-      "elapsed_seconds": 1.9136080741882324,
+      "elapsed_seconds": 2.265418291091919,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_mercado_secundario": {
       "status": "success",
-      "elapsed_seconds": 2.549393892288208,
+      "elapsed_seconds": 2.1245522499084473,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_prazo_emissoes": {
       "status": "success",
-      "elapsed_seconds": 2.464352607727051,
+      "elapsed_seconds": 1.9076480865478516,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_prazo_vencimento": {
       "status": "success",
-      "elapsed_seconds": 3.1950554847717285,
+      "elapsed_seconds": 2.4730637073516846,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lf_prazo_vencimento_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.5627620220184326,
+      "elapsed_seconds": 1.8566007614135742,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lfs_estoque_segmento": {
       "status": "success",
-      "elapsed_seconds": 2.5383338928222656,
+      "elapsed_seconds": 2.6340253353118896,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     },
     "bacen_lfs_prazo_vencimento_segmento": {
       "status": "success",
-      "elapsed_seconds": 1.9177112579345703,
+      "elapsed_seconds": 2.0370395183563232,
       "error": null,
-      "timestamp": "2026-12-24T08:33:39.162607"
+      "timestamp": "2026-12-24T13:28:50.675070"
     }
   },
-  "drifts": {
-    "b3_indicadores_financeiros.csv": {
-      "added": [],
-      "removed": [
-        "last_update"
-      ],
-      "timestamp": "2026-12-24T08:27:51.296102"
-    }
-  }
+  "drifts": {}
 }
