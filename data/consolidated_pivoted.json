@@ -6343,26 +6343,6 @@
   },
   {
     "data_referencia": "2026-12-23",
-    "indicador": "US Breakeven Inflation 10Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t10y_breakeven",
-    "Valor": "2,17%"
-  },
-  {
-    "data_referencia": "2026-12-23",
-    "indicador": "US Breakeven Inflation 5Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t5y_breakeven",
-    "Valor": "2,18%"
-  },
-  {
-    "data_referencia": "2026-12-23",
     "indicador": "US Corp IG Spread",
     "fonte": "FRED",
     "dataset": "fred_global_liquidity_credit_spreads.csv.gz",
@@ -6380,16 +6360,6 @@
     "categoria": "Liquidez & Crédito Global",
     "metrica": "credit_spread_corp_hy",
     "Valor": "3,55"
-  },
-  {
-    "data_referencia": "2026-12-23",
-    "indicador": "US Yield Curve Spread 10Y-2Y",
-    "fonte": "FRED",
-    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
-    "dataset_label": "FRED US Treasuries",
-    "categoria": "Curva Soberana EUA",
-    "metrica": "t10y2y_spread",
-    "Valor": "0,17%"
   },
   {
     "data_referencia": "2026-12-23",
@@ -6709,7 +6679,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1283"
+    "Valor": "0,1273"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6719,7 +6689,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "ARSBRL=X",
-    "Valor": "0,0032"
+    "Valor": "0,0035"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6729,7 +6699,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6519"
+    "Valor": "0,6503"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6739,7 +6709,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,90"
+    "Valor": "5,84"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6749,7 +6719,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "457,53"
+    "Valor": "453,51"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6759,7 +6729,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "BRL=X",
-    "Valor": "5,6474"
+    "Valor": "5,6452"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6769,7 +6739,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "48.342"
+    "Valor": "46.999"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6799,7 +6769,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CHFBRL=X",
-    "Valor": "6,5518"
+    "Valor": "6,5174"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6869,7 +6839,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0493"
+    "Valor": "0,0497"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6889,7 +6859,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5500"
+    "Valor": "0,5590"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6929,7 +6899,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.533"
+    "Valor": "1.524"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6939,7 +6909,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURBRL=X",
-    "Valor": "6,0499"
+    "Valor": "6,0205"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6949,7 +6919,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0710"
+    "Valor": "1,0675"
   },
   {
     "data_referencia": "2026-12-24",
@@ -6999,7 +6969,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPBRL=X",
-    "Valor": "7,2325"
+    "Valor": "7,1977"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7009,7 +6979,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,2796"
+    "Valor": "1,2750"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7071,7 +7041,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "JPYBRL=X",
-    "Valor": "0,0348"
+    "Valor": "0,0349"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7091,7 +7061,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,77"
+    "Valor": "7,71"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7101,7 +7071,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "41,98"
+    "Valor": "42,26"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7111,7 +7081,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "MXNBRL=X",
-    "Valor": "0,2844"
+    "Valor": "0,2833"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7121,7 +7091,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,18"
+    "Valor": "2,21"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7141,7 +7111,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0645"
+    "Valor": "0,0649"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7231,7 +7201,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "59,76"
+    "Valor": "59,15"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7261,7 +7231,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2865"
+    "Valor": "0,2841"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7275,13 +7245,43 @@
   },
   {
     "data_referencia": "2026-12-24",
+    "indicador": "US Breakeven Inflation 10Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t10y_breakeven",
+    "Valor": "2,17%"
+  },
+  {
+    "data_referencia": "2026-12-24",
+    "indicador": "US Breakeven Inflation 5Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t5y_breakeven",
+    "Valor": "2,16%"
+  },
+  {
+    "data_referencia": "2026-12-24",
+    "indicador": "US Yield Curve Spread 10Y-2Y",
+    "fonte": "FRED",
+    "dataset": "fred_us_treasuries_yield_curve.csv.gz",
+    "dataset_label": "FRED US Treasuries",
+    "categoria": "Curva Soberana EUA",
+    "metrica": "t10y2y_spread",
+    "Valor": "0,19%"
+  },
+  {
+    "data_referencia": "2026-12-24",
     "indicador": "USDCAD=X",
     "fonte": "Yahoo Finance",
     "dataset": "yahoo_cambio_moedas.csv",
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4346"
+    "Valor": "1,4367"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7291,7 +7291,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8624"
+    "Valor": "0,8654"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7301,7 +7301,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,6693"
+    "Valor": "6,7052"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7311,7 +7311,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDINR=X",
-    "Valor": "92,8270"
+    "Valor": "92,8490"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7321,7 +7321,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "161,9290"
+    "Valor": "161,8090"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7331,7 +7331,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,8436"
+    "Valor": "19,9125"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7341,7 +7341,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1174"
+    "Valor": "0,1152"
   },
   {
     "data_referencia": "2026-12-24",
@@ -7351,7 +7351,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,7972"
+    "Valor": "0,7746"
   },
   {
     "data_referencia": "2026-12-24",
