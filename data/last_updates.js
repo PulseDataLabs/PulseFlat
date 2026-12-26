@@ -1,39 +1,11 @@
 window.PULSEFLAT_LAST_UPDATES = {
-  "anbima_debentures.csv.gz": {
-    "min": "2026-06-03",
-    "max": "2026-12-23"
-  },
-  "anbima_indicadores.csv": {
-    "min": "2026-04-01",
-    "max": "2026-12-24"
-  },
-  "anbima_indice_ida.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
-  },
-  "anbima_indices_carteira_teorica_ima.csv.gz": {
-    "min": "2026-09-30",
-    "max": "2026-12-23"
-  },
-  "anbima_indices_carteira_teorica_ida.csv.gz": {
-    "min": "2026-10-01",
-    "max": "2026-12-23"
-  },
-  "anbima_indices_idka_resultados.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
+  "anbima_projecoes_inflacao.csv.gz": {
+    "min": "2026-10-09",
+    "max": "2026-12-26"
   },
   "anbima_indices_ima_resultados.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-23"
-  },
-  "anbima_projecoes.csv": {
-    "min": "2026-05-01",
-    "max": "2026-12-01"
-  },
-  "anbima_projecoes_inflacao.csv.gz": {
-    "min": "2026-10-09",
-    "max": "2026-12-26"
   },
   "anbima_matriz_probabilidade_resgate.csv": {
     "min": "2026-04-30",
@@ -44,10 +16,6 @@ window.PULSEFLAT_LAST_UPDATES = {
     "max": "2026-12-23"
   },
   "anbima_titulos_publicos_estimativa_selic.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
-  },
-  "anbima_cri_cra_mercado_secundario.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-23"
   },
@@ -71,6 +39,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-05-29",
     "max": "2026-12-23"
   },
+  "anbima_titulos_publicos_mercado_secundario.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-23"
+  },
   "b3_carteira_teorica_agfs_iagro.csv": {
     "min": "2026-06-03",
     "max": "2026-12-26"
@@ -79,13 +51,17 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-06-03",
     "max": "2026-12-25"
   },
-  "anbima_titulos_publicos_mercado_secundario.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
+  "b3_carteira_teorica_ibov.csv": {
+    "min": "2026-06-03",
+    "max": "2026-12-26"
   },
   "b3_carteira_teorica_bdrx.csv": {
     "min": "2026-06-03",
     "max": "2026-12-26"
+  },
+  "anbima_cri_cra_mercado_secundario.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-23"
   },
   "b3_bdi_etfrf.csv.gz": {
     "min": "2026-01-02",
@@ -99,6 +75,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-06-03",
     "max": "2026-12-26"
   },
+  "anbima_letras_financeiras.csv.gz": {
+    "min": "2023-10-09",
+    "max": "2026-12-23"
+  },
   "b3_carteira_teorica_ifnc.csv": {
     "min": "2026-06-03",
     "max": "2026-12-26"
@@ -106,10 +86,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   "b3_carteira_teorica_isee.csv": {
     "min": "2026-06-03",
     "max": "2026-12-26"
-  },
-  "anbima_letras_financeiras.csv.gz": {
-    "min": "2023-10-09",
-    "max": "2026-12-23"
   },
   "b3_carteira_teorica_smll.csv": {
     "min": "2026-06-03",
@@ -135,6 +111,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-06-11",
     "max": "2026-12-24"
   },
+  "b3_indicadores_economicos_fwf.csv": {
+    "min": "2026-06-16",
+    "max": "2026-12-26"
+  },
   "b3_carteiras_teoricas.csv.gz": {
     "min": "2026-06-01",
     "max": "2026-12-26"
@@ -147,10 +127,6 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2025-06-01",
     "max": "2026-12-01"
   },
-  "b3_indicadores_economicos_fwf.csv": {
-    "min": "2026-06-16",
-    "max": "2026-12-26"
-  },
   "b3_opcoes_posicoes_resumo.csv.gz": {
     "min": "2026-12-22",
     "max": "2026-12-22"
@@ -159,17 +135,17 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-12-26",
     "max": "2026-12-26"
   },
-  "b3_cotahist_diario.csv.gz": {
-    "min": "2026-07-31",
-    "max": "2026-12-23"
+  "b3_opcoes_posicoes_aberto.csv.gz": {
+    "min": "2026-12-22",
+    "max": "2026-12-22"
   },
   "b3_valor_mercado_totais.csv": {
     "min": "2026-08-31",
     "max": "2026-11-30"
   },
-  "b3_opcoes_posicoes_aberto.csv.gz": {
-    "min": "2026-12-22",
-    "max": "2026-12-22"
+  "b3_cotahist_diario.csv.gz": {
+    "min": "2026-07-31",
+    "max": "2026-12-23"
   },
   "b3_valor_mercado_empresas.csv": {
     "min": "2026-08-31",
@@ -179,13 +155,17 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-12-26",
     "max": "2026-12-26"
   },
+  "bacen_conglomerados.csv": {
+    "min": "2026-08-01",
+    "max": "2026-11-01"
+  },
   "anbima_indice_imab.csv.gz": {
     "min": "2001-12-04",
     "max": "2026-12-24"
   },
-  "bacen_conglomerados.csv": {
-    "min": "2026-08-01",
-    "max": "2026-11-01"
+  "bacen_balancetes_bancos.csv.gz": {
+    "min": "2026-09-01",
+    "max": "2026-09-01"
   },
   "bacen_lf_emissoes.csv.gz": {
     "min": "2010-03-01",
@@ -195,21 +175,13 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2010-03-01",
     "max": "2025-12-01"
   },
-  "bacen_lf_estoque_emissor.csv.gz": {
-    "min": "2010-12-31",
-    "max": "2025-12-31"
-  },
   "bacen_lf_estoque_indexador.csv.gz": {
     "min": "2010-12-31",
     "max": "2025-12-31"
   },
-  "bacen_balancetes_bancos.csv.gz": {
-    "min": "2026-09-01",
-    "max": "2026-09-01"
-  },
-  "bacen_lf_estoque_segmento.csv.gz": {
-    "min": "2010-04-01",
-    "max": "2025-12-01"
+  "bacen_lf_estoque_emissor.csv.gz": {
+    "min": "2010-12-31",
+    "max": "2025-12-31"
   },
   "bacen_lf_estoque_natureza_detentor.csv.gz": {
     "min": "2010-12-31",
@@ -219,16 +191,20 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2010-05-01",
     "max": "2025-12-01"
   },
-  "bacen_lf_prazo_emissoes.csv.gz": {
-    "min": "2010-03-01",
+  "bacen_lf_estoque_segmento.csv.gz": {
+    "min": "2010-04-01",
     "max": "2025-12-01"
   },
-  "bacen_lf_prazo_vencimento.csv.gz": {
+  "bacen_lf_prazo_emissoes.csv.gz": {
     "min": "2010-03-01",
     "max": "2025-12-01"
   },
   "bacen_lf_prazo_vencimento_segmento.csv.gz": {
     "min": "2010-04-01",
+    "max": "2025-12-01"
+  },
+  "bacen_lf_prazo_vencimento.csv.gz": {
+    "min": "2010-03-01",
     "max": "2025-12-01"
   },
   "bacen_lfs_estoque_segmento.csv.gz": {
@@ -239,33 +215,37 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2010-03-01",
     "max": "2025-12-01"
   },
+  "bacen_cadastro_instituicoes.csv.gz": {
+    "min": "2020-03-31",
+    "max": "2026-09-30"
+  },
   "bcb_ptax.csv": {
     "min": "2020-01-02",
     "max": "2026-12-24"
-  },
-  "b3_termo_posicoes_resumo.csv": {
-    "min": "2026-09-04",
-    "max": "2026-12-22"
   },
   "cvm_cadastro_companhias_abertas.csv": {
     "min": "2026-12-26",
     "max": "2026-12-26"
   },
-  "b3_termo_posicoes_aberto.csv": {
-    "min": "2026-09-04",
-    "max": "2026-12-22"
-  },
   "bcb_sgs.csv": {
     "min": "2020-01-01",
     "max": "2026-12-26"
   },
-  "bacen_cadastro_instituicoes.csv.gz": {
-    "min": "2020-03-31",
-    "max": "2026-09-30"
+  "b3_termo_posicoes_resumo.csv": {
+    "min": "2026-09-04",
+    "max": "2026-12-22"
+  },
+  "b3_termo_posicoes_aberto.csv": {
+    "min": "2026-09-04",
+    "max": "2026-12-22"
   },
   "debentures_emissoes_caracteristicas.csv.gz": {
     "min": "2026-12-26",
     "max": "2026-12-26"
+  },
+  "debentures_emissoes_caracteristicas_api.csv": {
+    "min": "2026-12-23",
+    "max": "2026-12-23"
   },
   "bacen_negociacao_tpf_extragrupo.csv.gz": {
     "min": "2020-01-02",
@@ -274,10 +254,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   "bacen_parcelas_capital_basileia.csv.gz": {
     "min": "2026-06-05",
     "max": "2026-12-26"
-  },
-  "debentures_emissoes_caracteristicas_api.csv": {
-    "min": "2026-12-23",
-    "max": "2026-12-23"
   },
   "fred_brazil_export_commodities.csv.gz": {
     "min": "2020-01-01",
@@ -303,6 +279,10 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-12-26",
     "max": "2026-12-26"
   },
+  "registro_fundo_classe.csv.gz": {
+    "min": "2026-12-26",
+    "max": "2026-12-26"
+  },
   "ipea_calendario.csv": {
     "min": "1970-01-01",
     "max": "2030-12-01"
@@ -310,10 +290,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   "ipea_comercio_exterior.csv": {
     "min": "1977-01-01",
     "max": "2026-09-01"
-  },
-  "registro_fundo_classe.csv.gz": {
-    "min": "2026-12-26",
-    "max": "2026-12-26"
   },
   "ipea_fbcf.csv": {
     "min": "1996-01-01",
@@ -335,17 +311,13 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "1966-12-01",
     "max": "2026-12-01"
   },
-  "ipea_mercados_diarios.csv": {
-    "min": "1900-01-02",
-    "max": "2026-12-24"
-  },
   "wikipedia_global_indices.csv": {
     "min": "2026-12-26",
     "max": "2026-12-26"
   },
-  "anbima_reune_negociacoes.csv.gz": {
-    "min": "2026-09-11",
-    "max": "2026-12-23"
+  "ipea_mercados_diarios.csv": {
+    "min": "1900-01-02",
+    "max": "2026-12-24"
   },
   "onu_pacto_global.csv": {
     "min": "2026-12-26",
@@ -359,64 +331,44 @@ window.PULSEFLAT_LAST_UPDATES = {
     "min": "2026-05-28",
     "max": "2026-12-24"
   },
-  "cvm_fundos_informe_diario.csv.gz": {
-    "min": "2026-12-01",
-    "max": "2026-12-24"
-  },
   "yahoo_criptoativos.csv": {
     "min": "2015-01-01",
     "max": "2026-12-26"
   },
-  "yahoo_indices_globais.csv": {
-    "min": "2026-05-28",
-    "max": "2026-12-25"
-  },
-  "yahoo_acoes_brasileiras.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
-  },
-  "yahoo_renda_fixa.csv": {
-    "min": "2026-05-29",
+  "cvm_fundos_informe_diario.csv.gz": {
+    "min": "2026-12-01",
     "max": "2026-12-24"
   },
   "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-23"
   },
+  "yahoo_acoes_brasileiras.csv.gz": {
+    "min": "2020-01-02",
+    "max": "2026-12-23"
+  },
+  "anbima_reune_negociacoes.csv.gz": {
+    "min": "2026-09-11",
+    "max": "2026-12-23"
+  },
   "yahoo_etfs.csv.gz": {
     "min": "2020-01-02",
+    "max": "2026-12-24"
+  },
+  "yahoo_indices_globais.csv": {
+    "min": "2026-05-28",
+    "max": "2026-12-25"
+  },
+  "yahoo_acoes_internacionais.csv": {
+    "min": "2026-05-29",
     "max": "2026-12-24"
   },
   "debentures_mercado_secundario_precos_negociacao.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-24"
   },
-  "yahoo_acoes_internacionais.csv": {
-    "min": "2026-05-29",
-    "max": "2026-12-24"
-  },
   "yahoo_fiis_fiagros.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-23"
-  },
-  "anbima_curvas_juros_parametros_svensson.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
-  },
-  "anbima_550.csv": {
-    "min": "2026-06-01",
-    "max": "2026-12-26"
-  },
-  "anbima_fidc_mercado_secundario.csv.gz": {
-    "min": "2021-10-18",
-    "max": "2026-12-23"
-  },
-  "anbima_curvas_credito.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-23"
-  },
-  "b3_carteira_teorica_ibov.csv": {
-    "min": "2026-06-03",
-    "max": "2026-12-26"
   }
 };
