@@ -4947,26 +4947,6 @@
     "Valor": "0,7800"
   },
   {
-    "data_referencia": "2026-12-23",
-    "indicador": "DI Over (SELIC equivalente)",
-    "fonte": "B3",
-    "dataset": "b3_bdi_di_over.csv",
-    "dataset_label": "B3 DI Over",
-    "categoria": "",
-    "metrica": "average",
-    "Valor": "13,65%"
-  },
-  {
-    "data_referencia": "2026-12-23",
-    "indicador": "DI Over — Volume financeiro",
-    "fonte": "B3",
-    "dataset": "b3_bdi_di_over.csv",
-    "dataset_label": "B3 DI Over",
-    "categoria": "",
-    "metrica": "financial_volume",
-    "Valor": "3.030.891"
-  },
-  {
     "data_referencia": "2026-12-24",
     "indicador": "FDS (registro 2)",
     "fonte": "ANBIMA",
@@ -5463,6 +5443,26 @@
   },
   {
     "data_referencia": "2026-12-28",
+    "indicador": "DI Over (SELIC equivalente)",
+    "fonte": "B3",
+    "dataset": "b3_bdi_di_over.csv",
+    "dataset_label": "B3 DI Over",
+    "categoria": "",
+    "metrica": "average",
+    "Valor": "13,65%"
+  },
+  {
+    "data_referencia": "2026-12-28",
+    "indicador": "DI Over — Volume financeiro",
+    "fonte": "B3",
+    "dataset": "b3_bdi_di_over.csv",
+    "dataset_label": "B3 DI Over",
+    "categoria": "",
+    "metrica": "financial_volume",
+    "Valor": "2.924.504"
+  },
+  {
+    "data_referencia": "2026-12-28",
     "indicador": "DI-B3",
     "fonte": "ANBIMA",
     "dataset": "anbima_indicadores.csv",
@@ -5921,7 +5921,7 @@
     "dataset_label": "Yahoo Commodities",
     "categoria": "Commodities Globais",
     "metrica": "KC=F",
-    "Valor": "287,60"
+    "Valor": "287,80"
   },
   {
     "data_referencia": "2026-12-28",
@@ -6881,7 +6881,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1249"
+    "Valor": "0,1233"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6901,7 +6901,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "AUDUSD=X",
-    "Valor": "0,6504"
+    "Valor": "0,6520"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6911,7 +6911,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,65"
+    "Valor": "5,58"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6921,7 +6921,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "463,69"
+    "Valor": "460,34"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6931,7 +6931,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "BRL=X",
-    "Valor": "5,6780"
+    "Valor": "5,6626"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6941,7 +6941,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "48.981"
+    "Valor": "48.441"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6961,7 +6961,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CHFBRL=X",
-    "Valor": "6,5625"
+    "Valor": "6,5383"
   },
   {
     "data_referencia": "2026-12-29",
@@ -6991,7 +6991,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "CNYBRL=X",
-    "Valor": "0,8507"
+    "Valor": "0,8484"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7011,7 +7011,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0476"
+    "Valor": "0,0467"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7021,7 +7021,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5210"
+    "Valor": "0,5163"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7031,7 +7031,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.580"
+    "Valor": "1.550"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7041,7 +7041,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURBRL=X",
-    "Valor": "6,0592"
+    "Valor": "6,0373"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7051,7 +7051,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "EURUSD=X",
-    "Valor": "1,0668"
+    "Valor": "1,0675"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7061,7 +7061,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPBRL=X",
-    "Valor": "7,2551"
+    "Valor": "7,2309"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7071,7 +7071,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "GBPUSD=X",
-    "Valor": "1,2768"
+    "Valor": "1,2782"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7101,7 +7101,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,43"
+    "Valor": "1,41"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7111,7 +7111,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "JPYBRL=X",
-    "Valor": "0,0348"
+    "Valor": "0,0347"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7121,7 +7121,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,67"
+    "Valor": "7,58"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7131,7 +7131,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "39,94"
+    "Valor": "39,55"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7141,7 +7141,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "MXNBRL=X",
-    "Valor": "0,2851"
+    "Valor": "0,2850"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7151,7 +7151,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,24"
+    "Valor": "2,22"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7171,7 +7171,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0622"
+    "Valor": "0,0614"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7221,7 +7221,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "60,14"
+    "Valor": "59,56"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7231,7 +7231,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2845"
+    "Valor": "0,2854"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7241,7 +7241,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCAD=X",
-    "Valor": "1,4370"
+    "Valor": "1,4367"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7251,7 +7251,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCHF=X",
-    "Valor": "0,8660"
+    "Valor": "0,8650"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7261,7 +7261,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDCNY=X",
-    "Valor": "6,6735"
+    "Valor": "6,6719"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7271,7 +7271,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDINR=X",
-    "Valor": "93,5800"
+    "Valor": "93,6100"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7281,7 +7281,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDJPY=X",
-    "Valor": "162,7420"
+    "Valor": "162,6380"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7291,7 +7291,7 @@
     "dataset_label": "Yahoo Câmbio e Moedas",
     "categoria": "Câmbio / Moedas",
     "metrica": "USDMXN=X",
-    "Valor": "19,8817"
+    "Valor": "19,8597"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7301,7 +7301,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1119"
+    "Valor": "0,1104"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7311,7 +7311,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,7704"
+    "Valor": "0,7580"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7371,7 +7371,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^AXJO",
-    "Valor": "9.088"
+    "Valor": "9.078"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7381,7 +7381,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^HSI",
-    "Valor": "22.615"
+    "Valor": "22.486"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7391,7 +7391,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^JKSE",
-    "Valor": "5.094"
+    "Valor": "5.114"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7401,7 +7401,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KLSE",
-    "Valor": "1.570"
+    "Valor": "1.566"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7411,7 +7411,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^KS11",
-    "Valor": "5.230"
+    "Valor": "5.238"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7421,7 +7421,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^N225",
-    "Valor": "60.564"
+    "Valor": "60.756"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7431,7 +7431,7 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^STI",
-    "Valor": "4.873"
+    "Valor": "4.886"
   },
   {
     "data_referencia": "2026-12-29",
@@ -7441,6 +7441,6 @@
     "dataset_label": "Yahoo Índices Globais",
     "categoria": "Índices de Ações Globais",
     "metrica": "^TWII",
-    "Valor": "38.928"
+    "Valor": "38.774"
   }
 ]

@@ -2,7 +2,7 @@ window.PULSEFLAT_MARKET_LATEST = [
   {
     "label": "CDI",
     "value": "13,65%",
-    "reference_date": "2026-12-23",
+    "reference_date": "2026-12-28",
     "type": "neutral"
   },
   {
