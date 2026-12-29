@@ -1,49 +1,9 @@
 {
-  "bacen_lf_emissoes.csv.gz": {
-    "min": "2010-03-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lf_estoque.csv.gz": {
-    "min": "2010-03-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lf_estoque_emissor.csv.gz": {
-    "min": "2010-12-31",
-    "max": "2025-12-31"
-  },
-  "bacen_lf_estoque_indexador.csv.gz": {
-    "min": "2010-12-31",
-    "max": "2025-12-31"
-  },
-  "bacen_lf_estoque_segmento.csv.gz": {
-    "min": "2010-04-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lf_estoque_natureza_detentor.csv.gz": {
-    "min": "2010-12-31",
-    "max": "2025-12-31"
-  },
-  "bacen_lf_mercado_secundario.csv.gz": {
-    "min": "2010-05-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lf_prazo_emissoes.csv.gz": {
-    "min": "2010-03-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lf_prazo_vencimento_segmento.csv.gz": {
-    "min": "2010-04-01",
-    "max": "2025-12-01"
-  },
-  "bacen_lfs_prazo_vencimento_segmento.csv.gz": {
-    "min": "2010-03-01",
-    "max": "2025-12-01"
-  },
   "bacen_lfs_estoque_segmento.csv.gz": {
     "min": "2010-03-01",
     "max": "2025-12-01"
   },
-  "bacen_lf_prazo_vencimento.csv.gz": {
+  "bacen_lfs_prazo_vencimento_segmento.csv.gz": {
     "min": "2010-03-01",
     "max": "2025-12-01"
   },
@@ -51,36 +11,36 @@
     "min": "2020-01-02",
     "max": "2026-12-29"
   },
+  "bacen_cadastro_instituicoes.csv.gz": {
+    "min": "2020-03-31",
+    "max": "2026-09-30"
+  },
+  "b3_termo_posicoes_resumo.csv": {
+    "min": "2026-09-04",
+    "max": "2026-12-28"
+  },
   "cvm_cadastro_companhias_abertas.csv": {
     "min": "2026-12-29",
     "max": "2026-12-29"
+  },
+  "b3_termo_posicoes_aberto.csv": {
+    "min": "2026-09-04",
+    "max": "2026-12-28"
   },
   "bcb_sgs.csv": {
     "min": "2020-01-01",
     "max": "2026-12-29"
   },
-  "anbima_reune_negociacoes.csv.gz": {
-    "min": "2026-09-11",
-    "max": "2026-12-28"
-  },
-  "bacen_negociacao_tpf_extragrupo.csv.gz": {
-    "min": "2020-01-02",
-    "max": "2026-12-28"
-  },
   "debentures_emissoes_caracteristicas.csv.gz": {
     "min": "2026-12-29",
     "max": "2026-12-29"
   },
-  "bacen_cadastro_instituicoes.csv.gz": {
-    "min": "2020-03-31",
-    "max": "2026-09-30"
-  },
-  "bacen_parcelas_capital_basileia.csv.gz": {
-    "min": "2026-06-05",
-    "max": "2026-12-29"
-  },
   "debentures_emissoes_caracteristicas_api.csv": {
     "min": "2026-12-28",
+    "max": "2026-12-28"
+  },
+  "bacen_negociacao_tpf_extragrupo.csv.gz": {
+    "min": "2020-01-02",
     "max": "2026-12-28"
   },
   "fred_brazil_export_commodities.csv.gz": {
@@ -119,25 +79,25 @@
     "min": "1977-01-01",
     "max": "2026-09-01"
   },
+  "ipea_fbcf.csv": {
+    "min": "1996-01-01",
+    "max": "2026-09-01"
+  },
   "ipea_macroeconomia.csv": {
     "min": "1940-07-01",
     "max": "2027-12-01"
-  },
-  "ipea_producao_mineral.csv": {
-    "min": "1980-01-01",
-    "max": "2026-11-01"
   },
   "ipea_precos_inflacao.csv": {
     "min": "1944-01-01",
     "max": "2026-11-01"
   },
-  "b3_bdi_trades_acoes_2026_12.csv.gz": {
-    "min": "2026-12-01",
-    "max": "2026-12-28"
-  },
-  "wikipedia_global_indices.csv": {
-    "min": "2026-12-29",
+  "bacen_parcelas_capital_basileia.csv.gz": {
+    "min": "2026-06-05",
     "max": "2026-12-29"
+  },
+  "ipea_producao_mineral.csv": {
+    "min": "1980-01-01",
+    "max": "2026-11-01"
   },
   "ipea_taxas_juros.csv": {
     "min": "1966-12-01",
@@ -146,6 +106,10 @@
   "ipea_mercados_diarios.csv": {
     "min": "1900-01-02",
     "max": "2026-12-28"
+  },
+  "wikipedia_global_indices.csv": {
+    "min": "2026-12-29",
+    "max": "2026-12-29"
   },
   "yahoo_cambio_moedas.csv": {
     "min": "2026-05-01",
@@ -179,11 +143,11 @@
     "min": "2020-01-02",
     "max": "2026-12-29"
   },
-  "yahoo_etfs.csv.gz": {
+  "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-28"
   },
-  "debentures_mercado_secundario_precos_negociacao_api.csv.gz": {
+  "yahoo_etfs.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-28"
   },
