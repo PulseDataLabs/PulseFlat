@@ -1,7 +1,7 @@
 window.PULSEFLAT_LAST_UPDATES = {
   "anbima_projecoes.csv": {
     "min": "2026-05-01",
-    "max": "2026-12-01"
+    "max": "2027-01-01"
   },
   "anbima_matriz_probabilidade_resgate.csv": {
     "min": "2026-04-30",
@@ -109,7 +109,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "b3_indicadores_financeiros.csv": {
     "min": "2026-06-11",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "b3_carteiras_teoricas.csv.gz": {
     "min": "2026-06-01",
@@ -125,7 +125,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "b3_opcoes_posicoes_resumo.csv.gz": {
     "min": "2026-12-22",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "b3_isin_emissores.csv.gz": {
     "min": "2026-12-30",
@@ -136,8 +136,8 @@ window.PULSEFLAT_LAST_UPDATES = {
     "max": "2026-12-30"
   },
   "b3_opcoes_posicoes_aberto.csv.gz": {
-    "min": "2026-12-28",
-    "max": "2026-12-28"
+    "min": "2026-12-29",
+    "max": "2026-12-29"
   },
   "b3_valor_mercado_totais.csv": {
     "min": "2026-08-31",
@@ -213,11 +213,11 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bcb_ptax.csv": {
     "min": "2020-01-02",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "b3_termo_posicoes_resumo.csv": {
     "min": "2026-09-04",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "b3_termo_posicoes_aberto.csv": {
     "min": "2026-09-04",
@@ -253,7 +253,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_brazil_macro_fx_and_cycles.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "fred_us_macro_indicators.csv.gz": {
     "min": "2020-01-01",
@@ -261,7 +261,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_global_liquidity_credit_spreads.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "fred_us_treasuries_yield_curve.csv.gz": {
     "min": "2020-01-02",
@@ -277,7 +277,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bacen_parcelas_capital_basileia.csv.gz": {
     "min": "2026-06-05",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "ipea_comercio_exterior.csv": {
     "min": "1977-01-01",
@@ -381,7 +381,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_curvas_credito.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "anbima_curvas_juros_parametros_svensson.csv.gz": {
     "min": "2020-01-02",
@@ -389,11 +389,11 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_indicadores.csv": {
     "min": "2026-04-01",
-    "max": "2026-12-29"
+    "max": "2027-01-01"
   },
   "anbima_indice_ida.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "anbima_indices_carteira_teorica_ima.csv.gz": {
     "min": "2026-09-30",
@@ -418,5 +418,9 @@ window.PULSEFLAT_LAST_UPDATES = {
   "anbima_cri_cra_mercado_secundario.csv.gz": {
     "min": "2020-01-02",
     "max": "2026-12-29"
+  },
+  "bacen_cadastro_instituicoes.csv.gz": {
+    "min": "2020-03-31",
+    "max": "2026-09-30"
   }
 };
