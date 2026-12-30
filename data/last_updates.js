@@ -21,7 +21,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_titulos_publicos_vna.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "anbima_ima_completo.csv": {
     "min": "2026-05-29",
@@ -69,7 +69,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "b3_bdi_etfrf.csv.gz": {
     "min": "2026-01-02",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "b3_carteira_teorica_ibxl.csv": {
     "min": "2026-06-03",
@@ -337,7 +337,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "yahoo_indices_globais.csv": {
     "min": "2026-05-28",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "b3_bdi_trades_acoes_2026_12.csv.gz": {
     "min": "2026-12-01",
@@ -357,7 +357,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "debentures_mercado_secundario_precos_negociacao.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-28"
+    "max": "2026-12-29"
   },
   "yahoo_fiis_fiagros.csv.gz": {
     "min": "2020-01-02",
