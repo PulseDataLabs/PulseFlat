@@ -6398,9 +6398,10 @@ data_captura,codigo_serie,nome_serie,data_referencia,valor
 2026-12-30,11,Taxa SELIC diária (% a.d.),2026-12-24,0.050788
 2026-12-30,11,Taxa SELIC diária (% a.d.),2026-12-28,0.050788
 2026-12-30,11,Taxa SELIC diária (% a.d.),2026-12-29,0.050788
+2026-12-30,11,Taxa SELIC diária (% a.d.),2026-12-30,0.050788
 2026-12-30,4390,SELIC acumulada no mês (% a.m.),2026-10-01,1.07
 2026-12-30,4390,SELIC acumulada no mês (% a.m.),2026-11-01,0.97
-2026-12-30,4390,SELIC acumulada no mês (% a.m.),2026-12-01,1.02
+2026-12-30,4390,SELIC acumulada no mês (% a.m.),2026-12-01,1.07
 2026-12-30,432,CDI diário (% a.d.),2026-10-01,13.75
 2026-12-30,432,CDI diário (% a.d.),2026-10-02,13.75
 2026-12-30,432,CDI diário (% a.d.),2026-10-03,13.75
