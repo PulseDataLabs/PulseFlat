@@ -3144,3 +3144,20 @@ data_captura,data_referencia,data_referencia_pagina,indicador,categoria,valor,un
 2026-12-30,2026-12-29,2026-12-30 14:30:00,TBF,Taxa de Referência,1.0409,% mês
 2026-12-30,2026-12-30,2026-12-30 14:30:00,FDS (registro 1),FDS,0.094689,R$ cota
 2026-12-30,2026-12-29,2026-12-30 14:30:00,FDS (registro 2),FDS,0.094646,R$ cota
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Estimativa SELIC,Taxa de Juros,13.65,% a.a.
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Taxa SELIC (BC),Taxa de Juros,13.65,% a.a.
+2026-12-31,2026-12-30,2026-12-30 14:30:00,DI-B3,Taxa de Juros,13.65,% a.a.
+2026-12-31,2026-12-01,2026-12-30 14:30:00,IGP-M Número Índice,Índice de Preços,1264.713,índice
+2026-12-31,2026-12-01,2026-12-30 14:30:00,IGP-M Var % mês,Índice de Preços,0.43,%
+2026-12-31,2027-01-01,2026-12-30 14:30:00,IGP-M Projeção,Índice de Preços,0.52,%
+2026-12-31,2026-11-01,2026-12-30 14:30:00,IPCA Número Índice,Índice de Preços,7734.33,índice
+2026-12-31,2026-11-01,2026-12-30 14:30:00,IPCA Var % mês,Índice de Preços,0.36,%
+2026-12-31,2026-12-01,2026-12-30 14:30:00,IPCA Projeção,Índice de Preços,0.72,%
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Dólar Comercial Compra,Câmbio,5.6762,R$
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Dólar Comercial Venda,Câmbio,5.6768,R$
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Euro Compra,Câmbio,6.0270,R$
+2026-12-31,2026-12-30,2026-12-30 14:30:00,Euro Venda,Câmbio,6.0288,R$
+2026-12-31,2026-12-29,2026-12-30 14:30:00,TR,Taxa de Referência,0.1707,% mês
+2026-12-31,2026-12-29,2026-12-30 14:30:00,TBF,Taxa de Referência,1.0409,% mês
+2026-12-31,2026-12-30,2026-12-30 14:30:00,FDS (registro 1),FDS,0.094689,R$ cota
+2026-12-31,2026-12-29,2026-12-30 14:30:00,FDS (registro 2),FDS,0.094646,R$ cota
