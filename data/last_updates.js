@@ -9,7 +9,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_indice_ida.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "anbima_indices_carteira_teorica_ida.csv.gz": {
     "min": "2026-10-01",
@@ -129,11 +129,11 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_indice_imab.csv.gz": {
     "min": "2001-12-04",
-    "max": "2026-12-30"
+    "max": "2026-12-31"
   },
   "b3_indicadores_financeiros.csv": {
     "min": "2026-06-11",
-    "max": "2026-12-30"
+    "max": "2026-12-31"
   },
   "b3_carteiras_teoricas.csv.gz": {
     "min": "2026-06-01",
@@ -241,7 +241,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bcb_ptax.csv": {
     "min": "2020-01-02",
-    "max": "2026-12-30"
+    "max": "2026-12-31"
   },
   "b3_termo_posicoes_resumo.csv": {
     "min": "2026-09-04",
@@ -281,11 +281,11 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "fred_global_liquidity_credit_spreads.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "fred_brazil_macro_fx_and_cycles.csv.gz": {
     "min": "2020-01-01",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "fred_us_macro_indicators.csv.gz": {
     "min": "2020-01-01",
@@ -309,7 +309,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "debentures_mercado_secundario_precos_negociacao.csv.gz": {
     "min": "2020-01-02",
-    "max": "2026-12-29"
+    "max": "2026-12-30"
   },
   "cvm_fundos_informe_diario.csv.gz": {
     "min": "2026-12-01",
@@ -414,5 +414,13 @@ window.PULSEFLAT_LAST_UPDATES = {
   "ipea_mercados_diarios.csv": {
     "min": "1900-01-02",
     "max": "2026-12-30"
+  },
+  "bacen_cadastro_instituicoes.csv.gz": {
+    "min": "2020-03-31",
+    "max": "2026-09-30"
+  },
+  "bacen_parcelas_capital_basileia.csv.gz": {
+    "min": "2026-06-05",
+    "max": "2026-12-31"
   }
 };
