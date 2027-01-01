@@ -33,7 +33,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "anbima_projecoes_inflacao.csv.gz": {
     "min": "2026-10-09",
-    "max": "2026-12-31"
+    "max": "2027-01-01"
   },
   "anbima_projecoes.csv": {
     "min": "2026-05-01",
@@ -413,7 +413,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "ipea_mercados_diarios.csv": {
     "min": "1900-01-02",
-    "max": "2026-12-30"
+    "max": "2026-12-31"
   },
   "bacen_cadastro_instituicoes.csv.gz": {
     "min": "2020-03-31",
