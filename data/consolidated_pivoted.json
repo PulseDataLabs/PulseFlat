@@ -7121,7 +7121,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ADA-USD",
-    "Valor": "0,1276"
+    "Valor": "0,1241"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7151,7 +7151,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "AVAX-USD",
-    "Valor": "5,64"
+    "Valor": "5,51"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7161,7 +7161,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BNB-USD",
-    "Valor": "463,66"
+    "Valor": "455,41"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7181,7 +7181,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "BTC-USD",
-    "Valor": "49.080"
+    "Valor": "48.005"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7231,7 +7231,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOGE-USD",
-    "Valor": "0,0461"
+    "Valor": "0,0445"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7241,7 +7241,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "DOT-USD",
-    "Valor": "0,5341"
+    "Valor": "0,5179"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7251,7 +7251,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ETH-USD",
-    "Valor": "1.613"
+    "Valor": "1.573"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7301,7 +7301,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "ICP-USD",
-    "Valor": "1,42"
+    "Valor": "1,38"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7331,7 +7331,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LINK-USD",
-    "Valor": "7,53"
+    "Valor": "7,33"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7341,7 +7341,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "LTC-USD",
-    "Valor": "40,51"
+    "Valor": "39,85"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7361,7 +7361,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "NEAR-USD",
-    "Valor": "2,69"
+    "Valor": "2,60"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7371,7 +7371,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "OP-USD",
-    "Valor": "0,0641"
+    "Valor": "0,0622"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7391,7 +7391,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "SOL-USD",
-    "Valor": "60,80"
+    "Valor": "59,29"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7401,7 +7401,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "TRX-USD",
-    "Valor": "0,2869"
+    "Valor": "0,2864"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7471,7 +7471,7 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XLM-USD",
-    "Valor": "0,1080"
+    "Valor": "0,1059"
   },
   {
     "data_referencia": "2027-01-01",
@@ -7481,6 +7481,6 @@
     "dataset_label": "Yahoo Criptoativos",
     "categoria": "Criptoativos",
     "metrica": "XRP-USD",
-    "Valor": "0,7518"
+    "Valor": "0,7385"
   }
 ]
