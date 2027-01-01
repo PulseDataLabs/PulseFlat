@@ -409,7 +409,7 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "ipea_taxas_juros.csv": {
     "min": "1966-12-01",
-    "max": "2026-12-01"
+    "max": "2027-01-01"
   },
   "ipea_mercados_diarios.csv": {
     "min": "1900-01-02",
@@ -421,6 +421,6 @@ window.PULSEFLAT_LAST_UPDATES = {
   },
   "bacen_parcelas_capital_basileia.csv.gz": {
     "min": "2026-06-05",
-    "max": "2026-12-31"
+    "max": "2027-01-01"
   }
 };
