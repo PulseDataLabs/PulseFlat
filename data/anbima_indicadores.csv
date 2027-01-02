@@ -3178,3 +3178,20 @@ data_captura,data_referencia,data_referencia_pagina,indicador,categoria,valor,un
 2027-01-01,2026-12-30,2026-12-31 10:55:00,TBF,Taxa de Referência,1.0371,% mês
 2027-01-01,2026-12-31,2026-12-31 10:55:00,FDS (registro 1),FDS,0.094733,R$ cota
 2027-01-01,2026-12-30,2026-12-31 10:55:00,FDS (registro 2),FDS,0.094689,R$ cota
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Estimativa SELIC,Taxa de Juros,13.65,% a.a.
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Taxa SELIC (BC),Taxa de Juros,13.65,% a.a.
+2027-01-02,2026-12-31,2026-12-31 10:55:00,DI-B3,Taxa de Juros,13.65,% a.a.
+2027-01-02,2026-12-01,2026-12-31 10:55:00,IGP-M Número Índice,Índice de Preços,1264.713,índice
+2027-01-02,2026-12-01,2026-12-31 10:55:00,IGP-M Var % mês,Índice de Preços,0.43,%
+2027-01-02,2027-01-01,2026-12-31 10:55:00,IGP-M Projeção,Índice de Preços,0.52,%
+2027-01-02,2026-11-01,2026-12-31 10:55:00,IPCA Número Índice,Índice de Preços,7734.33,índice
+2027-01-02,2026-11-01,2026-12-31 10:55:00,IPCA Var % mês,Índice de Preços,0.36,%
+2027-01-02,2026-12-01,2026-12-31 10:55:00,IPCA Projeção,Índice de Preços,0.72,%
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Dólar Comercial Compra,Câmbio,5.6762,R$
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Dólar Comercial Venda,Câmbio,5.6768,R$
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Euro Compra,Câmbio,6.0088,R$
+2027-01-02,2026-12-31,2026-12-31 10:55:00,Euro Venda,Câmbio,6.0106,R$
+2027-01-02,2026-12-30,2026-12-31 10:55:00,TR,Taxa de Referência,0.1705,% mês
+2027-01-02,2026-12-30,2026-12-31 10:55:00,TBF,Taxa de Referência,1.0371,% mês
+2027-01-02,2026-12-31,2026-12-31 10:55:00,FDS (registro 1),FDS,0.094733,R$ cota
+2027-01-02,2026-12-30,2026-12-31 10:55:00,FDS (registro 2),FDS,0.094689,R$ cota
